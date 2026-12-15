@@ -1,0 +1,6 @@
+servicio,poblacion_relevante,umbral_km,pob_relevante_zm,pob_relevante_interior,pct_lejos_zm,pct_lejos_interior,pob_lejos_interior,pct_lejos_interior_solo_con_denue,pct_interior_mas_cercano_en_zm,establecimientos_zm,establecimientos_interior,est_por_10mil_zm,est_por_10mil_interior
+Clínica pública,Sin servicios de salud,5,296451,207284,6.7,47.9,99198,43.0,0.9,16,98,0.54,4.73
+Universidad pública,18 a 24 años,20,153629,126068,0.5,37.6,47380,33.2,12.2,26,14,1.69,1.11
+Preparatoria pública,15 a 17 años,5,59305,56168,2.8,22.0,12367,10.6,0.0,78,175,13.15,31.16
+Secundaria pública,12 a 14 años,3,57500,55738,3.5,21.8,12149,8.5,0.0,126,207,21.91,37.14
+Hospital público,Población total,20,1292943,1027955,0.0,11.0,113264,6.4,0.2,21,66,0.16,0.64

@@ -1,0 +1,2435 @@
+clave_localidad,cve_mun,municipio,localidad,zona_metropolitana,ambito,poblacion,pob_6a11,pob_12a14,pob_15a17,pob_18a24,pob_sin_servicios_salud,lat,lon,denue_registra_localidad,establecimientos_denue
+0010001,001,Abalá,Abalá,false,Rural,2039,197,96,105,201,249,20.64758,-89.68089,true,126
+0010003,001,Abalá,Mucuyché,false,Rural,490,36,26,27,47,59,20.62366,-89.60401,false,0
+0010005,001,Abalá,Sihunchén,false,Rural,282,24,16,19,36,61,20.69414,-89.68268,false,0
+0010006,001,Abalá,Temozón,false,Rural,668,58,47,38,84,125,20.68854,-89.6524,true,2
+0010007,001,Abalá,Uayalceh,false,Urbana,2608,287,148,149,347,554,20.69556,-89.59413,true,112
+0010008,001,Abalá,Peba,false,Rural,239,24,10,11,32,80,20.71943,-89.68691,false,0
+0010009,001,Abalá,Cacao,false,Rural,220,30,19,10,22,63,20.69298,-89.74753,false,0
+0010065,001,Abalá,"",false,Rural,2,0,0,0,0,0,20.70796,-89.71712,false,0
+0010069,001,Abalá,"",false,Rural,2,0,0,0,0,0,20.64742,-89.69313,false,0
+0020001,002,Acanceh,Acanceh,false,Urbana,11917,1176,658,668,1425,2283,20.81242,-89.45355,true,613
+0020002,002,Acanceh,Canicab,false,Rural,855,86,31,38,91,185,20.86027,-89.43157,true,1
+0020003,002,Acanceh,"",false,Rural,52,3,6,2,4,11,20.82037,-89.48721,false,0
+0020005,002,Acanceh,Petectunich,false,Rural,695,75,39,35,83,138,20.84156,-89.47613,true,1
+0020006,002,Acanceh,Sacchich,false,Rural,262,31,14,12,36,37,20.83277,-89.43803,false,0
+0020010,002,Acanceh,Tepich Carrillo,false,Rural,965,83,41,45,111,121,20.87664,-89.49823,true,2
+0020011,002,Acanceh,Ticopó,false,Rural,1869,178,101,80,230,383,20.88939,-89.4412,true,4
+0020012,002,Acanceh,"",false,Rural,2,0,0,0,0,0,20.8107,-89.4132,false,0
+0020014,002,Acanceh,Dzitiná,false,Rural,111,9,6,3,21,46,20.78424,-89.40037,false,0
+0020028,002,Acanceh,"",false,Rural,3,0,0,0,0,0,20.84208,-89.43593,false,0
+0020054,002,Acanceh,"",false,Rural,1,0,0,0,0,0,20.88195,-89.44138,false,0
+0020061,002,Acanceh,"",false,Rural,1,0,0,0,0,0,20.86361,-89.49203,true,1
+0020064,002,Acanceh,"",false,Rural,4,0,0,0,0,0,20.84455,-89.4715,false,0
+0020071,002,Acanceh,"",false,Rural,4,0,0,0,0,0,20.90928,-89.46739,false,0
+0020072,002,Acanceh,"",false,Rural,4,0,0,0,0,0,20.83985,-89.4343,false,0
+0020076,002,Acanceh,"",false,Rural,4,0,0,0,0,0,20.83507,-89.43645,false,0
+0020079,002,Acanceh,"",false,Rural,2,0,0,0,0,0,20.85504,-89.42409,false,0
+0020083,002,Acanceh,"",false,Rural,5,0,0,0,0,0,20.83448,-89.4363,false,0
+0020088,002,Acanceh,"",false,Rural,15,0,0,0,0,0,20.82958,-89.44129,false,0
+0020090,002,Acanceh,"",false,Rural,1,0,0,0,0,0,20.84425,-89.48191,false,0
+0030001,003,Akil,Akil,false,Urbana,12022,1445,629,579,1549,2550,20.26705,-89.34683,true,1547
+0030003,003,Akil,"",false,Rural,98,17,4,3,11,15,20.25598,-89.36251,false,0
+0030004,003,Akil,"",false,Rural,8,0,0,0,0,0,20.25089,-89.33957,false,0
+0030013,003,Akil,"",false,Rural,37,7,4,3,0,0,20.24846,-89.32374,false,0
+0030028,003,Akil,"",false,Rural,8,2,0,0,0,1,20.26949,-89.36908,false,0
+0030035,003,Akil,"",false,Rural,1,0,0,0,0,0,20.25854,-89.35775,false,0
+0030043,003,Akil,"",false,Rural,12,1,2,0,3,0,20.25083,-89.31793,false,0
+0030044,003,Akil,"",false,Rural,16,1,1,1,0,11,20.24341,-89.35318,false,0
+0030051,003,Akil,"",false,Rural,57,9,1,3,9,3,20.27734,-89.35146,false,0
+0030054,003,Akil,"",false,Rural,12,2,1,0,2,0,20.2768,-89.33911,false,0
+0030055,003,Akil,"",false,Rural,2,0,0,0,0,0,20.30656,-89.34685,false,0
+0030057,003,Akil,"",false,Rural,2,0,0,0,0,0,20.26078,-89.3676,false,0
+0030060,003,Akil,"",false,Rural,4,0,0,0,0,0,20.28005,-89.34586,false,0
+0030061,003,Akil,"",false,Rural,2,0,0,0,0,0,20.28024,-89.36513,false,0
+0030062,003,Akil,"",false,Rural,4,0,0,0,0,0,20.25404,-89.3358,false,0
+0040001,004,Baca,Baca,false,Urbana,4997,426,256,265,499,1002,21.10955,-89.39938,true,356
+0040004,004,Baca,San Isidro Kuxub,false,Rural,179,19,11,12,19,14,21.1269,-89.39282,false,0
+0040009,004,Baca,"",false,Rural,5,0,0,0,0,0,21.09528,-89.40247,false,0
+0040010,004,Baca,Tixkuncheil,false,Rural,889,78,58,54,107,146,21.0798,-89.39774,false,0
+0040012,004,Baca,"",false,Rural,34,4,1,4,5,8,21.08415,-89.38065,false,0
+0040034,004,Baca,"",false,Rural,4,0,0,0,0,0,21.092,-89.39501,false,0
+0040048,004,Baca,"",false,Rural,6,0,0,0,0,0,21.09645,-89.36889,true,1
+0040049,004,Baca,"",false,Rural,3,0,0,0,0,0,21.14651,-89.42486,false,0
+0040053,004,Baca,"",false,Rural,2,0,0,0,0,0,21.10295,-89.35871,false,0
+0040061,004,Baca,"",false,Rural,6,0,0,0,0,0,21.10978,-89.41936,false,0
+0040064,004,Baca,"",false,Rural,1,0,0,0,0,0,21.10903,-89.424,false,0
+0040069,004,Baca,"",false,Rural,9,0,0,0,0,0,21.10029,-89.38872,false,0
+0040075,004,Baca,"",false,Rural,7,0,0,0,0,0,21.10668,-89.42268,false,0
+0040079,004,Baca,"",false,Rural,1,0,0,0,0,0,21.10265,-89.42808,false,0
+0040080,004,Baca,"",false,Rural,2,0,0,0,0,0,21.10593,-89.38836,false,0
+0040083,004,Baca,"",false,Rural,1,0,0,0,0,0,21.18511,-89.42268,false,0
+0040092,004,Baca,"",false,Rural,4,0,0,0,0,0,21.07685,-89.37614,false,0
+0040095,004,Baca,"",false,Rural,1,0,0,0,0,0,21.10714,-89.42889,false,0
+0040096,004,Baca,"",false,Rural,1,0,0,0,0,0,21.10626,-89.42999,false,0
+0040103,004,Baca,"",false,Rural,8,0,0,0,0,0,21.10919,-89.41473,false,0
+0040111,004,Baca,"",false,Rural,1,0,0,0,0,0,21.15179,-89.41793,false,0
+0040112,004,Baca,"",false,Rural,6,0,0,0,0,0,21.19624,-89.42598,false,0
+0040119,004,Baca,"",false,Rural,6,0,0,0,0,0,21.1072,-89.419,false,0
+0040120,004,Baca,"",false,Rural,4,0,0,0,0,0,21.08712,-89.40051,false,0
+0040123,004,Baca,"",false,Rural,1,0,0,0,0,0,21.11044,-89.42486,false,0
+0040124,004,Baca,"",false,Rural,1,0,0,0,0,0,21.13321,-89.38266,false,0
+0040125,004,Baca,"",false,Rural,5,0,0,0,0,0,21.10709,-89.38733,false,0
+0040126,004,Baca,"",false,Rural,1,0,0,0,0,0,21.10377,-89.40685,false,0
+0040128,004,Baca,"",false,Rural,5,0,0,0,0,0,21.09255,-89.37881,false,0
+0040133,004,Baca,"",false,Rural,1,0,0,0,0,0,21.10741,-89.4273,false,0
+0040134,004,Baca,"",false,Rural,4,0,0,0,0,0,21.10411,-89.40532,false,0
+0050001,005,Bokobá,Bokobá,false,Rural,2167,186,112,100,239,157,21.00694,-89.17952,true,177
+0060001,006,Buctzotz,Buctzotz,false,Urbana,7973,825,383,430,950,1274,21.2019,-88.79446,true,684
+0060002,006,Buctzotz,X-Bec,false,Rural,493,56,25,19,39,28,21.25024,-88.82531,false,0
+0060003,006,Buctzotz,Santo Domingo,false,Rural,217,23,14,15,38,25,21.14188,-88.66616,false,0
+0060004,006,Buctzotz,La Gran Lucha,false,Rural,241,31,16,17,26,9,21.20888,-88.55476,false,0
+0060005,006,Buctzotz,"",false,Rural,2,0,0,0,0,0,21.19058,-88.52072,false,0
+0060028,006,Buctzotz,"",false,Rural,1,0,0,0,0,0,21.19285,-88.61884,false,0
+0060029,006,Buctzotz,"",false,Rural,4,0,0,0,0,0,21.18619,-88.51089,false,0
+0060047,006,Buctzotz,"",false,Rural,1,0,0,0,0,0,21.18762,-88.65189,false,0
+0060064,006,Buctzotz,"",false,Rural,1,0,0,0,0,0,21.18393,-88.55483,false,0
+0060080,006,Buctzotz,San Francisco,false,Rural,188,21,6,10,19,7,21.24452,-88.48266,false,0
+0060152,006,Buctzotz,"",false,Rural,2,0,0,0,0,0,21.16487,-88.68704,false,0
+0060183,006,Buctzotz,"",false,Rural,1,0,0,0,0,0,21.19046,-88.55411,false,0
+0060199,006,Buctzotz,"",false,Rural,2,0,0,0,0,0,21.21171,-88.81144,false,0
+0060341,006,Buctzotz,"",false,Rural,6,0,0,0,0,0,21.18016,-88.53819,false,0
+0060353,006,Buctzotz,"",false,Rural,2,0,0,0,0,0,21.30387,-88.64206,false,0
+0060367,006,Buctzotz,"",false,Rural,2,0,0,0,0,0,21.15372,-88.68015,false,0
+0060387,006,Buctzotz,"",false,Rural,1,0,0,0,0,0,21.18808,-88.67779,false,0
+0060390,006,Buctzotz,"",false,Rural,3,0,0,0,0,0,21.22888,-88.54882,false,0
+0060451,006,Buctzotz,"",false,Rural,2,0,0,0,0,0,21.19139,-88.69143,false,0
+0060452,006,Buctzotz,"",false,Rural,3,0,0,0,0,0,21.26216,-88.52873,false,0
+0060458,006,Buctzotz,"",false,Rural,2,0,0,0,0,0,21.17968,-88.67923,false,0
+0060485,006,Buctzotz,"",false,Rural,4,0,0,0,0,0,21.19068,-88.70037,false,0
+0060487,006,Buctzotz,"",false,Rural,2,0,0,0,0,0,21.19054,-88.69547,false,0
+0060499,006,Buctzotz,"",false,Rural,1,0,0,0,0,0,21.19234,-88.71866,false,0
+0060501,006,Buctzotz,"",false,Rural,1,0,0,0,0,0,21.18622,-88.55996,false,0
+0060512,006,Buctzotz,"",false,Rural,3,0,0,0,0,0,21.22321,-88.8064,false,0
+0060517,006,Buctzotz,"",false,Rural,1,0,0,0,0,0,21.25536,-88.52697,false,0
+0070001,007,Cacalchén,Cacalchén,false,Urbana,7460,717,363,392,841,1783,20.9831,-89.22818,true,493
+0070019,007,Cacalchén,"",false,Rural,5,0,0,0,0,0,20.99545,-89.23039,false,0
+0070074,007,Cacalchén,"",false,Rural,1,0,0,0,0,0,20.97984,-89.2156,false,0
+0070075,007,Cacalchén,"",false,Rural,2,0,0,0,0,0,20.98438,-89.2426,false,0
+0070080,007,Cacalchén,"",false,Rural,3,0,0,0,0,0,20.97883,-89.24774,false,0
+0070085,007,Cacalchén,"",false,Rural,3,0,0,0,0,0,20.99575,-89.23051,false,0
+0070086,007,Cacalchén,"",false,Rural,5,0,0,0,0,0,20.99699,-89.2317,false,0
+0070088,007,Cacalchén,"",false,Rural,5,0,0,0,0,0,20.98469,-89.23915,false,0
+0070095,007,Cacalchén,"",false,Rural,6,0,0,0,0,0,21.02517,-89.24955,false,0
+0080001,008,Calotmul,Calotmul,false,Urbana,2584,262,132,128,260,445,21.01929,-88.17705,true,218
+0080006,008,Calotmul,Pocoboch,false,Rural,898,102,46,44,89,148,20.97371,-88.11602,true,1
+0080011,008,Calotmul,"",false,Rural,3,0,0,0,0,0,21.00776,-88.1978,false,0
+0080013,008,Calotmul,Tahcabo,false,Rural,442,35,24,25,49,48,21.05599,-88.08178,false,0
+0080014,008,Calotmul,"",false,Rural,1,0,0,0,0,0,21.02842,-88.1379,false,0
+0080033,008,Calotmul,"",false,Rural,2,0,0,0,0,0,21.01711,-88.19083,false,0
+0080037,008,Calotmul,"",false,Rural,1,0,0,0,0,0,21.04278,-88.06628,false,0
+0080056,008,Calotmul,"",false,Rural,2,0,0,0,0,0,21.02405,-88.1863,false,0
+0080067,008,Calotmul,"",false,Rural,1,0,0,0,0,0,21.05574,-88.10992,false,0
+0080072,008,Calotmul,"",false,Rural,2,0,0,0,0,0,21.06294,-88.17975,false,0
+0080093,008,Calotmul,"",false,Rural,9,2,0,0,0,2,21.08046,-88.15995,false,0
+0080098,008,Calotmul,"",false,Rural,1,0,0,0,0,0,21.01823,-88.02495,false,0
+0080099,008,Calotmul,"",false,Rural,1,0,0,0,0,0,20.98279,-88.17767,false,0
+0080102,008,Calotmul,"",false,Rural,1,0,0,0,0,0,21.02887,-88.06159,false,0
+0080112,008,Calotmul,"",false,Rural,1,0,0,0,0,0,21.02842,-88.11442,false,0
+0090001,009,Cansahcab,Cansahcab,false,Urbana,4065,365,167,209,431,786,21.1581,-89.10234,true,314
+0090002,009,Cansahcab,"",false,Rural,1,0,0,0,0,0,21.11749,-89.08545,false,0
+0090003,009,Cansahcab,San Antonio Xiat,false,Rural,212,20,16,10,23,23,21.1305,-89.16082,false,0
+0090004,009,Cansahcab,Santa María,false,Rural,170,8,10,7,21,3,21.15041,-89.07193,false,0
+0090005,009,Cansahcab,"",false,Rural,1,0,0,0,0,0,21.14132,-89.07396,false,0
+0090006,009,Cansahcab,"",false,Rural,10,0,0,0,0,0,21.20531,-89.11478,false,0
+0090008,009,Cansahcab,"",false,Rural,2,0,0,0,0,0,21.16961,-89.05585,false,0
+0090040,009,Cansahcab,"",false,Rural,2,0,0,0,0,0,21.12131,-89.12571,false,0
+0090066,009,Cansahcab,"",false,Rural,3,0,0,0,0,0,21.17379,-89.09498,false,0
+0100001,010,Cantamayec,Cantamayec,false,Rural,1913,221,101,106,239,172,20.47056,-89.08094,true,270
+0100005,010,Cantamayec,"",false,Rural,2,0,0,0,0,0,20.51269,-89.05044,false,0
+0100012,010,Cantamayec,Cholul,false,Rural,462,50,35,32,61,59,20.44262,-89.15446,false,0
+0100023,010,Cantamayec,Nenelá,false,Rural,350,56,17,15,49,28,20.34973,-89.02044,false,0
+0100033,010,Cantamayec,"",false,Rural,1,0,0,0,0,0,20.34903,-88.97527,false,0
+0100035,010,Cantamayec,"",false,Rural,2,0,0,0,0,0,20.45873,-89.03312,false,0
+0100039,010,Cantamayec,"",false,Rural,5,0,0,0,0,5,20.45162,-89.14292,false,0
+0100052,010,Cantamayec,"",false,Rural,1,0,0,0,0,0,20.35771,-89.07585,false,0
+0100053,010,Cantamayec,"",false,Rural,1,0,0,0,0,0,20.44779,-89.14204,false,0
+0100056,010,Cantamayec,"",false,Rural,1,0,0,0,0,0,20.45586,-89.17226,false,0
+0100057,010,Cantamayec,"",false,Rural,1,0,0,0,0,0,20.33547,-88.99569,false,0
+0100059,010,Cantamayec,"",false,Rural,1,0,0,0,0,0,20.46202,-89.12317,false,0
+0100067,010,Cantamayec,"",false,Rural,5,0,0,0,0,0,20.40519,-89.02661,false,0
+0100068,010,Cantamayec,"",false,Rural,2,0,0,0,0,0,20.45585,-89.17751,false,0
+0100076,010,Cantamayec,"",false,Rural,1,0,0,0,0,0,20.37684,-88.99395,false,0
+0100083,010,Cantamayec,"",false,Rural,2,0,0,0,0,0,20.42788,-89.02289,false,0
+0100107,010,Cantamayec,"",false,Rural,5,0,0,0,0,0,20.46768,-89.08681,false,0
+0110001,011,Celestún,Celestún,false,Urbana,8366,1015,436,412,1024,2497,20.86009,-90.39946,true,820
+0110009,011,Celestún,"",false,Rural,1,0,0,0,0,0,20.99155,-90.34671,false,0
+0110023,011,Celestún,"",false,Rural,2,0,0,0,0,0,20.8317,-90.19199,false,0
+0110024,011,Celestún,"",false,Rural,1,0,0,0,0,0,21.0494,-90.275,false,0
+0110043,011,Celestún,"",false,Rural,1,0,0,0,0,0,21.04783,-90.27731,false,0
+0110045,011,Celestún,"",false,Rural,1,0,0,0,0,0,21.04858,-90.27587,false,0
+0110059,011,Celestún,"",false,Rural,14,0,0,0,6,2,20.88262,-90.39065,false,0
+0110082,011,Celestún,"",false,Rural,2,0,0,0,0,0,20.85034,-90.23564,false,0
+0110083,011,Celestún,"",false,Rural,1,0,0,0,0,0,21.05134,-90.27083,false,0
+0120001,012,Cenotillo,Cenotillo,false,Urbana,3328,363,172,137,266,420,20.96577,-88.60442,true,410
+0120003,012,Cenotillo,"",false,Rural,2,0,0,0,0,0,21.06819,-88.64277,false,0
+0120009,012,Cenotillo,Tixbacab,false,Rural,371,47,18,23,34,29,21.09478,-88.5136,false,0
+0120013,012,Cenotillo,"",false,Rural,3,0,0,0,0,0,21.04509,-88.6441,false,0
+0120043,012,Cenotillo,"",false,Rural,2,0,0,0,0,0,20.95865,-88.64436,false,0
+0120055,012,Cenotillo,"",false,Rural,5,0,0,0,0,0,21.06593,-88.55119,false,0
+0120066,012,Cenotillo,"",false,Rural,1,0,0,0,0,0,21.15365,-88.52063,false,0
+0120077,012,Cenotillo,"",false,Rural,3,0,0,0,0,0,21.10442,-88.56135,false,0
+0120079,012,Cenotillo,"",false,Rural,3,0,0,0,0,0,21.16747,-88.53284,false,0
+0120099,012,Cenotillo,"",false,Rural,4,0,0,0,0,0,21.0612,-88.56544,false,0
+0120124,012,Cenotillo,"",false,Rural,2,0,0,0,0,0,21.01879,-88.68468,false,0
+0120130,012,Cenotillo,"",false,Rural,2,0,0,0,0,0,21.10998,-88.63302,false,0
+0120146,012,Cenotillo,"",false,Rural,2,0,0,0,0,0,21.15556,-88.5263,false,0
+0120149,012,Cenotillo,"",false,Rural,1,0,0,0,0,0,21.11786,-88.55575,false,0
+0120157,012,Cenotillo,"",false,Rural,1,0,0,0,0,0,21.06831,-88.48532,false,0
+0120169,012,Cenotillo,"",false,Rural,3,0,0,0,0,0,20.98254,-88.60044,false,0
+0120196,012,Cenotillo,"",false,Rural,1,0,0,0,0,0,20.95965,-88.61132,false,0
+0120198,012,Cenotillo,"",false,Rural,2,0,0,0,0,0,20.98576,-88.59687,false,0
+0130001,013,Conkal,Conkal,true,Urbana,13944,1282,673,682,1486,3429,21.07389,-89.52128,true,642
+0130002,013,Conkal,Kantoyna,true,Rural,141,4,7,5,9,45,21.11075,-89.52355,false,0
+0130003,013,Conkal,"",true,Rural,8,0,0,0,0,0,21.0812,-89.4965,false,0
+0130006,013,Conkal,X-Cuyum,true,Rural,1957,199,98,89,184,296,21.05095,-89.49564,false,0
+0130011,013,Conkal,"",true,Rural,2,0,0,0,0,0,21.06309,-89.51931,false,0
+0130012,013,Conkal,"",true,Rural,2,0,0,0,0,0,21.09214,-89.50778,false,0
+0130016,013,Conkal,"",true,Rural,2,0,0,0,0,0,21.08059,-89.55788,false,0
+0130023,013,Conkal,"",true,Rural,5,0,0,0,0,0,21.08992,-89.51991,false,0
+0130026,013,Conkal,"",true,Rural,3,0,0,0,0,0,21.07235,-89.52899,false,0
+0130028,013,Conkal,San Diego Cutz Dos,true,Rural,277,30,9,4,24,64,21.0878,-89.557,true,2
+0130031,013,Conkal,"",true,Rural,1,0,0,0,0,0,21.05797,-89.52135,false,0
+0130032,013,Conkal,"",true,Rural,3,0,0,0,0,0,21.08878,-89.52021,false,0
+0130035,013,Conkal,"",true,Rural,4,0,0,0,0,0,21.11089,-89.51665,false,0
+0130044,013,Conkal,"",true,Rural,1,0,0,0,0,0,21.10091,-89.51893,true,1
+0130056,013,Conkal,"",true,Rural,2,0,0,0,0,0,21.08958,-89.51996,false,0
+0130057,013,Conkal,"",true,Rural,9,0,0,0,0,0,21.08952,-89.51934,false,0
+0130064,013,Conkal,"",true,Rural,1,0,0,0,0,0,21.05337,-89.52739,false,0
+0130071,013,Conkal,"",true,Rural,3,0,0,0,0,0,21.09382,-89.51947,false,0
+0130075,013,Conkal,"",true,Rural,2,0,0,0,0,0,21.08807,-89.51604,false,0
+0130077,013,Conkal,"",true,Rural,2,0,0,0,0,0,21.05639,-89.53147,false,0
+0130078,013,Conkal,"",true,Rural,3,0,0,0,0,0,21.05883,-89.51264,true,2
+0130081,013,Conkal,"",true,Rural,11,1,0,0,0,0,21.05293,-89.52658,false,0
+0130089,013,Conkal,"",true,Rural,2,0,0,0,0,0,21.09093,-89.46454,false,0
+0130092,013,Conkal,"",true,Rural,1,0,0,0,0,0,21.09054,-89.46649,false,0
+0130104,013,Conkal,"",true,Rural,4,0,0,0,0,0,21.09186,-89.51318,false,0
+0130111,013,Conkal,"",true,Rural,37,5,2,1,1,12,21.10398,-89.52353,false,0
+0130114,013,Conkal,"",true,Rural,3,0,0,0,0,0,21.10801,-89.52613,false,0
+0130117,013,Conkal,"",true,Rural,2,0,0,0,0,0,21.11441,-89.52279,false,0
+0130118,013,Conkal,"",true,Rural,35,3,1,3,2,7,21.08353,-89.49598,false,0
+0130129,013,Conkal,"",true,Rural,9,0,0,0,2,1,21.07105,-89.54204,false,0
+0130139,013,Conkal,"",true,Rural,1,0,0,0,0,0,21.05686,-89.52755,false,0
+0130142,013,Conkal,"",true,Rural,2,0,0,0,0,0,21.05113,-89.50707,false,0
+0130143,013,Conkal,"",true,Rural,2,0,0,0,0,0,21.05141,-89.50481,false,0
+0130144,013,Conkal,"",true,Rural,9,1,1,0,0,0,21.11217,-89.54651,false,0
+0130145,013,Conkal,"",true,Rural,2,0,0,0,0,0,21.05543,-89.52761,false,0
+0130148,013,Conkal,"",true,Rural,99,13,4,9,8,26,21.09813,-89.53767,true,1
+0130149,013,Conkal,"",true,Rural,53,4,5,0,5,26,21.09793,-89.53233,false,0
+0130153,013,Conkal,"",true,Rural,3,0,0,0,0,0,21.11141,-89.52715,false,0
+0130155,013,Conkal,"",true,Rural,1,0,0,0,0,0,21.10549,-89.52715,false,0
+0130156,013,Conkal,"",true,Rural,5,0,0,0,0,0,21.10805,-89.5176,false,0
+0130157,013,Conkal,"",true,Rural,1,0,0,0,0,0,21.08801,-89.54254,false,0
+0130158,013,Conkal,"",true,Rural,5,0,0,0,0,0,21.08781,-89.54116,false,0
+0130159,013,Conkal,"",true,Rural,2,0,0,0,0,0,21.08578,-89.54391,false,0
+0130162,013,Conkal,"",true,Rural,6,0,0,1,1,1,21.08054,-89.53718,false,0
+0130163,013,Conkal,"",true,Rural,4,0,0,0,0,0,21.10641,-89.52157,false,0
+0140001,014,Cuncunul,Cuncunul,false,Rural,1444,138,75,88,170,234,20.64116,-88.29663,true,130
+0140010,014,Cuncunul,"",false,Rural,38,5,1,1,6,2,20.65199,-88.34441,false,0
+0140013,014,Cuncunul,"",false,Rural,70,5,4,1,19,7,20.54917,-88.41587,false,0
+0140025,014,Cuncunul,San Diego,false,Rural,124,11,7,8,24,5,20.63852,-88.33412,false,0
+0140040,014,Cuncunul,"",false,Rural,38,2,1,3,9,1,20.51139,-88.52161,false,0
+0150001,015,Cuzamá,Cuzamá,false,Urbana,4208,430,191,238,534,832,20.74148,-89.31696,true,194
+0150002,015,Cuzamá,"",false,Rural,2,0,0,0,0,0,20.6728,-89.31845,false,0
+0150003,015,Cuzamá,Chunkanán,false,Rural,452,58,23,18,46,97,20.71144,-89.32667,true,1
+0150005,015,Cuzamá,Eknakán,false,Rural,685,59,32,38,87,173,20.75875,-89.37001,true,1
+0150006,015,Cuzamá,Nohchakán,false,Rural,207,16,10,12,29,16,20.74684,-89.33634,false,0
+0150032,015,Cuzamá,"",false,Rural,6,0,0,0,0,0,20.72178,-89.31846,false,0
+0160001,016,Chacsinkín,Chacsinkín,false,Urbana,2860,379,156,184,374,48,20.1726,-89.01641,true,706
+0160004,016,Chacsinkín,"",false,Rural,5,0,0,0,0,0,20.18473,-88.97475,false,0
+0160009,016,Chacsinkín,X-Box,false,Rural,203,22,7,16,28,0,20.20455,-89.00482,false,0
+0160012,016,Chacsinkín,"",false,Rural,32,2,3,3,2,5,20.18912,-88.9903,false,0
+0160031,016,Chacsinkín,"",false,Rural,4,0,0,0,0,0,20.23048,-88.98693,false,0
+0170001,017,Chankom,Chankom,false,Rural,772,80,37,57,84,82,20.56858,-88.51235,true,132
+0170003,017,Chankom,"",false,Rural,88,4,7,4,8,1,20.59755,-88.5915,false,0
+0170006,017,Chankom,"",false,Rural,4,0,0,0,0,0,20.5886,-88.49729,false,0
+0170011,017,Chankom,Ticimul,false,Rural,882,114,60,49,134,120,20.59697,-88.55259,false,0
+0170012,017,Chankom,Tzukmuc,false,Rural,189,19,12,10,20,14,20.59066,-88.45686,false,0
+0170013,017,Chankom,Xanlá,false,Rural,381,56,28,25,36,17,20.51795,-88.49404,false,0
+0170014,017,Chankom,X-Bohom,false,Rural,103,14,7,6,8,7,20.55838,-88.47565,false,0
+0170015,017,Chankom,Xkalakdzonot,false,Rural,761,89,45,52,112,20,20.43946,-88.56965,false,0
+0170016,017,Chankom,X-Cocail,false,Rural,200,15,10,12,27,9,20.57265,-88.56446,false,0
+0170017,017,Chankom,Xkopteil,false,Rural,742,69,36,43,78,47,20.51346,-88.58206,false,0
+0170018,017,Chankom,Xkatún,false,Rural,178,29,11,9,15,47,20.63231,-88.54301,false,0
+0170035,017,Chankom,"",false,Rural,17,1,0,2,4,1,20.34651,-88.61464,false,0
+0170043,017,Chankom,"",false,Rural,5,0,0,0,0,0,20.60174,-88.50617,false,0
+0170083,017,Chankom,Muchucuxcáh,false,Rural,354,45,31,26,46,27,20.47771,-88.45104,false,0
+0170089,017,Chankom,"",false,Rural,10,0,0,1,2,9,20.56745,-88.50195,false,0
+0180001,018,Chapab,Chapab,false,Rural,2370,243,119,116,292,378,20.45875,-89.45655,true,200
+0180002,018,Chapab,"",false,Rural,3,0,0,0,0,0,20.53834,-89.48856,false,0
+0180003,018,Chapab,Citincabchén,false,Rural,965,99,56,78,119,35,20.51869,-89.53596,false,0
+0180004,018,Chapab,"",false,Rural,32,4,0,3,4,1,20.53291,-89.51359,false,0
+0180017,018,Chapab,"",false,Rural,6,0,0,0,0,0,20.43833,-89.42898,false,0
+0180025,018,Chapab,"",false,Rural,2,0,0,0,0,0,20.46037,-89.44735,false,0
+0180031,018,Chapab,"",false,Rural,7,0,0,0,0,0,20.51473,-89.53869,false,0
+0190001,019,Chemax,Chemax,false,Urbana,17502,2363,1296,1304,2608,4259,20.65502,-87.93733,true,1339
+0190005,019,Chemax,X-Catzín (Catzín),false,Rural,2459,363,175,163,356,356,20.71693,-87.86624,false,0
+0190006,019,Chemax,Cocoyol,false,Rural,725,98,64,64,112,100,20.79189,-87.75139,false,0
+0190008,019,Chemax,"",false,Rural,1,0,0,0,0,0,20.72097,-87.80541,false,0
+0190016,019,Chemax,Cholul,false,Rural,160,23,10,17,24,26,20.77339,-87.79385,false,0
+0190019,019,Chemax,Chulután,false,Rural,607,60,44,41,77,58,20.56705,-87.96292,false,0
+0190026,019,Chemax,Kuxeb,false,Rural,908,104,58,47,138,137,20.8569,-87.87042,false,0
+0190029,019,Chemax,Mucel,false,Rural,1166,132,78,81,190,74,20.89574,-87.83867,false,0
+0190041,019,Chemax,San Juan Chen,false,Rural,509,88,47,53,78,49,20.92618,-87.73309,false,0
+0190042,019,Chemax,San Pedro Chemax,false,Rural,542,76,41,36,81,56,20.94477,-87.78791,false,0
+0190043,019,Chemax,San Román,false,Rural,141,16,14,10,27,34,20.95713,-87.73024,false,0
+0190045,019,Chemax,"",false,Rural,63,8,6,3,4,9,20.77257,-87.8792,false,0
+0190046,019,Chemax,Santa Cruz,false,Rural,399,54,27,28,52,12,20.84976,-87.74786,false,0
+0190049,019,Chemax,"",false,Rural,1,0,0,0,0,0,20.53334,-87.89552,false,0
+0190054,019,Chemax,Sisbichén,false,Rural,2172,276,131,116,308,283,20.82299,-87.92446,true,1
+0190056,019,Chemax,Kantó,false,Rural,183,29,12,14,32,12,20.7048,-87.99825,false,0
+0190059,019,Chemax,Uspibil,false,Rural,1071,145,73,79,158,47,20.76882,-88.00419,false,0
+0190062,019,Chemax,Xalaú (X-Alau),false,Urbana,2631,357,176,201,373,253,20.67746,-88.00642,true,73
+0190063,019,Chemax,X-Can,false,Urbana,5530,731,414,360,700,692,20.858,-87.66887,true,331
+0190066,019,Chemax,Chechmil,false,Rural,671,97,49,49,83,53,20.77265,-87.96436,false,0
+0190069,019,Chemax,"",false,Rural,14,1,2,1,1,0,20.71836,-87.95857,false,0
+0190083,019,Chemax,Pabalam,false,Rural,163,17,19,15,28,17,20.73696,-87.82932,false,0
+0190088,019,Chemax,"",false,Rural,26,6,0,2,1,0,20.69918,-88.00211,false,0
+0190098,019,Chemax,Lol-Bé,false,Rural,246,33,23,23,37,32,20.50107,-87.92308,false,0
+0190112,019,Chemax,"",false,Rural,7,0,0,0,0,0,20.68542,-87.90222,false,0
+0190113,019,Chemax,"",false,Rural,3,0,0,0,0,0,20.69484,-87.8828,false,0
+0190115,019,Chemax,"",false,Rural,1,0,0,0,0,0,20.6938,-87.8423,false,0
+0190144,019,Chemax,"",false,Rural,1,0,0,0,0,0,20.60419,-87.95474,false,0
+0190151,019,Chemax,"",false,Rural,2,0,0,0,0,0,20.81597,-87.93479,false,0
+0190160,019,Chemax,"",false,Rural,26,2,2,1,8,0,20.78098,-87.88569,false,0
+0190221,019,Chemax,"",false,Rural,3,0,0,0,0,0,20.76289,-87.69427,false,0
+0190267,019,Chemax,"",false,Rural,2,0,0,0,0,0,20.57764,-87.85894,false,0
+0190275,019,Chemax,"",false,Rural,2,0,0,0,0,0,20.53612,-87.89068,false,0
+0190276,019,Chemax,"",false,Rural,60,10,3,2,10,0,20.79096,-87.71223,false,0
+0190295,019,Chemax,"",false,Rural,2,0,0,0,0,0,20.80924,-87.91557,false,0
+0190296,019,Chemax,"",false,Rural,43,6,4,7,8,28,20.99067,-87.63839,false,0
+0190307,019,Chemax,"",false,Rural,14,1,1,2,1,4,20.59997,-87.93607,false,0
+0190309,019,Chemax,"",false,Rural,12,0,0,0,0,0,20.78758,-87.89886,false,0
+0190321,019,Chemax,"",false,Rural,4,0,0,0,0,0,20.80393,-87.97296,false,0
+0190323,019,Chemax,"",false,Rural,7,0,0,0,0,0,20.78224,-87.88801,false,0
+0190324,019,Chemax,San José Chahuay,false,Rural,146,21,16,18,21,18,20.75526,-87.83838,false,0
+0190326,019,Chemax,"",false,Rural,2,0,0,0,0,0,20.55799,-87.93958,false,0
+0190330,019,Chemax,"",false,Rural,3,0,0,0,0,0,20.82853,-87.94037,false,0
+0190336,019,Chemax,"",false,Rural,1,0,0,0,0,0,20.79822,-87.74009,false,0
+0190339,019,Chemax,"",false,Rural,23,5,0,1,4,0,20.93076,-87.68047,false,0
+0190361,019,Chemax,"",false,Rural,2,0,0,0,0,0,20.74871,-87.7939,false,0
+0190362,019,Chemax,"",false,Rural,2,0,0,0,0,0,20.61417,-87.86127,false,0
+0190384,019,Chemax,"",false,Rural,14,0,0,0,0,0,20.79619,-87.95299,false,0
+0190385,019,Chemax,"",false,Rural,9,0,0,0,0,0,20.79961,-87.95078,false,0
+0190411,019,Chemax,"",false,Rural,2,0,0,0,0,0,20.60866,-87.99211,false,0
+0190412,019,Chemax,"",false,Rural,5,0,0,0,0,0,20.65406,-87.92588,false,0
+0190413,019,Chemax,"",false,Rural,30,8,2,2,2,2,20.65353,-88.00602,false,0
+0190418,019,Chemax,"",false,Rural,3,0,0,0,0,0,20.65827,-87.94851,false,0
+0190423,019,Chemax,"",false,Rural,1,0,0,0,0,0,20.67722,-87.95054,false,0
+0190425,019,Chemax,"",false,Rural,3,0,0,0,0,0,20.72416,-87.97713,false,0
+0190430,019,Chemax,"",false,Rural,41,4,2,2,5,0,20.78895,-87.95888,false,0
+0190458,019,Chemax,"",false,Rural,1,0,0,0,0,0,20.61321,-87.93505,false,0
+0190460,019,Chemax,Hoteoch,false,Rural,246,36,21,21,40,38,20.69436,-87.81662,false,0
+0190462,019,Chemax,"",false,Rural,1,0,0,0,0,0,20.5793,-87.85614,false,0
+0190468,019,Chemax,Tulín,false,Rural,121,16,11,8,19,7,20.65981,-88.0085,false,0
+0190469,019,Chemax,"",false,Rural,59,10,6,3,5,4,20.67116,-88.00033,false,0
+0190471,019,Chemax,"",false,Rural,7,0,0,0,0,0,20.76633,-87.89537,false,0
+0190487,019,Chemax,"",false,Rural,62,8,5,7,10,7,20.80782,-87.73778,false,0
+0190505,019,Chemax,"",false,Rural,7,0,0,0,0,0,20.72035,-87.96436,false,0
+0190523,019,Chemax,"",false,Rural,4,0,0,0,0,0,20.75232,-87.94661,false,0
+0190529,019,Chemax,"",false,Rural,9,0,0,0,0,0,20.63272,-88.01065,false,0
+0190538,019,Chemax,"",false,Rural,10,0,0,0,0,0,20.70354,-88.01431,false,0
+0190545,019,Chemax,"",false,Rural,5,0,0,0,0,0,20.78013,-87.70257,false,0
+0190561,019,Chemax,"",false,Rural,1,0,0,0,0,0,20.66331,-87.98946,false,0
+0190570,019,Chemax,"",false,Rural,2,0,0,0,0,0,20.60295,-87.90916,false,0
+0190593,019,Chemax,"",false,Rural,1,0,0,0,0,0,20.94214,-87.78704,false,0
+0190600,019,Chemax,"",false,Rural,1,0,0,0,0,0,20.63883,-87.84749,false,0
+0190606,019,Chemax,"",false,Rural,4,0,0,0,0,0,20.64812,-87.91771,false,0
+0190616,019,Chemax,"",false,Rural,1,0,0,0,0,0,20.88077,-87.75885,false,0
+0190626,019,Chemax,"",false,Rural,26,3,0,2,5,15,20.66105,-87.94749,false,0
+0200001,020,Chicxulub Pueblo,Chicxulub Pueblo,false,Urbana,4463,427,195,186,516,1503,21.13729,-89.51508,true,312
+0200007,020,Chicxulub Pueblo,"",false,Rural,6,0,0,0,0,0,21.12076,-89.51563,false,0
+0200025,020,Chicxulub Pueblo,"",false,Rural,1,0,0,0,0,0,21.14993,-89.51099,false,0
+0200028,020,Chicxulub Pueblo,"",false,Rural,1,0,0,0,0,0,21.12276,-89.49669,false,0
+0200031,020,Chicxulub Pueblo,"",false,Rural,6,0,0,0,0,0,21.14286,-89.50053,false,0
+0200033,020,Chicxulub Pueblo,"",false,Rural,5,0,0,0,0,0,21.13556,-89.49049,false,0
+0200039,020,Chicxulub Pueblo,"",false,Rural,1,0,0,0,0,0,21.14593,-89.49575,false,0
+0200040,020,Chicxulub Pueblo,"",false,Rural,1,0,0,0,0,0,21.149,-89.52327,false,0
+0200043,020,Chicxulub Pueblo,"",false,Rural,1,0,0,0,0,0,21.15144,-89.51899,false,0
+0200049,020,Chicxulub Pueblo,"",false,Rural,12,1,1,1,1,0,21.14367,-89.52152,false,0
+0210001,021,Chichimilá,Chichimilá,false,Urbana,6540,812,386,395,891,1597,20.63127,-88.2174,true,352
+0210004,021,Chichimilá,Celtún,false,Rural,209,27,14,14,25,76,20.45929,-88.21063,false,0
+0210008,021,Chichimilá,Dzitox,false,Rural,1091,176,83,87,150,115,20.38393,-88.08658,false,0
+0210013,021,Chichimilá,"",false,Rural,1,0,0,0,0,0,20.32642,-88.18342,false,0
+0210014,021,Chichimilá,"",false,Rural,5,0,0,0,0,0,20.38473,-88.19369,false,0
+0210018,021,Chichimilá,San Pedro,false,Rural,525,75,46,47,83,89,20.35202,-88.21594,false,0
+0210021,021,Chichimilá,"",false,Rural,15,2,0,0,0,0,20.36654,-88.19148,false,0
+0210022,021,Chichimilá,Chan X-Cail,false,Rural,680,98,47,46,104,196,20.35688,-88.13874,false,0
+0210023,021,Chichimilá,"",false,Rural,13,1,1,2,3,13,20.44703,-88.19718,false,0
+0210024,021,Chichimilá,Nuevo X-Habín,false,Rural,129,13,3,8,19,11,20.44729,-88.26655,false,0
+0210025,021,Chichimilá,"",false,Rural,2,0,0,0,0,0,20.44778,-88.22212,false,0
+0210029,021,Chichimilá,"",false,Rural,7,0,1,0,0,0,20.35952,-88.10301,false,0
+0210033,021,Chichimilá,"",false,Rural,96,13,8,5,10,21,20.44684,-88.15114,false,0
+0210049,021,Chichimilá,"",false,Rural,3,0,0,0,0,0,20.56619,-88.17339,false,0
+0210064,021,Chichimilá,"",false,Rural,59,10,7,2,9,2,20.37052,-88.08633,false,0
+0210070,021,Chichimilá,"",false,Rural,5,0,0,0,0,0,20.46588,-88.14028,false,0
+0210071,021,Chichimilá,"",false,Rural,3,0,0,0,0,1,20.63719,-88.206,false,0
+0210083,021,Chichimilá,"",false,Rural,1,0,0,0,0,0,20.41938,-88.23674,false,0
+0210093,021,Chichimilá,"",false,Rural,10,1,0,1,2,3,20.35953,-88.13778,false,0
+0210100,021,Chichimilá,"",false,Rural,1,0,0,0,0,0,20.35727,-88.09252,false,0
+0210117,021,Chichimilá,"",false,Rural,8,0,0,0,0,0,20.4438,-88.1941,false,0
+0210131,021,Chichimilá,"",false,Rural,2,0,0,0,0,0,20.62215,-88.22818,false,0
+0210132,021,Chichimilá,"",false,Rural,1,0,0,0,0,0,20.61846,-88.22897,false,0
+0220001,022,Chikindzonot,Chikindzonot,false,Urbana,3019,371,208,230,367,36,20.33366,-88.48649,true,671
+0220002,022,Chikindzonot,Chan-Chichimilá,false,Rural,419,44,34,37,40,35,20.38898,-88.47492,false,0
+0220003,022,Chikindzonot,Ichmul,false,Rural,860,85,72,64,105,31,20.16135,-88.60993,true,1
+0220012,022,Chikindzonot,"",false,Rural,24,2,1,2,3,0,20.38179,-88.55711,false,0
+0220023,022,Chikindzonot,"",false,Rural,17,3,2,0,3,1,20.22367,-88.54336,false,0
+0220049,022,Chikindzonot,"",false,Rural,2,0,0,0,0,0,20.35592,-88.57322,false,0
+0220055,022,Chikindzonot,"",false,Rural,1,0,0,0,0,0,20.15399,-88.61162,false,0
+0220062,022,Chikindzonot,"",false,Rural,17,1,2,2,2,0,20.33004,-88.48028,true,1
+0220063,022,Chikindzonot,"",false,Rural,4,0,0,0,0,0,20.33565,-88.48117,false,0
+0230001,023,Chocholá,Chocholá,false,Urbana,4847,444,239,243,528,876,20.75023,-89.8307,true,339
+0230033,023,Chocholá,"",false,Rural,1,0,0,0,0,0,20.76222,-89.82405,false,0
+0230041,023,Chocholá,"",false,Rural,8,0,0,0,0,0,20.73362,-89.8362,false,0
+0230042,023,Chocholá,"",false,Rural,3,0,0,0,0,0,20.75289,-89.85179,false,0
+0230044,023,Chocholá,"",false,Rural,2,0,0,0,0,0,20.74578,-89.81973,false,0
+0230049,023,Chocholá,"",false,Rural,1,0,0,0,0,0,20.75277,-89.85266,false,0
+0230068,023,Chocholá,"",false,Rural,1,0,0,0,0,0,20.75298,-89.80105,false,0
+0240001,024,Chumayel,Chumayel,false,Urbana,3237,328,189,166,402,274,20.42954,-89.30252,true,756
+0240007,024,Chumayel,"",false,Rural,3,0,0,0,0,0,20.42469,-89.31128,false,0
+0240012,024,Chumayel,"",false,Rural,2,0,0,0,0,0,20.43171,-89.31041,false,0
+0240033,024,Chumayel,"",false,Rural,2,0,0,0,0,0,20.45944,-89.24979,false,0
+0250001,025,Dzán,Dzan,false,Urbana,6001,749,298,281,675,663,20.38776,-89.46887,true,607
+0250027,025,Dzán,"",false,Rural,1,0,0,0,0,0,20.38927,-89.44823,false,0
+0250052,025,Dzán,"",false,Rural,1,0,0,0,0,0,20.39584,-89.47079,false,0
+0260001,026,Dzemul,Dzemul,false,Urbana,3467,293,157,171,372,635,21.2115,-89.30881,true,234
+0260004,026,Dzemul,"",false,Rural,10,0,1,1,0,0,21.33044,-89.39109,true,1
+0260005,026,Dzemul,"",false,Rural,25,0,1,1,2,1,21.23748,-89.30549,false,0
+0260006,026,Dzemul,"",false,Rural,57,2,1,5,5,12,21.23312,-89.27629,false,0
+0260012,026,Dzemul,"",false,Rural,1,0,0,0,0,0,21.19093,-89.32243,false,0
+0260035,026,Dzemul,"",false,Rural,42,4,3,1,5,1,21.32374,-89.4399,true,2
+0260037,026,Dzemul,"",false,Rural,3,0,0,0,0,0,21.197,-89.30706,false,0
+0260040,026,Dzemul,"",false,Rural,1,0,0,0,0,0,21.20771,-89.29719,false,0
+0260052,026,Dzemul,"",false,Rural,4,0,0,0,0,0,21.21824,-89.31011,false,0
+0260069,026,Dzemul,"",false,Rural,10,1,0,0,1,2,21.33401,-89.35417,false,0
+0260083,026,Dzemul,"",false,Rural,2,0,0,0,0,0,21.32666,-89.40793,false,0
+0270001,027,Dzidzantún,Dzidzantún,false,Urbana,7530,635,343,338,825,1421,21.24668,-89.04297,true,647
+0270002,027,Dzidzantún,San Francisco Manzanilla,false,Rural,734,81,36,43,80,89,21.25322,-89.02299,true,1
+0270004,027,Dzidzantún,"",false,Rural,38,0,0,0,3,14,21.37382,-89.01375,true,9
+0270008,027,Dzidzantún,"",false,Rural,6,0,0,0,0,0,21.37211,-89.03627,false,0
+0270036,027,Dzidzantún,"",false,Rural,1,0,0,0,0,0,21.3099,-89.03006,false,0
+0270050,027,Dzidzantún,"",false,Rural,2,0,0,0,0,0,21.25759,-89.01205,false,0
+0270065,027,Dzidzantún,"",false,Rural,1,0,0,0,0,0,21.24418,-89.0553,false,0
+0270076,027,Dzidzantún,"",false,Rural,6,0,0,0,0,0,21.23476,-89.05304,false,0
+0270077,027,Dzidzantún,"",false,Rural,9,0,0,0,0,0,21.23189,-89.05486,false,0
+0270105,027,Dzidzantún,"",false,Rural,2,0,0,0,0,0,21.2394,-89.03351,false,0
+0270109,027,Dzidzantún,"",false,Rural,1,0,0,0,0,0,21.3089,-89.06043,false,0
+0270112,027,Dzidzantún,"",false,Rural,6,0,0,0,0,0,21.22873,-89.05894,false,0
+0270115,027,Dzidzantún,"",false,Rural,3,0,0,0,0,0,21.25733,-89.02375,false,0
+0270117,027,Dzidzantún,"",false,Rural,1,0,0,0,0,0,21.21738,-89.06471,false,0
+0270118,027,Dzidzantún,"",false,Rural,3,0,0,0,0,0,21.2621,-89.0001,false,0
+0270119,027,Dzidzantún,"",false,Rural,1,0,0,0,0,0,21.23846,-89.03285,false,0
+0270120,027,Dzidzantún,"",false,Rural,1,0,0,0,0,0,21.23925,-89.03318,false,0
+0280001,028,Dzilam de Bravo,Dzilam de Bravo,false,Rural,2455,234,102,110,301,446,21.39323,-88.89188,true,499
+0280016,028,Dzilam de Bravo,"",false,Rural,1,0,0,0,0,0,21.42373,-88.61266,false,0
+0280044,028,Dzilam de Bravo,"",false,Rural,3,0,0,0,0,0,21.36583,-88.9012,false,0
+0280067,028,Dzilam de Bravo,"",false,Rural,2,0,0,0,0,0,21.37301,-88.82908,false,0
+0280080,028,Dzilam de Bravo,Pueblo Nuevo,false,Rural,228,33,15,13,31,107,21.38267,-88.89073,false,0
+0280092,028,Dzilam de Bravo,"",false,Rural,1,0,0,0,0,0,21.44058,-88.50766,false,0
+0280120,028,Dzilam de Bravo,"",false,Rural,5,0,0,0,0,0,21.35374,-88.82753,false,0
+0280122,028,Dzilam de Bravo,"",false,Rural,3,0,0,0,0,0,21.36358,-88.79681,false,0
+0280132,028,Dzilam de Bravo,"",false,Rural,2,0,0,0,0,0,21.36563,-88.83297,false,0
+0280139,028,Dzilam de Bravo,Dzilam de Bravo [Unidad Habitacional],false,Rural,200,32,11,13,24,88,21.37541,-88.89597,false,0
+0280140,028,Dzilam de Bravo,"",false,Rural,1,0,0,0,0,0,21.48519,-88.49678,false,0
+0280146,028,Dzilam de Bravo,"",false,Rural,1,0,0,0,0,0,21.48537,-88.51033,false,0
+0280148,028,Dzilam de Bravo,"",false,Rural,2,0,0,0,0,0,21.38955,-88.91008,false,0
+0280151,028,Dzilam de Bravo,"",false,Rural,1,0,0,0,0,0,21.3865,-88.9263,false,0
+0280152,028,Dzilam de Bravo,"",false,Rural,5,0,0,0,0,0,21.38583,-88.92639,false,0
+0280153,028,Dzilam de Bravo,"",false,Rural,1,0,0,0,0,0,21.38724,-88.91885,false,0
+0280158,028,Dzilam de Bravo,"",false,Rural,2,0,0,0,0,0,21.356,-88.85462,false,0
+0280161,028,Dzilam de Bravo,"",false,Rural,5,0,0,0,0,0,21.37704,-88.89754,false,0
+0280166,028,Dzilam de Bravo,"",false,Rural,18,1,0,0,3,3,21.37825,-88.89538,false,0
+0290001,029,Dzilam González,Dzilam González,false,Urbana,6169,552,285,314,676,2021,21.28013,-88.92974,true,549
+0290013,029,Dzilam González,"",false,Rural,5,0,0,0,0,0,21.38956,-88.61752,false,0
+0290015,029,Dzilam González,"",false,Rural,3,0,0,0,0,0,21.39604,-88.49081,false,0
+0290017,029,Dzilam González,"",false,Rural,2,0,0,0,0,0,21.40716,-88.53957,false,0
+0290023,029,Dzilam González,"",false,Rural,1,0,0,0,0,0,21.3397,-88.58546,false,0
+0290024,029,Dzilam González,"",false,Rural,1,0,0,0,0,0,21.38828,-88.51266,false,0
+0290031,029,Dzilam González,"",false,Rural,2,0,0,0,0,0,21.36722,-88.51389,false,0
+0290034,029,Dzilam González,"",false,Rural,1,0,0,0,0,0,21.39092,-88.56696,false,0
+0290045,029,Dzilam González,"",false,Rural,4,0,0,0,0,0,21.37846,-88.50094,false,0
+0290048,029,Dzilam González,"",false,Rural,4,0,0,0,0,0,21.34418,-88.62382,false,0
+0290071,029,Dzilam González,"",false,Rural,8,0,0,0,0,0,21.27273,-88.91435,false,0
+0290074,029,Dzilam González,"",false,Rural,2,0,0,0,0,0,21.35339,-88.62793,false,0
+0290084,029,Dzilam González,"",false,Rural,5,0,0,0,0,0,21.36061,-88.53725,false,0
+0290099,029,Dzilam González,"",false,Rural,1,0,0,0,0,0,21.35774,-88.69509,false,0
+0290105,029,Dzilam González,"",false,Rural,1,0,0,0,0,0,21.31194,-88.66832,false,0
+0290119,029,Dzilam González,"",false,Rural,2,0,0,0,0,0,21.35616,-88.65121,false,0
+0290124,029,Dzilam González,"",false,Rural,2,0,0,0,0,0,21.35179,-88.65922,false,0
+0290131,029,Dzilam González,"",false,Rural,3,0,0,0,0,0,21.37518,-88.57449,false,0
+0290136,029,Dzilam González,"",false,Rural,3,0,0,0,0,0,21.32828,-88.58374,false,0
+0290137,029,Dzilam González,"",false,Rural,2,0,0,0,0,0,21.40187,-88.53593,false,0
+0290140,029,Dzilam González,"",false,Rural,4,0,0,0,0,0,21.41158,-88.49392,false,0
+0290142,029,Dzilam González,"",false,Rural,2,0,0,0,0,0,21.38334,-88.69577,false,0
+0290152,029,Dzilam González,"",false,Rural,1,0,0,0,0,0,21.39241,-88.69657,false,0
+0290158,029,Dzilam González,"",false,Rural,1,0,0,0,0,0,21.3321,-88.55598,false,0
+0290183,029,Dzilam González,"",false,Rural,1,0,0,0,0,0,21.35686,-88.61091,false,0
+0290188,029,Dzilam González,"",false,Rural,1,0,0,0,0,0,21.34501,-88.67183,false,0
+0290199,029,Dzilam González,"",false,Rural,1,0,0,0,0,0,21.37381,-88.69415,false,0
+0290202,029,Dzilam González,"",false,Rural,2,0,0,0,0,0,21.3316,-88.57953,false,0
+0290203,029,Dzilam González,"",false,Rural,4,0,0,0,0,0,21.35462,-88.52501,false,0
+0290241,029,Dzilam González,"",false,Rural,1,0,0,0,0,0,21.37672,-88.5844,false,0
+0290259,029,Dzilam González,"",false,Rural,1,0,0,0,0,0,21.22625,-88.93595,false,0
+0300001,030,Dzitás,Dzitás,false,Urbana,3204,344,198,208,375,345,20.83987,-88.52782,true,442
+0300008,030,Dzitás,Xocempich,false,Rural,749,69,43,29,80,69,20.77137,-88.57181,false,0
+0300063,030,Dzitás,"",false,Rural,4,0,0,0,0,0,20.8705,-88.46185,false,0
+0300076,030,Dzitás,"",false,Rural,58,7,3,3,5,12,20.72941,-88.54757,false,0
+0310001,031,Dzoncauich,Dzoncauich,false,Rural,2352,217,128,126,234,188,21.12916,-88.89093,true,161
+0310002,031,Dzoncauich,Chacmay,false,Rural,459,35,24,30,57,5,21.05099,-88.89251,false,0
+0310038,031,Dzoncauich,"",false,Rural,5,0,0,0,0,0,21.15907,-88.86246,false,0
+0310069,031,Dzoncauich,"",false,Rural,2,0,0,0,0,0,21.11621,-88.88457,false,0
+0320001,032,Espita,Espita,false,Urbana,12320,1323,763,826,1650,2275,21.01105,-88.30682,true,1404
+0320002,032,Espita,Holcá,false,Rural,621,53,24,39,82,99,21.09186,-88.26872,false,0
+0320003,032,Espita,Kunché,false,Rural,894,108,68,79,136,49,20.90983,-88.30414,false,0
+0320004,032,Espita,Nacuché,false,Rural,1403,179,96,99,198,217,20.92323,-88.29648,false,0
+0320005,032,Espita,San Pedro Chenchelá,false,Rural,321,35,32,32,57,90,20.8748,-88.31408,false,0
+0320006,032,Espita,"",false,Rural,25,1,0,0,5,2,21.09299,-88.29681,false,0
+0320007,032,Espita,Tuzik,false,Rural,399,37,23,16,36,24,21.11302,-88.47207,false,0
+0320008,032,Espita,X-Ualtez,false,Rural,314,29,14,14,43,15,21.12337,-88.47233,false,0
+0320009,032,Espita,Xuilub,false,Rural,437,46,31,28,68,85,20.9168,-88.42057,false,0
+0320023,032,Espita,"",false,Rural,1,0,0,0,0,0,20.97881,-88.30837,false,0
+0320028,032,Espita,"",false,Rural,3,0,0,0,0,0,21.07313,-88.37859,false,0
+0320054,032,Espita,"",false,Rural,1,0,0,0,0,0,21.08061,-88.4404,false,0
+0320086,032,Espita,"",false,Rural,2,0,0,0,0,0,21.09194,-88.40318,false,0
+0320088,032,Espita,"",false,Rural,2,0,0,0,0,0,21.08527,-88.43762,false,0
+0320098,032,Espita,"",false,Rural,2,0,0,0,0,0,21.11637,-88.32816,false,0
+0320103,032,Espita,"",false,Rural,1,0,0,0,0,0,21.17011,-88.46187,false,0
+0320111,032,Espita,"",false,Rural,2,0,0,0,0,0,20.9828,-88.45533,false,0
+0320112,032,Espita,"",false,Rural,5,0,0,0,0,0,21.11944,-88.27013,false,0
+0320128,032,Espita,"",false,Rural,4,0,0,0,0,0,21.15411,-88.46605,false,0
+0320133,032,Espita,"",false,Rural,1,0,0,0,0,0,21.14905,-88.46652,false,0
+0320135,032,Espita,"",false,Rural,2,0,0,0,0,0,21.00719,-88.29111,false,0
+0320136,032,Espita,"",false,Rural,1,0,0,0,0,0,21.14146,-88.46626,false,0
+0320138,032,Espita,"",false,Rural,2,0,0,0,0,0,21.16445,-88.46752,false,0
+0320140,032,Espita,"",false,Rural,1,0,0,0,0,0,21.09377,-88.28792,false,0
+0320141,032,Espita,"",false,Rural,2,0,0,0,0,0,21.10988,-88.30699,false,0
+0320173,032,Espita,"",false,Rural,6,0,0,0,0,0,21.01259,-88.29298,false,0
+0320185,032,Espita,"",false,Rural,2,0,0,0,0,0,21.13206,-88.27854,false,0
+0320189,032,Espita,"",false,Rural,3,0,0,0,0,0,21.11972,-88.47076,false,0
+0320196,032,Espita,"",false,Rural,2,0,0,0,0,0,20.98952,-88.31854,false,0
+0330001,033,Halachó,Halachó,false,Urbana,10183,965,485,548,1118,2729,20.47775,-90.08223,true,864
+0330002,033,Halachó,Cepeda,false,Urbana,3685,449,213,189,425,732,20.50615,-90.10961,true,414
+0330003,033,Halachó,Cuch Holoch,false,Rural,2404,266,119,129,304,474,20.43543,-90.09745,false,0
+0330004,033,Halachó,Kancabchén,false,Rural,541,54,30,31,79,11,20.52593,-90.13814,false,0
+0330005,033,Halachó,San Mateo,false,Rural,312,37,19,7,41,33,20.59081,-90.21299,false,0
+0330006,033,Halachó,Santa María Acú,false,Rural,1512,159,87,80,170,266,20.54778,-90.16354,true,1
+0330007,033,Halachó,Sihó,false,Rural,1735,153,76,85,218,506,20.48662,-90.16311,false,0
+0330008,033,Halachó,Dzidzibachí,false,Rural,850,104,61,47,85,327,20.57024,-90.12642,false,0
+0330044,033,Halachó,"",false,Rural,13,0,0,0,0,0,20.44768,-90.08775,false,0
+0330077,033,Halachó,"",false,Rural,1,0,0,0,0,0,20.45597,-90.08788,false,0
+0330087,033,Halachó,"",false,Rural,7,0,0,0,0,0,20.43634,-90.10928,false,0
+0330089,033,Halachó,"",false,Rural,4,0,0,0,0,0,20.50944,-90.0725,false,0
+0330101,033,Halachó,"",false,Rural,1,0,0,0,0,0,20.50446,-90.21496,false,0
+0330119,033,Halachó,"",false,Rural,1,0,0,0,0,0,20.50887,-90.0699,false,0
+0330121,033,Halachó,"",false,Rural,6,0,0,0,0,0,20.45483,-90.08598,false,0
+0340001,034,Hocabá,Hocabá,false,Urbana,4397,420,214,256,498,902,20.81624,-89.2451,true,277
+0340003,034,Hocabá,Sahcabá,false,Rural,2085,269,99,104,264,216,20.79216,-89.18238,false,0
+0340015,034,Hocabá,"",false,Rural,4,0,0,0,0,0,20.82314,-89.25539,false,0
+0340016,034,Hocabá,"",false,Rural,3,0,0,0,0,0,20.8299,-89.24921,false,0
+0340024,034,Hocabá,"",false,Rural,1,0,0,0,0,0,20.8167,-89.26182,false,0
+0340027,034,Hocabá,"",false,Rural,1,0,0,0,0,0,20.76551,-89.16365,false,0
+0340047,034,Hocabá,"",false,Rural,8,0,1,1,0,0,20.80882,-89.23888,false,0
+0340049,034,Hocabá,"",false,Rural,5,0,0,0,0,0,20.80415,-89.24972,false,0
+0340053,034,Hocabá,"",false,Rural,2,0,0,0,0,0,20.82067,-89.22816,false,0
+0340059,034,Hocabá,"",false,Rural,8,0,0,0,0,0,20.82332,-89.23899,false,0
+0350001,035,Hoctún,Hoctún,false,Urbana,5151,484,253,234,592,1315,20.86521,-89.20207,true,374
+0350004,035,Hoctún,"",false,Rural,5,0,0,0,0,0,20.91245,-89.19636,false,0
+0350007,035,Hoctún,San José Oriente,false,Rural,1217,113,78,56,187,59,20.85935,-89.10293,false,0
+0350008,035,Hoctún,"",false,Rural,2,0,0,0,0,0,20.86619,-89.22922,false,0
+0350024,035,Hoctún,"",false,Rural,2,0,0,0,0,0,20.85148,-89.22048,false,0
+0350038,035,Hoctún,"",false,Rural,4,0,0,0,0,0,20.88256,-89.20102,false,0
+0350053,035,Hoctún,"",false,Rural,3,0,0,0,0,0,20.8704,-89.22641,true,1
+0360001,036,Homún,Homún,false,Urbana,6810,652,349,341,866,2024,20.73952,-89.28575,true,465
+0360007,036,Homún,"",false,Rural,30,3,2,0,8,21,20.72968,-89.26096,false,0
+0360010,036,Homún,Polabán,false,Rural,100,7,2,5,12,11,20.73271,-89.21959,false,0
+0360012,036,Homún,San Isidro Ochil,false,Rural,1104,104,56,58,137,154,20.6365,-89.34209,false,0
+0360036,036,Homún,"",false,Rural,1,0,0,0,0,0,20.72749,-89.27407,false,0
+0360046,036,Homún,"",false,Rural,11,0,1,0,0,11,20.58193,-89.1404,false,0
+0360055,036,Homún,"",false,Rural,1,0,0,0,0,0,20.73002,-89.27414,false,0
+0360057,036,Homún,"",false,Rural,7,0,0,0,0,0,20.73482,-89.29675,false,0
+0360058,036,Homún,"",false,Rural,8,0,0,0,0,0,20.73387,-89.29668,false,0
+0360071,036,Homún,"",false,Rural,3,0,0,0,0,0,20.73397,-89.29573,false,0
+0360072,036,Homún,"",false,Rural,5,0,0,0,0,0,20.73355,-89.29765,false,0
+0360075,036,Homún,"",false,Rural,1,0,0,0,0,0,20.72596,-89.27706,false,0
+0360077,036,Homún,"",false,Rural,3,0,0,0,0,0,20.72947,-89.27407,false,0
+0360080,036,Homún,"",false,Rural,2,0,0,0,0,0,20.74543,-89.27921,false,0
+0360083,036,Homún,"",false,Rural,4,0,0,0,0,0,20.73774,-89.29725,false,0
+0370001,037,Huhí,Huhí,false,Urbana,5194,512,254,267,600,826,20.72499,-89.1622,true,521
+0370002,037,Huhí,"",false,Rural,55,1,1,1,4,3,20.63847,-89.12393,false,0
+0370082,037,Huhí,"",false,Rural,1,0,0,0,0,0,20.72685,-89.14837,false,0
+0380001,038,Hunucmá,Hunucmá,false,Urbana,28412,2974,1537,1480,3350,7007,21.01615,-89.87705,true,1836
+0380002,038,Hunucmá,Hunkanab,false,Rural,619,79,38,31,60,78,20.96475,-89.85707,false,0
+0380003,038,Hunucmá,San Antonio Chel,false,Rural,202,16,5,7,19,29,20.99686,-89.81389,false,0
+0380004,038,Hunucmá,Sisal,false,Rural,2078,217,115,118,219,410,21.1649,-90.03254,true,241
+0380005,038,Hunucmá,Texán de Palomeque,false,Urbana,3812,463,211,215,503,502,20.93205,-89.82973,true,156
+0380073,038,Hunucmá,"",false,Rural,3,0,0,0,0,0,21.04689,-89.92984,false,0
+0380162,038,Hunucmá,"",false,Rural,1,0,0,0,0,0,21.00042,-89.89332,false,0
+0380173,038,Hunucmá,"",false,Rural,1,0,0,0,0,0,20.9985,-89.89947,false,0
+0380179,038,Hunucmá,"",false,Rural,2,0,0,0,0,0,20.99953,-89.83935,false,0
+0380180,038,Hunucmá,"",false,Rural,5,0,0,0,0,0,20.99151,-89.83949,false,0
+0380185,038,Hunucmá,"",false,Rural,1,0,0,0,0,0,21.17901,-89.98795,false,0
+0380201,038,Hunucmá,"",false,Rural,1,0,0,0,0,0,21.05928,-89.93529,false,0
+0390001,039,Ixil,Ixil,false,Urbana,4115,383,210,198,528,1221,21.153,-89.48121,true,325
+0390002,039,Ixil,"",false,Rural,2,0,0,0,0,0,21.19821,-89.47634,false,0
+0390022,039,Ixil,"",false,Rural,10,1,0,0,1,10,21.14758,-89.48881,false,0
+0390023,039,Ixil,"",false,Rural,27,5,0,4,2,9,21.31925,-89.47104,false,0
+0390030,039,Ixil,"",false,Rural,6,0,1,0,0,1,21.1465,-89.46758,false,0
+0390032,039,Ixil,"",false,Rural,1,0,0,0,0,0,21.13831,-89.48762,false,0
+0390035,039,Ixil,"",false,Rural,18,2,0,2,2,9,21.14061,-89.48191,false,0
+0390047,039,Ixil,"",false,Rural,6,0,0,0,0,0,21.14539,-89.46165,false,0
+0390048,039,Ixil,"",false,Rural,1,0,0,0,0,0,21.14176,-89.46229,false,0
+0400001,040,Izamal,Izamal,false,Urbana,17841,1896,946,862,1992,4111,20.933,-89.01972,true,1805
+0400003,040,Izamal,Citilcum,false,Rural,2339,240,117,112,296,299,20.95178,-89.11854,true,1
+0400004,040,Izamal,Cuauhtémoc,false,Rural,721,104,48,42,84,63,20.88758,-89.00079,false,0
+0400005,040,Izamal,"",false,Rural,1,0,0,0,0,0,20.95932,-89.02315,false,0
+0400008,040,Izamal,"",false,Rural,2,0,0,0,0,0,20.90482,-89.00326,false,0
+0400024,040,Izamal,Sitilpech,false,Rural,1923,205,116,71,184,363,20.94072,-88.95746,false,0
+0400028,040,Izamal,Xanabá,false,Rural,1538,172,80,106,211,192,20.83627,-89.01411,false,0
+0400041,040,Izamal,Kimbilá,false,Urbana,4130,415,219,243,479,536,20.93463,-89.12523,true,905
+0400045,040,Izamal,"",false,Rural,2,0,0,0,0,0,20.90892,-88.87537,false,0
+0400056,040,Izamal,"",false,Rural,2,0,0,0,0,0,20.90857,-88.87051,false,0
+0400067,040,Izamal,"",false,Rural,4,0,0,0,0,0,20.97068,-88.9821,false,0
+0400069,040,Izamal,"",false,Rural,1,0,0,0,0,0,20.83225,-89.03697,false,0
+0400117,040,Izamal,"",false,Rural,3,0,0,0,0,0,20.92217,-88.91105,false,0
+0400140,040,Izamal,"",false,Rural,4,0,0,0,0,0,20.89436,-88.88828,false,0
+0400149,040,Izamal,"",false,Rural,1,0,0,0,0,0,20.94168,-89.04293,false,0
+0400163,040,Izamal,"",false,Rural,2,0,0,0,0,0,20.93717,-88.98269,false,0
+0400168,040,Izamal,"",false,Rural,1,0,0,0,0,0,20.93622,-88.99009,false,0
+0400171,040,Izamal,"",false,Rural,4,0,0,0,0,0,20.91812,-89.0236,false,0
+0400173,040,Izamal,"",false,Rural,1,0,0,0,0,0,20.94956,-89.01249,false,0
+0400175,040,Izamal,"",false,Rural,3,0,0,0,0,0,20.95031,-89.10967,false,0
+0400179,040,Izamal,"",false,Rural,2,0,0,0,0,0,20.96746,-88.98457,false,0
+0400202,040,Izamal,"",false,Rural,2,0,0,0,0,0,20.92632,-88.9166,false,0
+0400204,040,Izamal,"",false,Rural,2,0,0,0,0,0,20.95375,-89.0307,false,0
+0400205,040,Izamal,"",false,Rural,3,0,0,0,0,0,20.92694,-89.04181,false,0
+0400206,040,Izamal,"",false,Rural,3,0,0,0,0,0,20.93419,-88.99708,false,0
+0400208,040,Izamal,"",false,Rural,3,0,0,0,0,0,20.94994,-89.00268,false,0
+0400213,040,Izamal,"",false,Rural,1,0,0,0,0,0,20.96225,-88.99684,false,0
+0400218,040,Izamal,"",false,Rural,5,0,0,0,0,0,20.91505,-89.14954,false,0
+0400222,040,Izamal,"",false,Rural,3,0,0,0,0,0,20.93782,-88.9649,false,0
+0400223,040,Izamal,"",false,Rural,6,0,0,0,0,0,20.92888,-89.11884,false,0
+0400224,040,Izamal,"",false,Rural,2,0,0,0,0,0,20.93603,-88.99208,false,0
+0410001,041,Kanasín,Kanasín,true,Urbana,139753,15791,7665,7337,16835,36967,20.93464,-89.55806,true,5694
+0410003,041,Kanasín,San Antonio Tehuitz,true,Rural,712,55,31,43,94,79,20.90042,-89.52071,false,0
+0410006,041,Kanasín,Teya,true,Rural,750,76,46,33,95,132,20.93638,-89.52275,true,10
+0410008,041,Kanasín,"",true,Rural,1,0,0,0,0,0,20.88923,-89.50856,false,0
+0410021,041,Kanasín,"",true,Rural,1,0,0,0,0,0,20.92286,-89.49914,true,2
+0410040,041,Kanasín,"",true,Rural,4,0,0,0,0,0,20.91835,-89.49033,false,0
+0410051,041,Kanasín,"",true,Rural,9,0,0,0,0,0,20.94596,-89.52899,false,0
+0410054,041,Kanasín,"",true,Rural,5,0,0,0,0,0,20.89544,-89.51381,false,0
+0410130,041,Kanasín,"",true,Rural,6,0,0,0,0,0,20.89696,-89.5172,false,0
+0410131,041,Kanasín,"",true,Rural,2,0,0,0,0,0,20.89745,-89.51569,false,0
+0410135,041,Kanasín,Dzoyolá,true,Rural,469,74,18,19,42,118,20.90309,-89.58515,false,0
+0410141,041,Kanasín,"",true,Rural,1,0,0,0,0,0,20.92847,-89.53428,false,0
+0410176,041,Kanasín,"",true,Rural,4,0,0,0,0,0,20.88245,-89.52759,false,0
+0410190,041,Kanasín,"",true,Rural,2,0,0,0,0,0,20.92024,-89.60242,false,0
+0410205,041,Kanasín,"",true,Rural,8,0,0,0,0,0,20.92749,-89.52574,false,0
+0410231,041,Kanasín,"",true,Rural,1,0,0,0,0,0,20.96029,-89.50991,false,0
+0410243,041,Kanasín,Jardines de Tahdzibichén,true,Rural,183,14,18,8,17,41,20.90152,-89.59545,false,0
+0410266,041,Kanasín,"",true,Rural,3,0,0,0,0,0,20.92652,-89.50391,true,2
+0410287,041,Kanasín,"",true,Rural,9,0,0,0,0,0,20.90434,-89.52411,false,0
+0410288,041,Kanasín,"",true,Rural,4,0,0,0,0,0,20.95827,-89.52893,false,0
+0410290,041,Kanasín,"",true,Rural,1,0,0,0,0,0,20.92216,-89.55064,false,0
+0410292,041,Kanasín,"",true,Rural,1,0,0,0,0,0,20.92862,-89.52959,false,0
+0410309,041,Kanasín,"",true,Rural,2,0,0,0,0,0,20.90433,-89.58827,false,0
+0410312,041,Kanasín,"",true,Rural,4,0,0,0,0,0,20.86801,-89.5346,false,0
+0410323,041,Kanasín,"",true,Rural,1,0,0,0,0,0,20.96146,-89.51438,false,0
+0410326,041,Kanasín,"",true,Rural,3,0,0,0,0,0,20.91473,-89.56776,false,0
+0420001,042,Kantunil,Kantunil,false,Urbana,3573,388,204,177,402,812,20.79644,-89.03652,true,249
+0420002,042,Kantunil,Holcá,false,Rural,1964,235,100,109,218,845,20.75666,-88.92941,true,4
+0420018,042,Kantunil,"",false,Rural,1,0,0,0,0,0,20.76134,-89.00329,false,0
+0420042,042,Kantunil,"",false,Rural,3,0,0,0,0,0,20.7918,-89.01884,false,0
+0420055,042,Kantunil,"",false,Rural,5,0,0,0,0,0,20.7915,-89.04383,false,0
+0420059,042,Kantunil,"",false,Rural,2,0,0,0,0,0,20.79188,-89.02252,false,0
+0420061,042,Kantunil,"",false,Rural,5,0,0,0,0,0,20.76187,-88.92905,false,0
+0430001,043,Kaua,Kaua,false,Urbana,2879,362,168,180,376,585,20.62009,-88.41462,true,358
+0430003,043,Kaua,"",false,Rural,20,2,0,2,5,2,20.57429,-88.44121,false,0
+0430006,043,Kaua,Dzeal,false,Rural,457,61,28,25,60,18,20.56632,-88.43173,false,0
+0430012,043,Kaua,"",false,Rural,10,0,1,0,3,0,20.59757,-88.44302,false,0
+0430022,043,Kaua,"",false,Rural,2,0,0,0,0,0,20.62394,-88.43015,true,1
+0430023,043,Kaua,"",false,Rural,10,0,0,0,4,1,20.65885,-88.41089,false,0
+0430037,043,Kaua,"",false,Rural,2,0,0,0,0,0,20.64163,-88.41625,false,0
+0430043,043,Kaua,"",false,Rural,8,0,0,0,0,0,20.62446,-88.39487,false,0
+0430044,043,Kaua,"",false,Rural,15,3,3,1,1,6,20.52925,-88.53096,false,0
+0430047,043,Kaua,"",false,Rural,2,0,0,0,0,0,20.6309,-88.39502,false,0
+0440001,044,Kinchil,Kinchil,false,Urbana,7190,773,364,362,906,1081,20.91646,-89.94758,true,391
+0440002,044,Kinchil,Tamchén,false,Rural,333,32,23,24,52,26,20.87544,-89.93164,true,1
+0440059,044,Kinchil,"",false,Rural,2,0,0,0,0,0,20.93094,-89.9313,false,0
+0440106,044,Kinchil,"",false,Rural,4,0,0,0,0,0,20.91019,-89.93678,false,0
+0440110,044,Kinchil,"",false,Rural,1,0,0,0,0,0,20.91945,-89.96173,false,0
+0450001,045,Kopomá,Kopomá,false,Rural,2211,197,125,96,233,599,20.64897,-89.89953,true,149
+0450002,045,Kopomá,San Bernardo,false,Rural,466,46,25,21,43,74,20.63628,-89.9522,false,0
+0460001,046,Mama,Mama,false,Urbana,3189,342,151,144,379,682,20.4774,-89.36558,true,493
+0460018,046,Mama,"",false,Rural,6,0,0,0,0,0,20.47717,-89.37418,false,0
+0460060,046,Mama,"",false,Rural,2,0,0,0,0,0,20.47916,-89.37444,false,0
+0460065,046,Mama,"",false,Rural,99,16,9,4,12,26,20.52586,-89.33843,false,0
+0470001,047,Maní,Maní,false,Urbana,4715,497,216,234,559,462,20.3877,-89.39297,true,807
+0470009,047,Maní,Tipikal,false,Rural,1047,112,45,46,111,58,20.40675,-89.34469,true,1
+0470012,047,Maní,"",false,Rural,1,0,0,0,0,0,20.33058,-89.39512,false,0
+0470016,047,Maní,"",false,Rural,5,0,0,0,0,0,20.33753,-89.3924,false,0
+0470022,047,Maní,"",false,Rural,1,0,0,0,0,0,20.37646,-89.38401,false,0
+0470040,047,Maní,"",false,Rural,5,0,0,0,0,0,20.38818,-89.40768,false,0
+0470041,047,Maní,"",false,Rural,2,0,0,0,0,0,20.38876,-89.40866,false,0
+0470058,047,Maní,Pozo Nueve,false,Rural,178,34,10,8,17,31,20.32126,-89.40046,true,1
+0470062,047,Maní,"",false,Rural,3,0,0,0,0,0,20.32626,-89.39741,false,0
+0470067,047,Maní,"",false,Rural,3,0,0,0,0,0,20.33366,-89.39144,false,0
+0470068,047,Maní,"",false,Rural,6,0,0,0,0,0,20.33551,-89.40633,false,0
+0470069,047,Maní,"",false,Rural,2,0,0,0,0,0,20.34172,-89.37664,false,0
+0480001,048,Maxcanú,Maxcanú,false,Urbana,13965,1320,734,762,1747,2925,20.58506,-90.00064,true,983
+0480002,048,Maxcanú,Coahuila (Santa Teresa Coahuila),false,Rural,552,54,35,26,61,137,20.66544,-90.16987,true,1
+0480003,048,Maxcanú,Chactún (San José Chactún),false,Rural,125,14,6,6,25,43,20.52387,-90.00875,false,0
+0480004,048,Maxcanú,Chan Chocholá (Santa Eduviges Chan Chocholá),false,Rural,435,47,26,20,50,37,20.52358,-90.0383,false,0
+0480006,048,Maxcanú,Chunchucmil,false,Rural,1135,124,81,62,154,289,20.64363,-90.21273,false,0
+0480007,048,Maxcanú,Granada (Chican Granada),false,Rural,538,66,39,28,64,70,20.57873,-90.04745,false,0
+0480010,048,Maxcanú,Kanachén,false,Rural,332,34,18,20,30,54,20.60563,-89.8882,false,0
+0480011,048,Maxcanú,Kochol,false,Rural,1767,190,95,117,226,117,20.62016,-90.15922,true,2
+0480012,048,Maxcanú,Paraíso,false,Rural,723,86,38,38,81,86,20.6754,-90.11771,false,0
+0480014,048,Maxcanú,San Fernando,false,Rural,303,32,18,25,37,20,20.65038,-90.06763,false,0
+0480017,048,Maxcanú,San Rafael,false,Rural,1560,225,97,91,238,197,20.70514,-90.15779,false,0
+0480018,048,Maxcanú,Santa Cruz,false,Rural,151,17,10,10,5,11,20.58542,-89.95833,false,0
+0480020,048,Maxcanú,Santa Rosa (Santa Rosa de Lima),false,Rural,1022,95,52,65,122,151,20.60618,-90.08837,true,1
+0480021,048,Maxcanú,Santo Domingo,false,Rural,1346,133,70,77,184,471,20.60016,-90.11503,false,0
+0480023,048,Maxcanú,"",false,Rural,1,0,0,0,0,0,20.69723,-90.05668,false,0
+0480056,048,Maxcanú,"",false,Rural,1,0,0,0,0,0,20.63249,-90.17725,false,0
+0480059,048,Maxcanú,"",false,Rural,7,0,0,0,0,0,20.57314,-89.9996,false,0
+0480063,048,Maxcanú,"",false,Rural,1,0,0,0,0,0,20.59113,-90.01815,false,0
+0480080,048,Maxcanú,"",false,Rural,3,0,0,0,0,0,20.59063,-90.01615,false,0
+0480094,048,Maxcanú,"",false,Rural,2,0,0,0,0,0,20.62442,-90.01336,false,0
+0480112,048,Maxcanú,"",false,Rural,4,0,0,0,0,0,20.69844,-90.16402,false,0
+0480161,048,Maxcanú,"",false,Rural,1,0,0,0,0,0,20.6721,-90.11039,false,0
+0480165,048,Maxcanú,"",false,Rural,1,0,0,0,0,0,20.60034,-90.00248,false,0
+0480169,048,Maxcanú,"",false,Rural,1,0,0,0,0,0,20.55494,-89.98385,false,0
+0480170,048,Maxcanú,"",false,Rural,3,0,0,0,0,0,20.60159,-89.98109,false,0
+0480175,048,Maxcanú,"",false,Rural,4,0,0,0,0,0,20.60438,-90.00479,false,0
+0480185,048,Maxcanú,"",false,Rural,1,0,0,0,0,0,20.60009,-90.02149,false,0
+0480192,048,Maxcanú,"",false,Rural,2,0,0,0,0,0,20.60233,-90.02599,false,0
+0480193,048,Maxcanú,"",false,Rural,2,0,0,0,0,0,20.60566,-90.00863,false,0
+0480194,048,Maxcanú,"",false,Rural,3,0,0,0,0,0,20.59448,-90.01591,false,0
+0490001,049,Mayapán,Mayapán,false,Urbana,3956,543,262,282,552,920,20.46874,-89.21517,true,824
+0490008,049,Mayapán,"",false,Rural,2,0,0,0,0,0,20.47678,-89.2207,false,0
+0490029,049,Mayapán,"",false,Rural,2,0,0,0,0,0,20.49674,-89.20399,false,0
+0490063,049,Mayapán,"",false,Rural,2,0,0,0,0,0,20.55607,-89.16661,false,0
+0490064,049,Mayapán,"",false,Rural,3,0,0,0,0,0,20.55396,-89.16916,false,0
+0500001,050,Mérida,Mérida,true,Urbana,921771,74223,38409,40650,109047,202023,20.96754,-89.62439,true,55097
+0500075,050,Mérida,Caucel,true,Urbana,8823,880,478,481,1138,2649,21.01566,-89.70603,true,498
+0500076,050,Mérida,Cosgaya,true,Rural,809,92,40,32,94,143,21.09791,-89.70476,false,0
+0500077,050,Mérida,Chablekal,true,Urbana,5034,466,274,255,631,1602,21.09604,-89.57667,true,227
+0500079,050,Mérida,Chalmuch,true,Rural,591,54,38,32,74,142,20.97269,-89.72897,false,0
+0500081,050,Mérida,Cheumán,true,Rural,218,19,13,13,25,48,21.06708,-89.70653,true,1
+0500084,050,Mérida,Cholul,true,Urbana,11745,986,521,480,1210,2840,21.04294,-89.557,true,446
+0500086,050,Mérida,Dzibilchaltún,true,Rural,152,9,4,4,22,34,21.09846,-89.59854,true,1
+0500087,050,Mérida,Dzidzilché,true,Rural,267,28,7,11,36,91,21.15236,-89.68966,false,0
+0500088,050,Mérida,Dzityá,true,Rural,2369,229,122,114,288,589,21.05023,-89.67922,true,11
+0500089,050,Mérida,Dzoyaxché,true,Rural,533,53,26,31,75,58,20.78937,-89.59039,false,0
+0500090,050,Mérida,Dzununcán,true,Rural,2388,277,122,124,334,557,20.86571,-89.65348,true,4
+0500092,050,Mérida,Kikteil,true,Rural,243,29,7,6,34,45,21.12969,-89.69357,false,0
+0500093,050,Mérida,Komchén,true,Urbana,5598,532,297,288,666,1325,21.10352,-89.66174,true,320
+0500095,050,Mérida,Molas,true,Rural,2401,234,120,105,286,725,20.81641,-89.63211,true,2
+0500097,050,Mérida,Noc Ac,true,Rural,532,57,24,26,74,168,21.07889,-89.71728,false,0
+0500100,050,Mérida,Petac,true,Rural,234,20,9,12,33,75,20.76995,-89.65791,true,1
+0500102,050,Mérida,Sac-Nicté,true,Rural,387,36,17,23,54,103,21.14146,-89.58462,false,0
+0500103,050,Mérida,San Antonio Hool,true,Rural,180,16,12,9,25,30,21.0654,-89.67458,true,1
+0500108,050,Mérida,San Ignacio Tesip,true,Rural,405,39,19,20,52,65,20.84236,-89.61184,false,0
+0500111,050,Mérida,San José Tzal,true,Urbana,4428,524,216,219,530,1120,20.82527,-89.66133,true,255
+0500116,050,Mérida,San Pedro Chimay,true,Rural,1578,159,83,89,214,352,20.86555,-89.57974,false,0
+0500117,050,Mérida,Santa Cruz Palomeque,true,Rural,1237,145,68,77,185,323,20.8793,-89.65376,false,0
+0500119,050,Mérida,Santa María Chí,true,Rural,385,33,14,15,55,89,21.03386,-89.48219,false,0
+0500120,050,Mérida,Sierra Papacal,true,Rural,1556,156,58,87,204,479,21.1226,-89.72859,false,0
+0500121,050,Mérida,Sitpach,true,Rural,2226,199,92,102,270,631,21.02675,-89.52115,true,4
+0500123,050,Mérida,Susulá,true,Rural,530,52,30,26,60,138,20.97291,-89.69708,true,2
+0500124,050,Mérida,Suytunchén,true,Rural,150,8,5,9,23,41,21.10114,-89.73123,false,0
+0500125,050,Mérida,Tahdzibichén,true,Rural,855,88,34,37,94,143,20.88501,-89.59804,true,1
+0500128,050,Mérida,Temozón Norte,true,Rural,1094,88,62,59,124,219,21.06455,-89.59689,true,4
+0500129,050,Mérida,Texán Cámara,true,Rural,664,72,38,32,87,168,20.78945,-89.66575,false,0
+0500130,050,Mérida,Opichén,true,Rural,724,87,28,40,107,228,20.95017,-89.6793,false,0
+0500131,050,Mérida,Tixcacal,true,Rural,1119,104,60,75,128,194,20.94416,-89.71573,true,2
+0500132,050,Mérida,Tixcuytún,true,Rural,578,73,28,23,66,214,21.06632,-89.57023,true,2
+0500133,050,Mérida,San Antonio Tzacalá,true,Rural,715,69,32,28,80,240,20.75023,-89.6542,false,0
+0500135,050,Mérida,Xcanatún,true,Rural,1733,149,91,86,228,372,21.07555,-89.62805,true,8
+0500138,050,Mérida,Xmatkuil,true,Rural,1293,130,61,80,166,353,20.86159,-89.62503,true,5
+0500140,050,Mérida,Yaxché Casares,true,Rural,123,10,6,6,19,15,21.03458,-89.49892,false,0
+0500141,050,Mérida,Yaxnic,true,Rural,907,87,54,45,123,139,20.79074,-89.61925,false,0
+0500144,050,Mérida,Xcunyá,true,Rural,994,105,60,59,112,186,21.13264,-89.61331,false,0
+0500145,050,Mérida,"",true,Rural,70,4,4,7,11,6,21.11833,-89.63537,false,0
+0500158,050,Mérida,La Ceiba,true,Rural,1638,127,76,76,179,302,21.09426,-89.62198,false,0
+0500159,050,Mérida,"",true,Rural,58,3,0,1,4,13,21.10088,-89.60005,false,0
+0500190,050,Mérida,"",true,Rural,1,0,0,0,0,0,20.86227,-89.59748,false,0
+0500222,050,Mérida,"",true,Rural,5,0,0,0,0,0,20.86113,-89.63641,false,0
+0500224,050,Mérida,"",true,Rural,2,0,0,0,0,0,20.85963,-89.60356,false,0
+0500225,050,Mérida,"",true,Rural,14,1,0,1,3,3,21.15662,-89.62637,false,0
+0500228,050,Mérida,"",true,Rural,1,0,0,0,0,0,21.10074,-89.56028,false,0
+0500238,050,Mérida,Tamanché,true,Rural,649,52,37,25,90,144,21.13892,-89.64141,true,2
+0500249,050,Mérida,"",true,Rural,3,0,0,0,0,0,20.86337,-89.60748,false,0
+0500254,050,Mérida,"",true,Rural,4,0,0,0,0,0,21.10111,-89.68337,false,0
+0500268,050,Mérida,Oncán,true,Rural,774,73,25,35,89,204,20.96498,-89.48349,false,0
+0500305,050,Mérida,"",true,Rural,1,0,0,0,0,0,20.8562,-89.59707,false,0
+0500306,050,Mérida,"",true,Rural,6,0,0,0,0,0,20.86015,-89.59766,false,0
+0500323,050,Mérida,"",true,Rural,6,0,0,0,0,0,20.83448,-89.65152,false,0
+0500336,050,Mérida,Hunxectamán,true,Rural,177,16,9,6,11,51,20.88318,-89.55863,false,0
+0500345,050,Mérida,"",true,Rural,4,0,0,0,0,0,21.06442,-89.58932,false,0
+0500346,050,Mérida,"",true,Rural,3,0,0,0,0,0,21.05519,-89.57113,false,0
+0500414,050,Mérida,"",true,Rural,93,4,3,9,11,15,21.09061,-89.63223,true,2
+0500438,050,Mérida,"",true,Rural,3,0,0,0,0,0,20.90033,-89.60486,false,0
+0500445,050,Mérida,"",true,Rural,4,0,0,0,0,0,20.86029,-89.63326,false,0
+0500496,050,Mérida,"",true,Rural,2,0,0,0,0,0,20.87289,-89.58843,false,0
+0500528,050,Mérida,Jardines de Tahdzibichén,true,Rural,259,32,19,8,29,95,20.89867,-89.59962,false,0
+0500561,050,Mérida,"",true,Rural,28,5,3,1,3,16,20.8703,-89.59429,false,0
+0500606,050,Mérida,"",true,Rural,4,0,0,0,0,0,21.1138,-89.61555,false,0
+0500660,050,Mérida,"",true,Rural,5,0,0,0,0,0,21.07631,-89.58466,false,0
+0500666,050,Mérida,Villas Cholul,true,Rural,332,22,15,13,35,76,21.04431,-89.53981,true,1
+0500669,050,Mérida,"",true,Rural,1,0,0,0,0,0,20.85939,-89.63789,false,0
+0500688,050,Mérida,"",true,Rural,6,0,0,0,0,0,20.8447,-89.61333,false,0
+0500693,050,Mérida,"",true,Rural,5,0,0,0,0,0,20.87518,-89.59528,false,0
+0500695,050,Mérida,"",true,Rural,8,0,0,0,0,0,20.83728,-89.6571,false,0
+0500696,050,Mérida,"",true,Rural,2,0,0,0,0,0,20.83267,-89.61447,false,0
+0500733,050,Mérida,"",true,Rural,2,0,0,0,0,0,21.13449,-89.62512,false,0
+0500735,050,Mérida,"",true,Rural,4,0,0,0,0,0,21.10343,-89.60685,false,0
+0500741,050,Mérida,"",true,Rural,6,0,0,0,0,0,21.05884,-89.57009,false,0
+0500742,050,Mérida,"",true,Rural,8,0,0,0,0,0,20.87313,-89.59512,false,0
+0500745,050,Mérida,"",true,Rural,2,0,0,0,0,0,21.10374,-89.72936,false,0
+0500749,050,Mérida,"",true,Rural,1,0,0,0,0,0,21.06274,-89.61097,false,0
+0500753,050,Mérida,"",true,Rural,30,0,0,0,7,5,21.11562,-89.63776,false,0
+0500756,050,Mérida,"",true,Rural,7,0,0,0,0,0,20.86853,-89.59515,false,0
+0500757,050,Mérida,"",true,Rural,2,0,0,0,0,0,21.10602,-89.71893,false,0
+0500758,050,Mérida,"",true,Rural,3,0,0,0,0,0,21.15193,-89.602,false,0
+0500759,050,Mérida,"",true,Rural,1,0,0,0,0,0,21.15168,-89.59907,false,0
+0500768,050,Mérida,"",true,Rural,3,0,0,0,0,0,20.85368,-89.56819,false,0
+0500775,050,Mérida,"",true,Rural,1,0,0,0,0,0,20.8989,-89.60562,false,0
+0500804,050,Mérida,"",true,Rural,4,0,0,0,0,0,21.03905,-89.56785,false,0
+0500805,050,Mérida,"",true,Rural,9,0,1,0,3,6,21.04132,-89.56963,false,0
+0500809,050,Mérida,"",true,Rural,5,0,0,0,0,0,21.05829,-89.56112,false,0
+0500812,050,Mérida,"",true,Rural,1,0,0,0,0,0,21.10634,-89.5808,false,0
+0500813,050,Mérida,"",true,Rural,9,1,0,1,1,0,21.10129,-89.56834,false,0
+0500835,050,Mérida,"",true,Rural,4,0,0,0,0,0,21.15249,-89.60138,false,0
+0500858,050,Mérida,"",true,Rural,3,0,0,0,0,0,21.05266,-89.68888,false,0
+0500862,050,Mérida,"",true,Rural,1,0,0,0,0,0,20.95136,-89.71738,false,0
+0500868,050,Mérida,"",true,Rural,4,0,0,0,0,0,20.86883,-89.5907,false,0
+0500869,050,Mérida,"",true,Rural,18,4,1,1,1,2,20.87044,-89.59028,false,0
+0500870,050,Mérida,"",true,Rural,1,0,0,0,0,0,20.85275,-89.56833,false,0
+0500872,050,Mérida,"",true,Rural,8,0,0,0,0,0,20.89272,-89.56243,false,0
+0500875,050,Mérida,"",true,Rural,6,0,0,0,0,0,20.90139,-89.60531,false,0
+0500876,050,Mérida,"",true,Rural,7,0,0,0,0,0,20.90645,-89.60627,false,0
+0500881,050,Mérida,"",true,Rural,1,0,0,0,0,0,20.89311,-89.60264,false,0
+0500885,050,Mérida,"",true,Rural,3,0,0,0,0,0,20.8947,-89.60693,false,0
+0500886,050,Mérida,"",true,Rural,5,0,0,0,0,0,20.89363,-89.609,false,0
+0500888,050,Mérida,"",true,Rural,1,0,0,0,0,0,20.90138,-89.60641,false,0
+0500893,050,Mérida,"",true,Rural,2,0,0,0,0,0,20.86709,-89.58712,false,0
+0500898,050,Mérida,"",true,Rural,4,0,0,0,0,0,20.82512,-89.61962,false,0
+0500901,050,Mérida,"",true,Rural,7,0,0,0,0,0,20.87234,-89.5904,false,0
+0500908,050,Mérida,"",true,Rural,2,0,0,0,0,0,20.84079,-89.65821,false,0
+0500914,050,Mérida,"",true,Rural,4,0,0,0,0,0,20.8991,-89.61091,false,0
+0500915,050,Mérida,"",true,Rural,34,3,4,1,5,9,21.10584,-89.59242,false,0
+0500920,050,Mérida,"",true,Rural,8,1,0,0,1,5,21.09867,-89.69974,false,0
+0500921,050,Mérida,"",true,Rural,4,0,0,0,0,0,20.87061,-89.58802,false,0
+0500929,050,Mérida,"",true,Rural,1,0,0,0,0,0,21.10251,-89.56597,false,0
+0500940,050,Mérida,"",true,Rural,2,0,0,0,0,0,20.86487,-89.63328,false,0
+0500944,050,Mérida,La Rejoyada,true,Rural,428,39,27,16,40,120,21.11996,-89.68048,false,0
+0500945,050,Mérida,Yucatán Country Club,true,Rural,2141,197,94,119,277,362,21.12073,-89.59928,true,3
+0500953,050,Mérida,"",true,Rural,5,0,0,0,0,0,21.12409,-89.68113,false,0
+0500955,050,Mérida,"",true,Rural,15,1,0,0,3,1,21.09138,-89.63184,false,0
+0500959,050,Mérida,"",true,Rural,4,0,0,0,0,0,21.11872,-89.72142,false,0
+0500965,050,Mérida,"",true,Rural,3,0,0,0,0,0,21.09963,-89.6048,false,0
+0500968,050,Mérida,"",true,Rural,3,0,0,0,0,0,20.86405,-89.57262,false,0
+0500969,050,Mérida,"",true,Rural,5,0,0,0,0,0,20.83308,-89.61443,false,0
+0500970,050,Mérida,"",true,Rural,4,0,0,0,0,0,20.86198,-89.57221,false,0
+0500971,050,Mérida,"",true,Rural,1,0,0,0,0,0,20.85924,-89.57042,false,0
+0500973,050,Mérida,"",true,Rural,1,0,0,0,0,0,20.85783,-89.57097,false,0
+0500974,050,Mérida,"",true,Rural,3,0,0,0,0,0,20.85855,-89.57062,false,0
+0500986,050,Mérida,"",true,Rural,3,0,0,0,0,0,20.79792,-89.60311,false,0
+0500994,050,Mérida,"",true,Rural,1,0,0,0,0,0,20.80814,-89.65319,false,0
+0500999,050,Mérida,"",true,Rural,5,0,0,0,0,0,20.82424,-89.61792,false,0
+0501006,050,Mérida,"",true,Rural,2,0,0,0,0,0,20.80635,-89.62131,false,0
+0501008,050,Mérida,"",true,Rural,2,0,0,0,0,0,20.81436,-89.61894,false,0
+0501012,050,Mérida,"",true,Rural,1,0,0,0,0,0,20.74904,-89.63181,false,0
+0501015,050,Mérida,"",true,Rural,4,0,0,0,0,0,20.88915,-89.61097,false,0
+0501016,050,Mérida,"",true,Rural,2,0,0,0,0,0,20.84281,-89.66169,false,0
+0501017,050,Mérida,"",true,Rural,1,0,0,0,0,0,20.78371,-89.58514,false,0
+0501019,050,Mérida,"",true,Rural,53,8,7,1,10,5,21.11274,-89.62208,false,0
+0501022,050,Mérida,"",true,Rural,5,0,0,0,0,0,21.05041,-89.53802,true,1
+0501023,050,Mérida,Altosano,true,Rural,273,24,12,7,32,58,21.12849,-89.63726,false,0
+0501024,050,Mérida,Blue Cedar [Privada Residencial],true,Rural,106,8,2,2,19,20,21.13117,-89.66219,false,0
+0501034,050,Mérida,"",true,Rural,2,0,0,0,0,0,20.81147,-89.62151,false,0
+0501035,050,Mérida,"",true,Rural,2,0,0,0,0,0,20.83522,-89.66242,false,0
+0501036,050,Mérida,"",true,Rural,1,0,0,0,0,0,20.79246,-89.58798,false,0
+0501039,050,Mérida,"",true,Rural,4,0,0,0,0,0,20.80923,-89.65282,false,0
+0501045,050,Mérida,"",true,Rural,1,0,0,0,0,0,20.79331,-89.59671,false,0
+0501047,050,Mérida,"",true,Rural,1,0,0,0,0,0,20.83768,-89.66561,false,0
+0501055,050,Mérida,"",true,Rural,3,0,0,0,0,0,20.81616,-89.65485,false,0
+0501069,050,Mérida,"",true,Rural,6,0,0,0,0,0,21.12123,-89.67158,false,0
+0501074,050,Mérida,"",true,Rural,3,0,0,0,0,0,21.13531,-89.68539,false,0
+0501076,050,Mérida,"",true,Rural,2,0,0,0,0,0,21.16068,-89.69801,false,0
+0501081,050,Mérida,"",true,Rural,2,0,0,0,0,0,21.1304,-89.736,false,0
+0501099,050,Mérida,"",true,Rural,2,0,0,0,0,0,21.14846,-89.58967,false,0
+0501108,050,Mérida,"",true,Rural,6,0,0,0,0,0,21.13476,-89.62475,false,0
+0501109,050,Mérida,"",true,Rural,6,0,0,0,0,0,21.13464,-89.62522,false,0
+0501111,050,Mérida,"",true,Rural,4,0,0,0,0,0,21.12903,-89.6199,false,0
+0501113,050,Mérida,"",true,Rural,6,0,0,0,0,0,21.12274,-89.62095,false,0
+0501115,050,Mérida,"",true,Rural,4,0,0,0,0,0,21.10453,-89.59314,false,0
+0501116,050,Mérida,"",true,Rural,7,0,0,0,0,0,21.0899,-89.58203,false,0
+0501117,050,Mérida,"",true,Rural,3,0,0,0,0,0,21.10203,-89.57268,false,0
+0501129,050,Mérida,"",true,Rural,2,0,0,0,0,0,21.09339,-89.55656,false,0
+0501130,050,Mérida,"",true,Rural,3,0,0,0,0,0,21.09476,-89.55364,false,0
+0501133,050,Mérida,"",true,Rural,6,0,0,0,0,0,20.91019,-89.60666,false,0
+0501137,050,Mérida,"",true,Rural,4,0,0,0,0,0,20.87644,-89.5967,false,0
+0501140,050,Mérida,"",true,Rural,1,0,0,0,0,0,20.84299,-89.56216,false,0
+0501142,050,Mérida,"",true,Rural,2,0,0,0,0,0,20.87796,-89.55763,false,0
+0501143,050,Mérida,"",true,Rural,3,0,0,0,0,0,20.84763,-89.56586,false,0
+0501144,050,Mérida,"",true,Rural,4,0,0,0,0,0,20.85101,-89.56497,false,0
+0501148,050,Mérida,"",true,Rural,3,0,0,0,0,0,21.04533,-89.66865,true,3
+0510001,051,Mocochá,Mocochá,false,Rural,2293,191,88,112,275,521,21.10568,-89.45206,true,154
+0510005,051,Mocochá,"",false,Rural,6,0,0,0,0,0,21.10287,-89.44447,false,0
+0510006,051,Mocochá,Tekat,false,Rural,637,57,30,34,67,100,21.09724,-89.47412,true,1
+0510007,051,Mocochá,Toó,false,Rural,439,36,16,19,35,0,21.14389,-89.45205,true,1
+0510008,051,Mocochá,"",false,Rural,2,0,0,0,0,0,21.12215,-89.45267,false,0
+0510012,051,Mocochá,"",false,Rural,4,0,0,0,0,0,21.10919,-89.43602,false,0
+0510015,051,Mocochá,"",false,Rural,2,0,0,0,0,0,21.11014,-89.43238,false,0
+0510017,051,Mocochá,"",false,Rural,7,0,0,0,0,0,21.11385,-89.44325,false,0
+0510034,051,Mocochá,"",false,Rural,2,0,0,0,0,0,21.09507,-89.4433,false,0
+0510038,051,Mocochá,"",false,Rural,16,5,1,0,1,0,21.10272,-89.45979,false,0
+0510044,051,Mocochá,"",false,Rural,2,0,0,0,0,0,21.09442,-89.46471,false,0
+0510046,051,Mocochá,"",false,Rural,1,0,0,0,0,0,21.09378,-89.47607,false,0
+0510050,051,Mocochá,"",false,Rural,1,0,0,0,0,0,21.13125,-89.45324,false,0
+0510061,051,Mocochá,"",false,Rural,2,0,0,0,0,0,21.12132,-89.45609,false,0
+0510066,051,Mocochá,"",false,Rural,5,0,0,0,0,0,21.10382,-89.44363,false,0
+0510068,051,Mocochá,"",false,Rural,10,2,1,1,0,10,21.09459,-89.45756,false,0
+0510071,051,Mocochá,"",false,Rural,1,0,0,0,0,0,21.13338,-89.45279,false,0
+0520001,052,Motul,Motul de Carrillo Puerto,false,Urbana,26081,2594,1281,1355,3060,7040,21.09555,-89.28392,true,2113
+0520002,052,Motul,Ucí,false,Rural,1212,104,50,60,125,162,21.12548,-89.27006,true,1
+0520003,052,Motul,Timul,false,Rural,1015,92,48,60,129,162,21.19315,-89.39325,true,1
+0520005,052,Motul,Sacapuc,false,Rural,658,50,29,23,87,128,21.16656,-89.35895,false,0
+0520008,052,Motul,Kopté,false,Rural,592,51,25,29,63,169,21.05404,-89.2291,true,2
+0520011,052,Motul,Kancabchén,false,Rural,386,38,19,18,41,113,21.06315,-89.23534,false,0
+0520012,052,Motul,Santa Cruz Pachón,false,Rural,243,22,14,14,31,74,21.07686,-89.2823,false,0
+0520013,052,Motul,Kambul,false,Rural,209,18,11,9,28,87,21.09472,-89.20157,false,0
+0520014,052,Motul,Mesatunich,false,Rural,713,91,47,39,92,383,21.07686,-89.20146,true,2
+0520015,052,Motul,Kaxatah,false,Rural,1202,145,59,70,163,411,21.09262,-89.25383,false,0
+0520016,052,Motul,San Pedro Cámara,false,Rural,182,22,10,8,21,85,21.0575,-89.2157,false,0
+0520017,052,Motul,San Pedro Chacabal,false,Rural,922,114,55,42,140,205,21.13558,-89.19329,false,0
+0520018,052,Motul,Tanyá,false,Rural,1013,120,51,44,114,166,21.11084,-89.25181,false,0
+0520020,052,Motul,"",false,Rural,85,6,5,4,10,20,21.17078,-89.2409,false,0
+0520021,052,Motul,Komchén Martínez,false,Rural,112,12,4,8,8,20,21.15245,-89.2641,false,0
+0520022,052,Motul,"",false,Rural,22,1,4,1,7,7,21.06951,-89.28093,false,0
+0520023,052,Motul,Kiní,false,Rural,1737,163,72,94,172,198,21.13529,-89.31593,true,1
+0520024,052,Motul,San José Hili,false,Rural,298,29,8,16,37,111,21.1321,-89.35688,false,0
+0520029,052,Motul,Kancabal,false,Rural,711,79,31,25,86,118,21.11082,-89.26009,false,0
+0520030,052,Motul,Dzununcán,false,Rural,263,24,13,15,21,59,21.10125,-89.25643,true,1
+0520032,052,Motul,"",false,Rural,2,0,0,0,0,0,21.16198,-89.27589,false,0
+0520033,052,Motul,"",false,Rural,58,1,3,5,7,12,21.09923,-89.32628,false,0
+0520041,052,Motul,"",false,Rural,3,0,0,0,0,0,21.15271,-89.33172,false,0
+0520046,052,Motul,"",false,Rural,1,0,0,0,0,0,21.17313,-89.27611,false,0
+0520052,052,Motul,"",false,Rural,1,0,0,0,0,0,21.06629,-89.27894,false,0
+0520058,052,Motul,"",false,Rural,6,0,0,0,0,0,21.18866,-89.34499,false,0
+0520075,052,Motul,"",false,Rural,1,0,0,0,0,0,21.14445,-89.27872,false,0
+0520086,052,Motul,"",false,Rural,2,0,0,0,0,0,21.1279,-89.25581,false,0
+0520089,052,Motul,"",false,Rural,5,0,0,0,0,0,21.07,-89.29131,false,0
+0520093,052,Motul,"",false,Rural,1,0,0,0,0,0,21.0777,-89.30278,false,0
+0520094,052,Motul,"",false,Rural,1,0,0,0,0,0,21.1054,-89.30254,false,0
+0520101,052,Motul,"",false,Rural,2,0,0,0,0,0,21.06492,-89.27586,false,0
+0520102,052,Motul,"",false,Rural,3,0,0,0,0,0,21.0618,-89.27701,false,0
+0520103,052,Motul,"",false,Rural,1,0,0,0,0,0,21.07722,-89.30737,false,0
+0520113,052,Motul,"",false,Rural,1,0,0,0,0,0,21.12284,-89.3508,false,0
+0520118,052,Motul,"",false,Rural,1,0,0,0,0,0,21.06318,-89.28739,false,0
+0520125,052,Motul,"",false,Rural,3,0,0,0,0,0,21.1711,-89.27603,false,0
+0520127,052,Motul,"",false,Rural,1,0,0,0,0,0,21.14966,-89.33274,false,0
+0520132,052,Motul,"",false,Rural,6,0,0,0,0,0,21.11878,-89.28526,false,0
+0520139,052,Motul,"",false,Rural,4,0,0,0,0,0,21.15223,-89.35707,false,0
+0520148,052,Motul,"",false,Rural,5,0,0,0,0,0,21.14442,-89.31373,false,0
+0520150,052,Motul,"",false,Rural,1,0,0,0,0,0,21.07931,-89.32056,false,0
+0520151,052,Motul,"",false,Rural,1,0,0,0,0,0,21.03121,-89.25105,false,0
+0520166,052,Motul,"",false,Rural,2,0,0,0,0,0,21.14028,-89.28596,false,0
+0520171,052,Motul,"",false,Rural,4,0,0,0,0,0,21.11116,-89.29654,true,1
+0520185,052,Motul,"",false,Rural,3,0,0,0,0,0,21.11776,-89.28174,false,0
+0520186,052,Motul,"",false,Rural,2,0,0,0,0,0,21.12843,-89.354,false,0
+0520191,052,Motul,"",false,Rural,1,0,0,0,0,0,21.0454,-89.26195,false,0
+0520197,052,Motul,"",false,Rural,6,0,0,0,0,0,21.11856,-89.28109,false,0
+0520198,052,Motul,"",false,Rural,2,0,0,0,0,0,21.11886,-89.28123,false,0
+0520213,052,Motul,"",false,Rural,8,0,0,0,0,0,21.15453,-89.28324,false,0
+0520216,052,Motul,"",false,Rural,2,0,0,0,0,0,21.15479,-89.27845,false,0
+0520217,052,Motul,"",false,Rural,1,0,0,0,0,0,21.07518,-89.28217,false,0
+0520219,052,Motul,"",false,Rural,3,0,0,0,0,0,21.1355,-89.2773,false,0
+0520222,052,Motul,"",false,Rural,4,0,0,0,0,0,21.18901,-89.4036,false,0
+0530001,053,Muna,Muna,false,Urbana,12553,1149,563,584,1522,3767,20.48395,-89.71338,true,844
+0530002,053,Muna,"",false,Rural,92,15,7,4,10,25,20.53238,-89.70172,false,0
+0530003,053,Muna,San José Tipceh,false,Rural,606,68,19,43,94,230,20.46207,-89.67009,true,1
+0530004,053,Muna,Yaxhá,false,Rural,224,19,9,8,24,59,20.53452,-89.66663,false,0
+0530006,053,Muna,"",false,Rural,1,0,0,0,0,0,20.4064,-89.78068,false,0
+0530018,053,Muna,"",false,Rural,5,0,0,0,0,0,20.50408,-89.75146,false,0
+0530023,053,Muna,"",false,Rural,2,0,0,0,0,0,20.47636,-89.71582,false,0
+0530026,053,Muna,"",false,Rural,1,0,0,0,0,0,20.40025,-89.77202,false,0
+0530079,053,Muna,"",false,Rural,1,0,0,0,0,0,20.5157,-89.70842,false,0
+0530080,053,Muna,"",false,Rural,4,0,0,0,0,0,20.51092,-89.70879,false,0
+0530081,053,Muna,"",false,Rural,5,0,0,0,0,0,20.49129,-89.73549,false,0
+0540001,054,Muxupip,Muxupip,false,Urbana,2590,231,111,94,291,282,21.04282,-89.32989,true,197
+0540005,054,Muxupip,"",false,Rural,38,3,3,4,3,7,21.02798,-89.308,false,0
+0540006,054,Muxupip,San Juan Koop,false,Rural,360,26,20,24,40,26,21.03066,-89.34442,false,0
+0540028,054,Muxupip,"",false,Rural,1,0,0,0,0,0,21.04735,-89.34097,false,0
+0540038,054,Muxupip,"",false,Rural,1,0,0,0,0,0,21.03333,-89.34087,false,0
+0550001,055,Opichén,Opichén,false,Urbana,5412,566,250,264,680,1650,20.55065,-89.85624,true,248
+0550002,055,Opichén,Calcehtok,false,Rural,1663,165,89,90,191,174,20.5672,-89.9122,true,1
+0550009,055,Opichén,"",false,Rural,3,0,0,0,0,0,20.57438,-89.93153,false,0
+0550056,055,Opichén,"",false,Rural,2,0,0,0,0,0,20.55249,-89.86548,false,0
+0560001,056,Oxkutzcab,Oxkutzcab,false,Urbana,26175,3166,1402,1355,3191,7236,20.30193,-89.41875,true,2304
+0560004,056,Oxkutzcab,Emiliano Zapata,false,Rural,1670,218,95,71,195,416,20.2274,-89.46709,false,0
+0560007,056,Oxkutzcab,"",false,Rural,87,11,2,2,19,6,20.08004,-89.52285,false,0
+0560010,056,Oxkutzcab,"",false,Rural,51,6,3,3,7,3,20.1765,-89.49208,false,0
+0560013,056,Oxkutzcab,Xohuayán,false,Rural,1600,175,83,80,225,65,20.18719,-89.3833,true,1
+0560014,056,Oxkutzcab,Xul,false,Rural,1434,212,83,72,167,148,20.1021,-89.46278,false,0
+0560016,056,Oxkutzcab,Yaxhachén,false,Rural,1833,242,114,120,296,698,20.05115,-89.56622,false,0
+0560018,056,Oxkutzcab,"",false,Rural,32,2,1,1,9,5,20.24769,-89.38781,false,0
+0560020,056,Oxkutzcab,"",false,Rural,1,0,0,0,0,0,20.30167,-89.39019,false,0
+0560022,056,Oxkutzcab,"",false,Rural,37,3,3,1,10,3,20.05903,-89.42259,false,0
+0560033,056,Oxkutzcab,"",false,Rural,1,0,0,0,0,0,20.03784,-89.38537,false,0
+0560036,056,Oxkutzcab,"",false,Rural,3,0,0,0,0,0,20.31961,-89.37805,false,0
+0560037,056,Oxkutzcab,Potoit,false,Rural,100,13,5,9,8,6,20.23527,-89.48844,false,0
+0560039,056,Oxkutzcab,"",false,Rural,1,0,0,0,0,0,20.20328,-89.56975,false,0
+0560042,056,Oxkutzcab,"",false,Rural,2,0,0,0,0,0,20.22662,-89.52493,false,0
+0560044,056,Oxkutzcab,"",false,Rural,2,0,0,0,0,0,20.19514,-89.37777,false,0
+0560050,056,Oxkutzcab,"",false,Rural,1,0,0,0,0,0,20.31989,-89.37426,false,0
+0560057,056,Oxkutzcab,"",false,Rural,1,0,0,0,0,0,20.15622,-89.50155,false,0
+0560064,056,Oxkutzcab,San Antonio Yaaxhom,false,Rural,156,21,5,6,20,37,20.24841,-89.47613,false,0
+0560073,056,Oxkutzcab,"",false,Rural,6,0,0,0,0,0,20.2738,-89.39406,false,0
+0560084,056,Oxkutzcab,"",false,Rural,4,0,0,0,0,0,20.28907,-89.42412,false,0
+0560087,056,Oxkutzcab,"",false,Rural,3,0,0,0,0,0,20.24303,-89.50761,false,0
+0560091,056,Oxkutzcab,"",false,Rural,24,5,1,1,0,8,20.25257,-89.45574,true,1
+0560093,056,Oxkutzcab,"",false,Rural,2,0,0,0,0,0,20.32505,-89.38468,false,0
+0560097,056,Oxkutzcab,"",false,Rural,31,8,2,4,1,4,20.18793,-89.40272,false,0
+0560099,056,Oxkutzcab,"",false,Rural,35,5,5,3,0,10,20.24649,-89.49215,false,0
+0560105,056,Oxkutzcab,"",false,Rural,24,6,2,5,2,0,20.20107,-89.44396,false,0
+0560106,056,Oxkutzcab,"",false,Rural,5,0,0,0,0,0,20.24437,-89.45818,false,0
+0560107,056,Oxkutzcab,"",false,Rural,22,3,2,1,3,15,20.23798,-89.48106,false,0
+0560108,056,Oxkutzcab,"",false,Rural,47,8,5,3,5,11,20.11136,-89.65149,false,0
+0560109,056,Oxkutzcab,"",false,Rural,9,1,0,2,0,1,20.09422,-89.50926,false,0
+0560114,056,Oxkutzcab,"",false,Rural,2,0,0,0,0,0,20.2962,-89.3918,false,0
+0560117,056,Oxkutzcab,"",false,Rural,6,0,0,0,0,0,20.29227,-89.39399,false,0
+0560119,056,Oxkutzcab,"",false,Rural,7,1,0,0,3,0,20.30618,-89.36863,false,0
+0560121,056,Oxkutzcab,"",false,Rural,3,0,0,0,0,0,20.28804,-89.38499,false,0
+0560122,056,Oxkutzcab,"",false,Rural,15,0,0,0,1,5,20.29229,-89.37668,false,0
+0560123,056,Oxkutzcab,"",false,Rural,10,4,1,0,1,0,20.31509,-89.38753,false,0
+0560124,056,Oxkutzcab,"",false,Rural,1,0,0,0,0,0,20.32099,-89.42561,false,0
+0560126,056,Oxkutzcab,"",false,Rural,14,4,1,1,0,6,20.24865,-89.47035,false,0
+0560132,056,Oxkutzcab,"",false,Rural,9,0,0,0,2,2,20.23739,-89.49492,false,0
+0560133,056,Oxkutzcab,"",false,Rural,16,2,1,1,1,2,20.30138,-89.39108,false,0
+0560136,056,Oxkutzcab,"",false,Rural,6,0,0,0,0,0,20.29478,-89.39044,false,0
+0560137,056,Oxkutzcab,"",false,Rural,13,1,0,0,1,3,20.30909,-89.38658,false,0
+0560140,056,Oxkutzcab,"",false,Rural,1,0,0,0,0,0,20.22746,-89.56072,false,0
+0560143,056,Oxkutzcab,"",false,Rural,3,0,0,0,0,0,20.23229,-89.45306,false,0
+0560145,056,Oxkutzcab,"",false,Rural,14,4,0,0,1,14,20.04574,-89.5688,false,0
+0560147,056,Oxkutzcab,"",false,Rural,11,1,3,0,1,0,20.28454,-89.42696,false,0
+0560149,056,Oxkutzcab,Huntochac,false,Rural,298,37,15,13,41,0,19.8061,-89.49973,false,0
+0560150,056,Oxkutzcab,"",false,Rural,2,0,0,0,0,0,20.24923,-89.47383,false,0
+0560151,056,Oxkutzcab,"",false,Rural,24,5,1,0,2,0,20.29301,-89.42911,false,0
+0570001,057,Panabá,Panabá,false,Urbana,5318,515,293,295,557,451,21.29686,-88.27118,true,499
+0570002,057,Panabá,Loché,false,Rural,1492,157,72,71,179,180,21.38876,-88.14628,true,1
+0570005,057,Panabá,"",false,Rural,64,5,1,2,16,17,21.44661,-88.15679,false,0
+0570006,057,Panabá,Cenote Yalsihón Buena Fe,false,Rural,536,65,26,24,63,47,21.40775,-88.50417,false,0
+0570008,057,Panabá,"",false,Rural,1,0,0,0,0,0,21.35843,-88.13456,false,0
+0570015,057,Panabá,"",false,Rural,3,0,0,0,0,0,21.40736,-88.4741,false,0
+0570022,057,Panabá,"",false,Rural,2,0,0,0,0,0,21.38507,-88.43616,false,0
+0570032,057,Panabá,"",false,Rural,3,0,0,0,0,0,21.29615,-88.29376,false,0
+0570056,057,Panabá,"",false,Rural,1,0,0,0,0,0,21.34994,-88.38999,false,0
+0570063,057,Panabá,"",false,Rural,1,0,0,0,0,0,21.35667,-88.38559,false,0
+0570067,057,Panabá,"",false,Rural,1,0,0,0,0,0,21.40337,-88.38814,false,0
+0570077,057,Panabá,"",false,Rural,1,0,0,0,0,0,21.31362,-88.33911,false,0
+0570086,057,Panabá,"",false,Rural,4,0,0,0,0,0,21.35268,-88.32148,false,0
+0570094,057,Panabá,"",false,Rural,1,0,0,0,0,0,21.32013,-88.32753,false,0
+0570096,057,Panabá,"",false,Rural,1,0,0,0,0,0,21.32108,-88.32815,false,0
+0570139,057,Panabá,"",false,Rural,3,0,0,0,0,0,21.3628,-88.32538,false,0
+0570158,057,Panabá,San Francisco,false,Rural,204,26,9,11,17,14,21.3915,-88.32983,false,0
+0570163,057,Panabá,"",false,Rural,6,0,0,0,0,0,21.42284,-88.36483,false,0
+0570164,057,Panabá,"",false,Rural,1,0,0,0,0,0,21.31498,-88.2002,false,0
+0570165,057,Panabá,"",false,Rural,1,0,0,0,0,0,21.34409,-88.20746,false,0
+0570179,057,Panabá,"",false,Rural,2,0,0,0,0,0,21.29509,-88.25033,false,0
+0570184,057,Panabá,"",false,Rural,3,0,0,0,0,0,21.3458,-88.17403,false,0
+0570198,057,Panabá,"",false,Rural,1,0,0,0,0,0,21.41363,-88.10997,false,0
+0570200,057,Panabá,"",false,Rural,2,0,0,0,0,0,21.32532,-88.23762,false,0
+0570203,057,Panabá,"",false,Rural,5,0,0,0,0,0,21.31402,-88.2714,false,0
+0570204,057,Panabá,"",false,Rural,1,0,0,0,0,0,21.32728,-88.26732,false,0
+0570225,057,Panabá,"",false,Rural,8,0,0,0,0,0,21.4175,-88.3472,false,0
+0570253,057,Panabá,"",false,Rural,2,0,0,0,0,0,21.36576,-88.26319,false,0
+0570284,057,Panabá,"",false,Rural,2,0,0,0,0,0,21.27857,-88.26788,false,0
+0570291,057,Panabá,"",false,Rural,2,0,0,0,0,0,21.34728,-88.44486,false,0
+0570293,057,Panabá,"",false,Rural,1,0,0,0,0,0,21.24386,-88.28393,false,0
+0570307,057,Panabá,"",false,Rural,2,0,0,0,0,0,21.32999,-88.4738,false,0
+0570308,057,Panabá,"",false,Rural,8,0,1,1,0,2,21.33312,-88.14329,false,0
+0570311,057,Panabá,"",false,Rural,1,0,0,0,0,0,21.46215,-88.13244,false,0
+0570323,057,Panabá,"",false,Rural,1,0,0,0,0,0,21.45539,-88.4798,false,0
+0570324,057,Panabá,"",false,Rural,2,0,0,0,0,0,21.29643,-88.22554,false,0
+0570335,057,Panabá,"",false,Rural,1,0,0,0,0,0,21.22207,-88.2804,false,0
+0570340,057,Panabá,"",false,Rural,2,0,0,0,0,0,21.31106,-88.1655,false,0
+0570345,057,Panabá,"",false,Rural,1,0,0,0,0,0,21.25019,-88.23184,false,0
+0570365,057,Panabá,"",false,Rural,1,0,0,0,0,0,21.32415,-88.33774,false,0
+0570376,057,Panabá,"",false,Rural,1,0,0,0,0,0,21.37138,-88.17479,false,0
+0570385,057,Panabá,"",false,Rural,1,0,0,0,0,0,21.32497,-88.38289,false,0
+0570398,057,Panabá,"",false,Rural,2,0,0,0,0,0,21.33537,-88.44317,false,0
+0570415,057,Panabá,"",false,Rural,2,0,0,0,0,0,21.42451,-88.38305,false,0
+0570418,057,Panabá,"",false,Rural,1,0,0,0,0,0,21.29083,-88.32034,false,0
+0570425,057,Panabá,"",false,Rural,8,0,0,0,0,0,21.38114,-88.40974,false,0
+0570439,057,Panabá,"",false,Rural,1,0,0,0,0,0,21.35028,-88.36861,false,0
+0570444,057,Panabá,"",false,Rural,1,0,0,0,0,0,21.27742,-88.21658,false,0
+0570454,057,Panabá,"",false,Rural,2,0,0,0,0,0,21.42305,-88.3073,false,0
+0570466,057,Panabá,"",false,Rural,6,0,0,0,0,0,21.36367,-88.38996,false,0
+0570476,057,Panabá,"",false,Rural,2,0,0,0,0,0,21.44471,-88.1444,false,0
+0570489,057,Panabá,"",false,Rural,2,0,0,0,0,0,21.2501,-88.28528,false,0
+0570490,057,Panabá,"",false,Rural,7,0,0,0,0,0,21.26337,-88.2746,false,0
+0570491,057,Panabá,"",false,Rural,2,0,0,0,0,0,21.4261,-88.2814,false,0
+0570503,057,Panabá,"",false,Rural,4,0,0,0,0,0,21.3041,-88.16634,false,0
+0570541,057,Panabá,"",false,Rural,5,0,0,0,0,0,21.44965,-88.13764,false,0
+0570543,057,Panabá,"",false,Rural,1,0,0,0,0,0,21.38312,-88.2538,false,0
+0570544,057,Panabá,"",false,Rural,1,0,0,0,0,0,21.41976,-88.30931,false,0
+0570549,057,Panabá,"",false,Rural,1,0,0,0,0,0,21.36633,-88.41572,false,0
+0570559,057,Panabá,"",false,Rural,3,0,0,0,0,0,21.44353,-88.48022,false,0
+0570572,057,Panabá,"",false,Rural,1,0,0,0,0,0,21.33514,-88.16145,false,0
+0570577,057,Panabá,"",false,Rural,1,0,0,0,0,0,21.24871,-88.25723,false,0
+0570588,057,Panabá,"",false,Rural,1,0,0,0,0,0,21.38032,-88.13313,false,0
+0570598,057,Panabá,"",false,Rural,1,0,0,0,0,0,21.37989,-88.22399,false,0
+0570603,057,Panabá,"",false,Rural,1,0,0,0,0,0,21.29157,-88.27949,false,0
+0570604,057,Panabá,"",false,Rural,1,0,0,0,0,0,21.34423,-88.15517,false,0
+0570605,057,Panabá,"",false,Rural,4,0,0,0,0,0,21.30283,-88.31083,false,0
+0570607,057,Panabá,"",false,Rural,2,0,0,0,0,0,21.27488,-88.27892,false,0
+0570618,057,Panabá,"",false,Rural,9,0,0,0,0,0,21.38764,-88.15095,false,0
+0580001,058,Peto,Peto,false,Urbana,21456,2632,1275,1271,2588,3059,20.12592,-88.92399,true,1850
+0580003,058,Peto,"",false,Rural,72,6,1,3,8,11,20.12212,-88.69824,false,0
+0580007,058,Peto,Dzonotchel,false,Rural,170,13,6,27,27,4,20.1097,-88.76157,false,0
+0580013,058,Peto,"",false,Rural,12,0,0,0,1,2,19.99684,-88.95548,false,0
+0580014,058,Peto,Papacal,false,Rural,461,65,24,31,65,133,20.15393,-88.81632,false,0
+0580016,058,Peto,Petulillo,false,Rural,113,14,9,7,16,2,20.05052,-88.70259,false,0
+0580018,058,Peto,Progresito,false,Rural,308,22,12,13,39,27,20.09163,-88.8495,false,0
+0580022,058,Peto,"",false,Rural,1,0,0,0,0,0,20.24166,-88.7544,false,0
+0580023,058,Peto,San Dionisio,false,Rural,241,24,12,13,34,10,20.04997,-88.77187,false,0
+0580029,058,Peto,"",false,Rural,20,0,0,1,3,2,20.11469,-88.71701,false,0
+0580031,058,Peto,"",false,Rural,41,6,0,2,6,2,19.99002,-88.90104,false,0
+0580037,058,Peto,Temozón,false,Rural,282,36,19,18,40,24,20.07,-88.9283,false,0
+0580040,058,Peto,Tixhualatún,false,Rural,428,51,23,17,72,62,20.17882,-88.88591,false,0
+0580041,058,Peto,"",false,Rural,39,1,2,1,2,5,19.85512,-88.91735,false,0
+0580042,058,Peto,"",false,Rural,3,0,0,0,0,2,19.86739,-88.98139,false,0
+0580044,058,Peto,"",false,Rural,6,0,0,0,0,1,20.23189,-88.72949,false,0
+0580047,058,Peto,Kambul,false,Rural,219,29,16,19,30,16,19.98519,-88.88655,false,0
+0580048,058,Peto,Xoy,false,Rural,719,82,37,26,65,32,20.12352,-88.97153,false,0
+0580049,058,Peto,X-Pechil,false,Rural,101,11,4,5,10,12,20.02693,-88.87991,false,0
+0580051,058,Peto,Yaxcopil,false,Rural,586,68,29,28,59,28,20.06694,-88.90836,false,0
+0580055,058,Peto,"",false,Rural,78,11,1,2,14,2,20.01732,-88.78955,false,0
+0580060,058,Peto,Justicia Social,false,Rural,249,26,12,16,37,32,19.9311,-88.85944,true,1
+0580068,058,Peto,"",false,Rural,11,0,0,0,0,0,20.18349,-88.76929,false,0
+0580078,058,Peto,"",false,Rural,5,0,0,0,0,2,20.14591,-88.69368,false,0
+0580079,058,Peto,"",false,Rural,2,0,0,0,0,0,20.1888,-88.6866,false,0
+0580080,058,Peto,San Francisco de Asís,false,Rural,138,25,16,15,16,20,20.14162,-88.65852,false,0
+0580084,058,Peto,"",false,Rural,6,0,0,0,0,0,20.14361,-88.92043,false,0
+0580098,058,Peto,"",false,Rural,2,0,0,0,0,0,20.10352,-88.80497,false,0
+0580103,058,Peto,"",false,Rural,1,0,0,0,0,0,20.18884,-88.7858,false,0
+0580108,058,Peto,"",false,Rural,4,0,0,0,0,0,19.92058,-88.8412,false,0
+0580122,058,Peto,"",false,Rural,4,0,0,0,0,0,20.1182,-88.88768,false,0
+0580142,058,Peto,"",false,Rural,2,0,0,0,0,0,20.13569,-88.88063,false,0
+0580147,058,Peto,"",false,Rural,2,0,0,0,0,0,20.14764,-88.66758,false,0
+0580158,058,Peto,"",false,Rural,8,0,0,0,0,1,20.20342,-88.71358,false,0
+0580160,058,Peto,"",false,Rural,3,0,0,0,0,0,20.19922,-88.78682,false,0
+0580172,058,Peto,"",false,Rural,2,0,0,0,0,0,19.83658,-88.96585,false,0
+0580202,058,Peto,"",false,Rural,4,0,0,0,0,0,19.94877,-88.83255,false,0
+0580205,058,Peto,"",false,Rural,1,0,0,0,0,0,20.15794,-88.93452,false,0
+0580215,058,Peto,"",false,Rural,4,0,0,0,0,0,19.9872,-88.89696,false,0
+0580218,058,Peto,San Sebastián Yaxché,false,Rural,113,16,9,4,10,9,19.96789,-88.91953,false,0
+0580233,058,Peto,"",false,Rural,1,0,0,0,0,0,20.05027,-88.89454,false,0
+0580237,058,Peto,"",false,Rural,3,0,0,0,0,0,20.26998,-88.75872,false,0
+0580284,058,Peto,"",false,Rural,1,0,0,0,0,0,19.86961,-88.91369,false,0
+0580293,058,Peto,"",false,Rural,1,0,0,0,0,0,19.84081,-88.91485,false,0
+0580297,058,Peto,"",false,Rural,4,0,0,0,0,0,19.83409,-88.91198,false,0
+0580300,058,Peto,"",false,Rural,8,0,0,0,0,0,19.93276,-88.82823,false,0
+0580305,058,Peto,"",false,Rural,1,0,0,0,0,0,19.94812,-88.8462,false,0
+0580317,058,Peto,"",false,Rural,4,0,0,0,0,0,20.14814,-88.92608,false,0
+0580326,058,Peto,"",false,Rural,1,0,0,0,0,0,20.2187,-88.73962,false,0
+0580333,058,Peto,"",false,Rural,2,0,0,0,0,0,20.11225,-88.90998,false,0
+0580336,058,Peto,"",false,Rural,8,0,0,0,0,0,20.12774,-88.94131,false,0
+0580337,058,Peto,"",false,Rural,3,0,0,0,0,0,20.17488,-88.88973,false,0
+0590001,059,Progreso,Progreso,true,Urbana,41965,3959,1924,1925,5005,12770,21.28258,-89.6636,true,3039
+0590003,059,Progreso,Chelem,true,Urbana,4862,492,236,282,571,1705,21.26874,-89.74295,true,476
+0590004,059,Progreso,Chicxulub (Chicxulub Puerto),true,Urbana,7591,741,366,380,849,2838,21.29443,-89.60717,true,402
+0590005,059,Progreso,Chuburná,true,Urbana,2874,304,131,154,352,590,21.25185,-89.81621,true,206
+0590009,059,Progreso,San Ignacio,true,Rural,887,72,46,46,85,142,21.16026,-89.65423,true,1
+0590018,059,Progreso,"",true,Rural,1,0,0,0,0,0,21.22686,-89.53396,false,0
+0590024,059,Progreso,"",true,Rural,1,0,0,0,0,0,21.1818,-89.6513,true,1
+0590026,059,Progreso,Campestre Flamboyanes,true,Urbana,7361,904,456,448,921,2026,21.21001,-89.66153,true,224
+0590028,059,Progreso,"",true,Rural,2,0,0,0,0,0,21.23896,-89.56958,false,0
+0590076,059,Progreso,"",true,Rural,11,1,1,0,0,1,21.18466,-89.65141,false,0
+0590078,059,Progreso,El Paraíso,true,Rural,439,52,20,10,46,137,21.19433,-89.65165,true,6
+0590100,059,Progreso,"",true,Rural,3,0,0,0,0,0,21.31646,-89.48969,false,0
+0590111,059,Progreso,"",true,Rural,1,0,0,0,0,0,21.24082,-89.53151,false,0
+0590126,059,Progreso,"",true,Rural,2,0,0,0,0,0,21.18192,-89.5402,false,0
+0590127,059,Progreso,"",true,Rural,2,0,0,0,0,0,21.18415,-89.53687,false,0
+0590128,059,Progreso,"",true,Rural,1,0,0,0,0,0,21.18178,-89.54077,false,0
+0590131,059,Progreso,"",true,Rural,1,0,0,0,0,0,21.30735,-89.53338,false,0
+0590132,059,Progreso,"",true,Rural,1,0,0,0,0,0,21.29076,-89.60553,false,0
+0590133,059,Progreso,"",true,Rural,1,0,0,0,0,0,21.23799,-89.56821,false,0
+0590134,059,Progreso,"",true,Rural,2,0,0,0,0,0,21.24195,-89.56735,false,0
+0600001,060,Quintana Roo,Quintana Roo,false,Rural,975,109,51,40,94,133,20.86719,-88.63175,true,163
+0600017,060,Quintana Roo,"",false,Rural,1,0,0,0,0,0,20.8903,-88.65538,false,0
+0610001,061,Río Lagartos,Río Lagartos,false,Rural,2493,250,100,115,268,280,21.59775,-88.15798,true,304
+0610002,061,Río Lagartos,Las Coloradas,false,Rural,1399,155,68,75,167,282,21.60872,-87.99061,true,17
+0610004,061,Río Lagartos,"",false,Rural,2,0,0,0,0,0,21.50224,-88.14646,false,0
+0610008,061,Río Lagartos,"",false,Rural,1,0,0,0,0,0,21.47583,-88.16933,false,0
+0610011,061,Río Lagartos,"",false,Rural,3,0,0,0,0,0,21.56671,-88.12803,false,0
+0610012,061,Río Lagartos,"",false,Rural,3,0,0,0,0,0,21.55098,-88.17901,false,0
+0610017,061,Río Lagartos,"",false,Rural,6,0,0,0,0,0,21.55743,-88.15597,false,0
+0610021,061,Río Lagartos,"",false,Rural,1,0,0,0,0,0,21.54955,-88.0817,false,0
+0610022,061,Río Lagartos,"",false,Rural,1,0,0,0,0,0,21.56124,-88.07847,false,0
+0610028,061,Río Lagartos,"",false,Rural,5,0,0,0,0,0,21.51424,-88.13531,true,1
+0610034,061,Río Lagartos,"",false,Rural,7,0,0,0,0,0,21.49308,-88.15972,false,0
+0610043,061,Río Lagartos,"",false,Rural,2,0,0,0,0,0,21.50497,-88.11728,false,0
+0610046,061,Río Lagartos,"",false,Rural,2,0,0,0,0,0,21.48431,-88.13918,false,0
+0610050,061,Río Lagartos,"",false,Rural,1,0,0,0,0,0,21.45721,-88.12013,false,0
+0610051,061,Río Lagartos,"",false,Rural,2,0,0,0,0,0,21.49889,-88.10803,false,0
+0610055,061,Río Lagartos,"",false,Rural,2,0,0,0,0,0,21.46165,-88.12169,false,0
+0610073,061,Río Lagartos,"",false,Rural,1,0,0,0,0,0,21.53529,-88.14536,false,0
+0610081,061,Río Lagartos,"",false,Rural,1,0,0,0,0,0,21.42849,-88.10469,false,0
+0610095,061,Río Lagartos,"",false,Rural,1,0,0,0,0,0,21.54262,-88.00892,false,0
+0610097,061,Río Lagartos,"",false,Rural,1,0,0,0,0,0,21.47486,-88.11853,false,0
+0610103,061,Río Lagartos,"",false,Rural,6,0,0,0,0,0,21.47738,-88.20284,false,0
+0610105,061,Río Lagartos,"",false,Rural,2,0,0,0,0,0,21.47911,-88.19317,false,0
+0610106,061,Río Lagartos,"",false,Rural,2,0,0,0,0,0,21.4712,-88.19347,false,0
+0610116,061,Río Lagartos,"",false,Rural,3,0,0,0,0,0,21.54155,-88.05706,false,0
+0610117,061,Río Lagartos,"",false,Rural,1,0,0,0,0,0,21.4153,-88.08505,false,0
+0610118,061,Río Lagartos,"",false,Rural,1,0,0,0,0,0,21.548,-88.0249,false,0
+0610121,061,Río Lagartos,"",false,Rural,4,0,0,0,0,0,21.43513,-88.13278,false,0
+0610124,061,Río Lagartos,"",false,Rural,2,0,0,0,0,0,21.46401,-88.17819,false,0
+0610128,061,Río Lagartos,"",false,Rural,3,0,0,0,0,0,21.41884,-88.07443,false,0
+0610134,061,Río Lagartos,"",false,Rural,1,0,0,0,0,0,21.59899,-88.139,false,0
+0610136,061,Río Lagartos,"",false,Rural,14,0,0,0,0,0,21.46677,-88.18999,false,0
+0610145,061,Río Lagartos,"",false,Rural,1,0,0,0,0,0,21.52975,-88.10552,false,0
+0620001,062,Sacalum,Sacalum,false,Urbana,3999,437,198,208,455,1101,20.49583,-89.59117,true,332
+0620002,062,Sacalum,San Antonio Sodzil,false,Rural,462,72,40,32,44,22,20.53971,-89.60652,false,0
+0620003,062,Sacalum,"",false,Rural,2,0,0,0,0,0,20.51938,-89.62339,false,0
+0620006,062,Sacalum,Yunkú,false,Rural,159,11,7,5,18,11,20.57829,-89.60328,false,0
+0620007,062,Sacalum,Plan Chac,false,Rural,330,34,12,25,39,57,20.45243,-89.62462,false,0
+0620016,062,Sacalum,"",false,Rural,5,0,0,0,0,0,20.5731,-89.59764,false,0
+0620031,062,Sacalum,"",false,Rural,1,0,0,0,0,0,20.48772,-89.58257,false,0
+0620033,062,Sacalum,"",false,Rural,1,0,0,0,0,0,20.49399,-89.58471,false,0
+0620042,062,Sacalum,"",false,Rural,3,0,0,0,0,0,20.40762,-89.57387,false,0
+0630001,063,Samahil,Samahil,false,Urbana,3352,346,165,172,414,218,20.88342,-89.88882,true,199
+0630003,063,Samahil,Kuchel,false,Rural,977,107,46,59,128,19,20.84886,-89.89825,true,1
+0630004,063,Samahil,San Antonio Tedzidz,false,Rural,1284,114,58,72,155,174,20.83383,-89.97606,false,0
+0630006,063,Samahil,"",false,Rural,1,0,0,0,0,0,20.89681,-89.86617,false,0
+0630011,063,Samahil,"",false,Rural,4,0,0,0,0,0,20.90387,-89.89464,false,0
+0630026,063,Samahil,"",false,Rural,6,0,0,0,0,0,20.88552,-89.86037,false,0
+0630064,063,Samahil,"",false,Rural,7,0,0,0,0,0,20.88114,-89.89373,false,0
+0640001,064,Sanahcat,Sanahcat,false,Rural,1701,200,80,64,158,105,20.77126,-89.21476,true,104
+0650001,065,San Felipe,San Felipe,false,Rural,2069,197,109,114,235,202,21.5676,-88.23206,true,235
+0650016,065,San Felipe,"",false,Rural,3,0,0,0,0,0,21.43964,-88.22316,false,0
+0650023,065,San Felipe,"",false,Rural,1,0,0,0,0,0,21.40731,-88.23844,false,0
+0650024,065,San Felipe,"",false,Rural,2,0,0,0,0,0,21.40923,-88.26259,false,0
+0650028,065,San Felipe,"",false,Rural,1,0,0,0,0,0,21.41731,-88.25902,false,0
+0650039,065,San Felipe,"",false,Rural,5,0,0,0,0,0,21.44492,-88.17214,false,0
+0650046,065,San Felipe,"",false,Rural,1,0,0,0,0,0,21.39218,-88.24731,false,0
+0650050,065,San Felipe,"",false,Rural,2,0,0,0,0,0,21.54953,-88.21275,false,0
+0650063,065,San Felipe,"",false,Rural,4,0,0,0,0,0,21.43523,-88.25041,false,0
+0650076,065,San Felipe,"",false,Rural,1,0,0,0,0,0,21.43059,-88.1988,false,0
+0650087,065,San Felipe,"",false,Rural,1,0,0,0,0,0,21.52564,-88.25095,false,0
+0650102,065,San Felipe,"",false,Rural,2,0,0,0,0,0,21.50336,-88.24498,false,0
+0650131,065,San Felipe,"",false,Rural,7,0,0,0,0,0,21.50833,-88.25159,false,0
+0650151,065,San Felipe,"",false,Rural,2,0,0,0,0,0,21.46142,-88.2524,false,0
+0650156,065,San Felipe,"",false,Rural,2,0,0,0,0,0,21.4909,-88.24893,false,0
+0650175,065,San Felipe,"",false,Rural,1,0,0,0,0,0,21.4759,-88.20884,false,0
+0650177,065,San Felipe,"",false,Rural,2,0,0,0,0,0,21.42567,-88.20542,false,0
+0650207,065,San Felipe,"",false,Rural,2,0,0,0,0,0,21.46943,-88.21019,false,0
+0650222,065,San Felipe,"",false,Rural,1,0,0,0,0,0,21.54052,-88.25161,false,0
+0650240,065,San Felipe,"",false,Rural,2,0,0,0,0,0,21.40603,-88.25166,false,0
+0650245,065,San Felipe,"",false,Rural,1,0,0,0,0,0,21.39391,-88.22954,false,0
+0650259,065,San Felipe,"",false,Rural,2,0,0,0,0,0,21.53295,-88.2416,false,0
+0650265,065,San Felipe,"",false,Rural,4,0,0,0,0,0,21.51934,-88.24896,false,0
+0660001,066,Santa Elena,Santa Elena,false,Urbana,3767,425,185,178,507,400,20.3289,-89.64326,true,249
+0660005,066,Santa Elena,San Simón,false,Rural,423,49,19,25,72,42,20.21714,-89.80956,false,0
+0660014,066,Santa Elena,"",false,Rural,5,0,0,0,0,0,20.34103,-89.64301,false,0
+0660018,066,Santa Elena,"",false,Rural,6,0,0,0,0,0,20.31436,-89.63973,true,1
+0660022,066,Santa Elena,"",false,Rural,4,0,0,0,0,0,20.32359,-89.64694,false,0
+0660023,066,Santa Elena,"",false,Rural,4,0,0,0,0,0,20.32277,-89.65266,false,0
+0660024,066,Santa Elena,"",false,Rural,3,0,0,0,0,0,20.25599,-89.60629,false,0
+0660045,066,Santa Elena,"",false,Rural,6,0,0,0,0,0,20.3289,-89.6547,false,0
+0660047,066,Santa Elena,"",false,Rural,2,0,0,0,0,0,20.32061,-89.64567,false,0
+0670001,067,Seyé,Seyé,false,Urbana,9141,810,511,523,1103,2581,20.83699,-89.37225,true,502
+0670003,067,Seyé,San Bernardino,false,Rural,230,21,10,11,34,137,20.89436,-89.39924,false,0
+0670007,067,Seyé,"",false,Rural,11,1,0,0,2,0,20.80309,-89.31139,false,0
+0670015,067,Seyé,"",false,Rural,2,0,0,0,0,0,20.803,-89.348,false,0
+0670020,067,Seyé,"",false,Rural,2,0,0,0,0,0,20.84749,-89.38885,false,0
+0670026,067,Seyé,"",false,Rural,41,0,0,1,13,11,20.89683,-89.41077,false,0
+0670046,067,Seyé,Holactún,false,Rural,608,42,26,27,64,163,20.87638,-89.32914,false,0
+0670049,067,Seyé,"",false,Rural,1,0,0,0,0,0,20.84048,-89.39618,false,0
+0670057,067,Seyé,"",false,Rural,1,0,0,0,0,0,20.84995,-89.40849,false,0
+0670069,067,Seyé,"",false,Rural,7,0,0,0,0,0,20.85473,-89.37489,false,0
+0670083,067,Seyé,"",false,Rural,1,0,0,0,0,0,20.82566,-89.35599,false,0
+0670085,067,Seyé,"",false,Rural,3,0,0,0,0,0,20.81167,-89.37755,false,0
+0670094,067,Seyé,"",false,Rural,1,0,0,0,0,0,20.84954,-89.40103,false,0
+0670104,067,Seyé,"",false,Rural,3,0,0,0,0,0,20.85676,-89.33847,false,0
+0670108,067,Seyé,"",false,Rural,1,0,0,0,0,0,20.8302,-89.35421,false,0
+0680001,068,Sinanché,Sinanché,false,Urbana,2586,205,110,121,270,333,21.22559,-89.18578,true,184
+0680003,068,Sinanché,San Crisanto,false,Rural,605,67,19,42,75,52,21.35328,-89.17181,true,25
+0680006,068,Sinanché,"",false,Rural,2,0,0,0,0,0,21.2163,-89.21614,false,0
+0680008,068,Sinanché,"",false,Rural,1,0,0,0,0,0,21.3033,-89.16359,false,0
+0680012,068,Sinanché,"",false,Rural,1,0,0,0,0,0,21.32609,-89.21256,false,0
+0680022,068,Sinanché,"",false,Rural,3,0,0,0,0,0,21.21987,-89.21157,false,0
+0680039,068,Sinanché,"",false,Rural,3,0,0,0,0,0,21.28901,-89.23694,false,0
+0680046,068,Sinanché,"",false,Rural,2,0,0,0,0,0,21.34789,-89.22089,false,0
+0680050,068,Sinanché,"",false,Rural,3,0,0,0,0,0,21.35448,-89.16251,false,0
+0690001,069,Sotuta,Sotuta,false,Urbana,5758,614,326,349,708,1355,20.59502,-89.00671,true,765
+0690003,069,Sotuta,Tabí,false,Rural,794,101,62,48,101,111,20.59861,-88.89917,false,0
+0690004,069,Sotuta,Tibolón,false,Rural,1847,224,95,116,262,662,20.66651,-88.93969,true,1
+0690005,069,Sotuta,Zavala,false,Rural,548,51,23,32,52,56,20.6089,-89.11368,false,0
+0690023,069,Sotuta,"",false,Rural,2,0,0,0,0,0,20.53934,-88.98893,false,0
+0690036,069,Sotuta,"",false,Rural,1,0,0,0,0,0,20.55277,-89.02447,false,0
+0690049,069,Sotuta,"",false,Rural,1,0,0,0,0,0,20.60782,-88.95884,false,0
+0690141,069,Sotuta,"",false,Rural,9,0,0,0,0,0,20.6043,-89.01817,false,0
+0690159,069,Sotuta,"",false,Rural,2,0,0,0,0,0,20.59695,-88.99864,false,0
+0690166,069,Sotuta,"",false,Rural,3,0,0,0,0,0,20.61038,-88.99878,false,0
+0690167,069,Sotuta,"",false,Rural,1,0,0,0,0,0,20.70194,-88.96556,false,0
+0690168,069,Sotuta,"",false,Rural,1,0,0,0,0,0,20.6086,-88.98634,false,0
+0700001,070,Sucilá,Sucilá,false,Urbana,3855,375,190,179,445,570,21.15617,-88.31394,true,330
+0700004,070,Sucilá,"",false,Rural,4,0,0,0,0,0,21.13848,-88.31356,false,0
+0700008,070,Sucilá,"",false,Rural,1,0,0,0,0,0,21.2878,-88.41109,false,0
+0700011,070,Sucilá,"",false,Rural,8,0,0,0,0,0,21.23249,-88.4556,false,0
+0700015,070,Sucilá,"",false,Rural,2,0,0,0,0,0,21.12876,-88.31001,false,0
+0700021,070,Sucilá,"",false,Rural,1,0,0,0,0,0,21.13229,-88.2918,false,0
+0700045,070,Sucilá,"",false,Rural,1,0,0,0,0,0,21.28389,-88.36163,false,0
+0700062,070,Sucilá,"",false,Rural,5,0,0,0,0,0,21.22087,-88.45674,false,0
+0700068,070,Sucilá,"",false,Rural,9,0,0,0,0,0,21.17593,-88.31566,false,0
+0700072,070,Sucilá,"",false,Rural,7,0,0,0,0,0,21.15665,-88.34189,false,0
+0700076,070,Sucilá,"",false,Rural,5,0,0,0,0,0,21.20209,-88.39872,false,0
+0700100,070,Sucilá,"",false,Rural,1,0,0,0,0,0,21.20825,-88.45663,false,0
+0700101,070,Sucilá,"",false,Rural,2,0,0,0,0,0,21.19405,-88.40798,false,0
+0700109,070,Sucilá,"",false,Rural,6,0,0,0,0,0,21.15892,-88.36548,false,0
+0700130,070,Sucilá,"",false,Rural,2,0,0,0,0,0,21.27509,-88.41282,false,0
+0700137,070,Sucilá,"",false,Rural,5,0,0,0,0,0,21.14757,-88.32025,false,0
+0700145,070,Sucilá,"",false,Rural,1,0,0,0,0,0,21.19098,-88.36855,false,0
+0700148,070,Sucilá,"",false,Rural,3,0,0,0,0,0,21.19413,-88.3923,false,0
+0700149,070,Sucilá,"",false,Rural,5,0,0,0,0,0,21.20612,-88.3853,false,0
+0700169,070,Sucilá,"",false,Rural,2,0,0,0,0,0,21.26663,-88.4215,false,0
+0700187,070,Sucilá,"",false,Rural,4,0,0,0,0,0,21.22187,-88.36821,false,0
+0700249,070,Sucilá,"",false,Rural,4,0,0,0,0,0,21.16814,-88.30385,false,0
+0700252,070,Sucilá,"",false,Rural,1,0,0,0,0,0,21.19224,-88.43193,false,0
+0700266,070,Sucilá,"",false,Rural,1,0,0,0,0,0,21.26659,-88.40385,false,0
+0700273,070,Sucilá,"",false,Rural,1,0,0,0,0,0,21.21184,-88.42313,false,0
+0700279,070,Sucilá,"",false,Rural,2,0,0,0,0,0,21.16479,-88.38978,false,0
+0700301,070,Sucilá,"",false,Rural,1,0,0,0,0,0,21.19294,-88.31533,false,0
+0700303,070,Sucilá,"",false,Rural,6,0,0,0,0,0,21.15115,-88.27121,false,0
+0700304,070,Sucilá,"",false,Rural,2,0,0,0,0,0,21.14756,-88.2713,false,0
+0700310,070,Sucilá,"",false,Rural,1,0,0,0,0,0,21.16622,-88.36578,false,0
+0700311,070,Sucilá,"",false,Rural,1,0,0,0,0,0,21.17441,-88.32725,false,0
+0700321,070,Sucilá,"",false,Rural,3,0,0,0,0,0,21.15316,-88.27668,false,0
+0700325,070,Sucilá,"",false,Rural,5,0,0,0,0,0,21.2803,-88.41894,false,0
+0700329,070,Sucilá,"",false,Rural,1,0,0,0,0,0,21.18087,-88.33005,false,0
+0700333,070,Sucilá,"",false,Rural,2,0,0,0,0,0,21.1385,-88.27499,false,0
+0700337,070,Sucilá,"",false,Rural,1,0,0,0,0,0,21.19893,-88.33559,false,0
+0700343,070,Sucilá,"",false,Rural,2,0,0,0,0,0,21.21948,-88.4301,false,0
+0700352,070,Sucilá,"",false,Rural,2,0,0,0,0,0,21.19752,-88.39384,false,0
+0700358,070,Sucilá,"",false,Rural,3,0,0,0,0,0,21.13806,-88.31397,false,0
+0700366,070,Sucilá,"",false,Rural,1,0,0,0,0,0,21.2224,-88.42923,false,0
+0700368,070,Sucilá,"",false,Rural,2,0,0,0,0,0,21.23833,-88.39576,false,0
+0710001,071,Sudzal,Sudzal,false,Rural,1444,166,76,80,148,177,20.8721,-88.98879,true,116
+0710003,071,Sudzal,Chumbec,false,Rural,303,35,19,20,40,20,20.80077,-88.81671,false,0
+0710006,071,Sudzal,"",false,Rural,39,3,4,2,2,26,20.72468,-88.85085,false,0
+0710012,071,Sudzal,"",false,Rural,1,0,0,0,0,0,20.84147,-88.91325,false,0
+0710060,071,Sudzal,"",false,Rural,3,0,0,0,0,0,20.84409,-88.94728,false,0
+0710063,071,Sudzal,"",false,Rural,2,0,0,0,0,0,20.8672,-88.97664,false,0
+0710068,071,Sudzal,"",false,Rural,4,0,0,0,0,0,20.85153,-88.92321,false,0
+0710078,071,Sudzal,Nuevo Tzalam,false,Rural,122,9,4,7,26,15,20.82212,-88.87781,false,0
+0710087,071,Sudzal,"",false,Rural,5,0,0,0,0,0,20.81731,-88.88049,false,0
+0710100,071,Sudzal,"",false,Rural,20,0,1,0,2,5,20.82243,-88.87196,false,0
+0710103,071,Sudzal,"",false,Rural,2,0,0,0,0,0,20.73598,-88.88074,false,0
+0710104,071,Sudzal,"",false,Rural,4,0,0,0,0,0,20.85938,-88.99619,false,0
+0720001,072,Suma,Suma,false,Rural,1847,152,83,78,184,408,21.08649,-89.14828,true,140
+0720003,072,Suma,"",false,Rural,9,0,0,0,0,0,21.10635,-89.15955,false,0
+0720031,072,Suma,"",false,Rural,1,0,0,0,0,0,21.13589,-89.18364,false,0
+0730001,073,Tahdziú,Tahdziú,false,Urbana,4963,743,357,319,692,362,20.20382,-88.9449,true,1024
+0730009,073,Tahdziú,"",false,Rural,26,4,0,0,2,0,20.21356,-88.87646,false,0
+0730025,073,Tahdziú,"",false,Rural,31,6,3,2,7,0,20.24581,-88.94823,false,0
+0730027,073,Tahdziú,"",false,Rural,36,5,4,3,8,0,20.22181,-88.82725,false,0
+0730051,073,Tahdziú,"",false,Rural,2,0,0,0,0,0,20.22683,-88.84462,false,0
+0730076,073,Tahdziú,Timul,false,Rural,746,115,58,67,119,3,20.31183,-88.93598,false,0
+0730083,073,Tahdziú,"",false,Rural,23,7,1,1,1,2,20.20489,-88.98096,false,0
+0730100,073,Tahdziú,"",false,Rural,13,0,0,0,0,0,20.21928,-88.92017,false,0
+0730103,073,Tahdziú,"",false,Rural,10,0,0,0,0,0,20.31372,-88.96685,false,0
+0730114,073,Tahdziú,"",false,Rural,2,0,0,0,0,0,20.18616,-88.93432,false,0
+0730118,073,Tahdziú,"",false,Rural,2,0,0,0,0,0,20.2126,-88.87351,false,0
+0740001,074,Tahmek,Tahmek,false,Urbana,3654,291,178,183,409,405,20.87553,-89.2558,true,251
+0740005,074,Tahmek,Xtabay,false,Rural,116,9,7,7,13,18,20.85565,-89.25915,false,0
+0740024,074,Tahmek,"",false,Rural,1,0,0,0,0,0,20.88605,-89.25968,false,0
+0740027,074,Tahmek,"",false,Rural,1,0,0,0,0,0,20.9039,-89.25826,false,0
+0740055,074,Tahmek,"",false,Rural,2,0,0,0,0,0,20.90555,-89.28145,false,0
+0750001,075,Teabo,Teabo,false,Urbana,6890,791,360,396,943,1047,20.40041,-89.28492,true,1491
+0750006,075,Teabo,"",false,Rural,2,0,0,0,0,0,20.41643,-89.31217,false,0
+0750119,075,Teabo,"",false,Rural,15,0,0,2,2,0,20.36957,-89.15712,false,0
+0750137,075,Teabo,"",false,Rural,14,0,1,0,2,3,20.40951,-89.28067,false,0
+0760001,076,Tecoh,Tecoh,false,Urbana,10017,934,508,476,1177,2459,20.74173,-89.4743,true,465
+0760002,076,Tecoh,Chinkilá,false,Rural,368,41,19,23,32,73,20.69525,-89.39204,false,0
+0760003,076,Tecoh,Itzincab,false,Rural,480,42,24,28,71,161,20.75311,-89.56188,false,0
+0760005,076,Tecoh,Lepán,false,Rural,1376,142,72,79,171,113,20.71262,-89.49819,true,1
+0760006,076,Tecoh,Mahzucil,false,Rural,404,43,20,28,50,46,20.55327,-89.46191,true,1
+0760007,076,Tecoh,Oxtapacab,false,Rural,360,40,16,17,34,55,20.77155,-89.50437,false,0
+0760008,076,Tecoh,Pixyá,false,Rural,1116,131,73,55,179,284,20.64225,-89.41475,false,0
+0760009,076,Tecoh,Sabacché,false,Rural,185,14,8,12,18,31,20.65976,-89.37058,false,0
+0760010,076,Tecoh,"",false,Rural,4,0,0,0,0,0,20.75246,-89.45883,false,0
+0760011,076,Tecoh,Sotuta de Peón,false,Rural,322,31,18,14,36,77,20.74198,-89.57662,true,1
+0760012,076,Tecoh,Telchaquillo,false,Rural,1483,149,78,85,158,274,20.64622,-89.46357,true,1
+0760013,076,Tecoh,X-Kanchakán,false,Rural,1786,206,102,107,250,224,20.62527,-89.50136,true,1
+0760014,076,Tecoh,"",false,Rural,3,0,0,0,0,0,20.65676,-89.39925,false,0
+0760039,076,Tecoh,"",false,Rural,1,0,0,0,0,0,20.74576,-89.46127,false,0
+0760061,076,Tecoh,"",false,Rural,4,0,0,0,0,0,20.74225,-89.48533,false,0
+0760076,076,Tecoh,"",false,Rural,2,0,0,0,0,0,20.76145,-89.48589,false,0
+0760077,076,Tecoh,"",false,Rural,3,0,0,0,0,0,20.74613,-89.4623,false,0
+0760079,076,Tecoh,"",false,Rural,1,0,0,0,0,0,20.64574,-89.41476,false,0
+0760086,076,Tecoh,"",false,Rural,4,0,0,0,0,0,20.72106,-89.47672,false,0
+0760087,076,Tecoh,"",false,Rural,8,0,0,1,1,0,20.689,-89.47289,false,0
+0760088,076,Tecoh,"",false,Rural,3,0,0,0,0,0,20.62811,-89.5038,false,0
+0760099,076,Tecoh,"",false,Rural,1,0,0,0,0,0,20.76998,-89.51225,false,0
+0760102,076,Tecoh,"",false,Rural,2,0,0,0,0,0,20.56621,-89.46987,false,0
+0760103,076,Tecoh,"",false,Rural,6,0,0,0,0,0,20.74002,-89.48526,false,0
+0770001,077,Tekal de Venegas,Tekal de Venegas,false,Urbana,2645,248,130,130,323,414,21.01407,-88.94701,true,245
+0770012,077,Tekal de Venegas,"",false,Rural,38,4,1,0,4,0,21.01617,-88.83198,false,0
+0780001,078,Tekantó,Tekantó,false,Urbana,3143,278,149,158,358,524,21.01165,-89.10608,true,330
+0780003,078,Tekantó,San Francisco Dzón,false,Rural,197,26,13,10,21,22,20.98314,-89.14447,false,0
+0780004,078,Tekantó,"",false,Rural,46,4,1,0,2,0,21.0412,-89.14653,false,0
+0780005,078,Tekantó,Tixkochoh,false,Rural,359,33,19,16,39,38,21.01389,-89.08069,false,0
+0780018,078,Tekantó,"",false,Rural,2,0,0,0,0,0,21.00435,-89.13459,false,0
+0790001,079,Tekax,Tekax de Álvaro Obregón,false,Urbana,28461,3142,1606,1544,3425,4494,20.20347,-89.28839,true,2675
+0790002,079,Tekax,Becanchén,false,Rural,1953,266,111,141,277,223,19.87556,-89.21711,true,1
+0790003,079,Tekax,"",false,Rural,24,2,0,3,4,0,20.17403,-89.32855,false,0
+0790004,079,Tekax,Canek,false,Rural,378,36,13,19,55,10,20.20034,-89.32944,false,0
+0790005,079,Tekax,Manuel Cepeda Peraza,false,Rural,605,62,32,17,80,105,20.15226,-89.25151,false,0
+0790006,079,Tekax,"",false,Rural,76,9,3,5,12,2,20.17629,-89.34393,false,0
+0790009,079,Tekax,Alfonso Caso,false,Rural,370,31,14,17,52,47,20.07731,-89.14797,false,0
+0790010,079,Tekax,Kancab,false,Urbana,3327,411,148,177,466,135,20.19579,-89.34579,true,629
+0790011,079,Tekax,Kinil,false,Rural,1264,135,60,72,191,42,20.32387,-89.13348,false,0
+0790012,079,Tekax,"",false,Rural,24,0,1,2,5,3,19.79264,-89.3324,false,0
+0790015,079,Tekax,Pencuyut,false,Rural,1801,230,90,89,217,101,20.2923,-89.2905,false,0
+0790020,079,Tekax,San Diego Buenavista,false,Rural,106,14,8,4,8,11,19.8594,-89.29602,false,0
+0790021,079,Tekax,"",false,Rural,15,0,0,0,0,0,20.16234,-89.23433,false,0
+0790024,079,Tekax,"",false,Rural,57,5,3,6,6,13,19.81225,-89.47022,false,0
+0790027,079,Tekax,"",false,Rural,79,9,1,1,16,10,19.83242,-89.41883,false,0
+0790031,079,Tekax,"",false,Rural,75,10,5,4,11,12,19.8375,-89.32565,false,0
+0790033,079,Tekax,Ticum,false,Rural,1073,128,71,55,115,165,20.14897,-89.21698,false,0
+0790034,079,Tekax,Tixcuytún,false,Rural,554,57,28,22,82,88,20.20915,-89.20443,false,0
+0790035,079,Tekax,"",false,Rural,5,0,0,0,0,0,20.18055,-89.3728,false,0
+0790036,079,Tekax,Xaya,false,Rural,2176,228,124,143,349,204,20.29631,-89.18726,false,0
+0790039,079,Tekax,"",false,Rural,28,4,2,6,4,0,19.7768,-89.43685,false,0
+0790041,079,Tekax,"",false,Rural,6,0,0,0,0,0,19.68252,-89.41193,false,0
+0790044,079,Tekax,"",false,Rural,74,5,0,12,8,1,19.90389,-89.52496,false,0
+0790046,079,Tekax,San Juan Tekax,false,Rural,141,9,8,8,26,43,19.71503,-89.44186,false,0
+0790048,079,Tekax,Chan Dzinup,false,Rural,247,34,18,15,35,14,19.87197,-89.4817,false,0
+0790051,079,Tekax,"",false,Rural,93,9,5,5,10,4,19.90263,-89.30851,false,0
+0790058,079,Tekax,"",false,Rural,48,6,1,2,4,10,19.77933,-89.17188,false,0
+0790062,079,Tekax,"",false,Rural,58,4,1,5,9,0,19.87697,-89.43869,false,0
+0790063,079,Tekax,"",false,Rural,33,4,0,1,4,3,19.87074,-89.42839,false,0
+0790072,079,Tekax,"",false,Rural,5,0,0,0,0,3,19.89794,-89.35676,false,0
+0790076,079,Tekax,"",false,Rural,2,0,0,0,0,0,20.24034,-89.23135,false,0
+0790083,079,Tekax,"",false,Rural,1,0,0,0,0,0,20.3037,-89.18531,false,0
+0790085,079,Tekax,Benito Juárez,false,Rural,261,50,18,13,38,50,19.91775,-89.49937,false,0
+0790086,079,Tekax,San Agustín (Salvador Alvarado),false,Rural,165,19,6,7,27,17,19.97949,-89.48838,false,0
+0790087,079,Tekax,San Pedro Dzulá,false,Rural,120,13,12,9,18,9,19.91691,-89.52376,false,0
+0790088,079,Tekax,"",false,Rural,61,3,3,3,10,4,19.89115,-89.57724,false,0
+0790105,079,Tekax,"",false,Rural,29,5,0,1,1,2,20.19895,-89.2562,false,0
+0790117,079,Tekax,"",false,Rural,44,4,3,2,4,1,20.17914,-89.33629,false,0
+0790119,079,Tekax,"",false,Rural,47,5,8,3,4,0,20.16386,-89.33685,false,0
+0790124,079,Tekax,"",false,Rural,21,2,2,2,4,0,20.18188,-89.35735,false,0
+0790132,079,Tekax,"",false,Rural,12,0,0,1,1,0,19.89302,-89.15404,false,0
+0790175,079,Tekax,"",false,Rural,3,0,0,0,0,0,20.13005,-89.17838,false,0
+0790191,079,Tekax,"",false,Rural,24,2,1,2,2,1,19.93426,-89.18769,false,0
+0790192,079,Tekax,Kantemó,false,Rural,499,43,25,22,80,22,20.00108,-89.30814,false,0
+0790196,079,Tekax,"",false,Rural,4,0,0,0,0,1,19.81043,-89.41833,false,0
+0790202,079,Tekax,"",false,Rural,8,0,0,0,0,0,19.78222,-89.36113,false,0
+0790203,079,Tekax,"",false,Rural,1,0,0,0,0,0,19.73617,-89.1302,false,0
+0790205,079,Tekax,"",false,Rural,3,0,0,0,0,0,19.72366,-89.14608,false,0
+0790207,079,Tekax,Sudzal Chico,false,Rural,159,19,8,10,20,12,19.71022,-89.10349,false,0
+0790220,079,Tekax,"",false,Rural,3,0,0,0,0,0,19.72892,-89.46843,false,0
+0790229,079,Tekax,"",false,Rural,9,1,1,0,2,0,19.92828,-89.28384,false,0
+0790232,079,Tekax,San Marcos,false,Rural,203,26,6,11,24,4,20.19671,-89.32522,false,0
+0790237,079,Tekax,"",false,Rural,1,0,0,0,0,0,19.80795,-89.39422,false,0
+0790242,079,Tekax,"",false,Rural,4,0,0,0,0,0,19.79908,-89.32451,false,0
+0790246,079,Tekax,"",false,Rural,1,0,0,0,0,0,20.18201,-89.25783,false,0
+0790257,079,Tekax,"",false,Rural,2,0,0,0,0,0,20.09826,-89.14505,false,0
+0790261,079,Tekax,"",false,Rural,4,0,0,0,0,0,19.80736,-89.37863,false,0
+0790297,079,Tekax,"",false,Rural,42,5,1,5,7,2,20.18016,-89.33818,true,1
+0790320,079,Tekax,"",false,Rural,2,0,0,0,0,0,19.65649,-89.1468,false,0
+0790323,079,Tekax,"",false,Rural,7,1,1,0,0,0,20.11758,-89.40239,false,0
+0790359,079,Tekax,"",false,Rural,1,0,0,0,0,0,20.20963,-89.30817,false,0
+0790366,079,Tekax,"",false,Rural,1,0,0,0,0,0,20.18883,-89.27457,false,0
+0790367,079,Tekax,"",false,Rural,3,0,0,0,0,0,19.75428,-89.44027,false,0
+0790373,079,Tekax,"",false,Rural,17,2,3,2,1,5,19.87477,-89.45481,false,0
+0790385,079,Tekax,"",false,Rural,2,0,0,0,0,0,19.89624,-89.24655,false,0
+0790390,079,Tekax,"",false,Rural,4,0,0,0,0,0,19.76261,-89.13373,false,0
+0790391,079,Tekax,"",false,Rural,3,0,0,0,0,0,19.76583,-89.17497,false,0
+0790394,079,Tekax,"",false,Rural,1,0,0,0,0,0,20.20168,-89.31251,false,0
+0790395,079,Tekax,"",false,Rural,1,0,0,0,0,0,19.79897,-89.3325,false,0
+0790397,079,Tekax,"",false,Rural,2,0,0,0,0,0,19.92106,-89.34767,false,0
+0790398,079,Tekax,"",false,Rural,2,0,0,0,0,0,19.81622,-89.41893,false,0
+0790400,079,Tekax,"",false,Rural,3,0,0,0,0,0,19.69191,-89.12757,false,0
+0790406,079,Tekax,"",false,Rural,5,0,0,0,0,0,20.17099,-89.2477,false,0
+0790417,079,Tekax,"",false,Rural,5,0,0,0,0,0,20.12248,-89.17283,false,0
+0790425,079,Tekax,"",false,Rural,1,0,0,0,0,0,20.11172,-89.36101,false,0
+0790430,079,Tekax,"",false,Rural,12,0,0,0,0,0,19.8144,-89.42557,false,0
+0790439,079,Tekax,"",false,Rural,36,1,0,2,8,3,19.80373,-89.33205,false,0
+0790442,079,Tekax,"",false,Rural,13,2,0,0,2,3,20.19107,-89.28178,false,0
+0790444,079,Tekax,"",false,Rural,12,0,0,0,0,0,20.13418,-89.21271,false,0
+0790452,079,Tekax,"",false,Rural,2,0,0,0,0,0,20.19133,-89.26065,false,0
+0790469,079,Tekax,"",false,Rural,5,0,0,0,0,0,19.83031,-89.32587,false,0
+0790476,079,Tekax,"",false,Rural,15,5,1,1,0,0,20.1455,-89.3943,false,0
+0790478,079,Tekax,"",false,Rural,2,0,0,0,0,0,20.19391,-89.31148,false,0
+0790480,079,Tekax,"",false,Rural,5,0,0,0,0,0,20.21163,-89.27204,false,0
+0790482,079,Tekax,"",false,Rural,3,0,0,0,0,0,19.88387,-89.22274,false,0
+0790492,079,Tekax,"",false,Rural,4,0,0,0,0,0,20.23341,-89.31345,false,0
+0790496,079,Tekax,"",false,Rural,4,0,0,0,0,0,20.19947,-89.26535,false,0
+0800001,080,Tekit,Tekit,false,Urbana,11015,1162,538,563,1436,2500,20.53349,-89.3331,true,1837
+0800048,080,Tekit,"",false,Rural,1,0,0,0,0,0,20.54257,-89.35954,false,0
+0800076,080,Tekit,"",false,Rural,4,0,0,0,0,0,20.53532,-89.22487,false,0
+0810001,081,Tekom,Tekom,false,Urbana,2785,330,178,177,341,420,20.60223,-88.26444,true,342
+0810002,081,Tekom,Chibilub,false,Rural,244,27,13,17,36,12,20.4371,-88.39393,false,0
+0810011,081,Tekom,X-Cocmil,false,Rural,129,12,6,10,11,10,20.34555,-88.48573,false,0
+0810013,081,Tekom,Pocbichén,false,Rural,117,13,6,8,24,13,20.46235,-88.48182,false,0
+0810014,081,Tekom,"",false,Rural,54,8,2,4,5,0,20.44724,-88.45648,false,0
+0810015,081,Tekom,"",false,Rural,2,0,0,0,0,0,20.44599,-88.42716,false,0
+0810021,081,Tekom,"",false,Rural,4,0,0,0,0,0,20.51531,-88.41938,false,0
+0810031,081,Tekom,"",false,Rural,3,0,0,0,0,0,20.58338,-88.32288,false,0
+0810046,081,Tekom,"",false,Rural,2,0,0,0,0,0,20.50155,-88.36055,false,0
+0810052,081,Tekom,"",false,Rural,5,0,0,0,0,0,20.52628,-88.3427,false,0
+0810065,081,Tekom,"",false,Rural,2,0,0,0,0,0,20.60144,-88.27103,false,0
+0810066,081,Tekom,"",false,Rural,2,0,0,0,0,0,20.57814,-88.26586,false,0
+0810067,081,Tekom,"",false,Rural,6,0,0,0,0,0,20.58156,-88.26725,false,0
+0820001,082,Telchac Pueblo,Telchac,false,Urbana,3496,299,125,164,334,1251,21.20335,-89.27127,true,344
+0820007,082,Telchac Pueblo,"",false,Rural,1,0,0,0,0,0,21.20869,-89.24591,false,0
+0820008,082,Telchac Pueblo,"",false,Rural,1,0,0,0,0,0,21.19441,-89.26507,false,0
+0820028,082,Telchac Pueblo,"",false,Rural,2,0,0,0,0,0,21.17719,-89.2758,false,0
+0820054,082,Telchac Pueblo,"",false,Rural,3,0,0,0,0,0,21.24991,-89.24671,false,0
+0820062,082,Telchac Pueblo,"",false,Rural,1,0,0,0,0,0,21.21897,-89.25505,false,0
+0820063,082,Telchac Pueblo,"",false,Rural,4,0,0,0,0,0,21.20935,-89.24511,false,0
+0820064,082,Telchac Pueblo,"",false,Rural,4,0,0,0,0,0,21.17517,-89.27547,false,0
+0830001,083,Telchac Puerto,Telchac Puerto,false,Rural,1913,176,85,83,230,624,21.343,-89.26422,true,324
+0830026,083,Telchac Puerto,"",false,Rural,2,0,0,0,0,0,21.32839,-89.26113,false,0
+0840001,084,Temax,Temax,false,Urbana,6472,667,334,337,753,1073,21.15184,-88.93863,true,446
+0840002,084,Temax,"",false,Rural,4,0,0,0,0,0,21.15683,-89.00915,false,0
+0840003,084,Temax,Chenché de las Torres,false,Rural,253,32,4,7,23,1,21.13021,-88.98127,false,0
+0840004,084,Temax,"",false,Rural,43,0,3,3,7,7,21.22929,-88.92381,false,0
+0840005,084,Temax,San Antonio Cámara,false,Rural,246,24,8,13,34,40,21.18006,-88.85967,false,0
+0840033,084,Temax,"",false,Rural,2,0,0,0,0,0,21.13533,-88.91822,false,0
+0840035,084,Temax,"",false,Rural,11,0,0,0,0,0,21.1453,-88.92948,false,0
+0840072,084,Temax,"",false,Rural,5,0,0,0,0,0,21.14675,-88.92533,false,0
+0840135,084,Temax,"",false,Rural,1,0,0,0,0,0,21.13684,-88.93317,false,0
+0850001,085,Temozón,Temozón,false,Urbana,7365,753,442,403,949,1406,20.80368,-88.20116,true,1018
+0850002,085,Temozón,Actuncoh,false,Rural,505,64,31,45,86,39,20.91631,-88.11258,false,0
+0850013,085,Temozón,"",false,Rural,1,0,0,0,0,0,20.81974,-88.2399,false,0
+0850016,085,Temozón,Dzalbay,false,Rural,652,101,45,36,90,145,20.8348,-88.05316,false,0
+0850021,085,Temozón,Hunukú,false,Urbana,3549,403,223,196,501,444,20.85185,-88.09058,true,688
+0850024,085,Temozón,"",false,Rural,56,8,1,6,11,8,20.88454,-88.01862,false,0
+0850030,085,Temozón,Nahbalam,false,Rural,2344,262,140,142,282,271,20.9354,-88.0089,true,3
+0850033,085,Temozón,"",false,Rural,1,0,0,0,0,0,20.94726,-88.01044,false,0
+0850057,085,Temozón,Santa Rita,false,Rural,531,52,35,31,83,222,20.86129,-88.14595,false,0
+0850074,085,Temozón,"",false,Rural,4,0,0,0,0,0,20.92294,-88.23537,false,0
+0850094,085,Temozón,X'Tut,false,Rural,290,30,19,15,31,78,20.86701,-87.96548,false,0
+0850095,085,Temozón,X-Uch,false,Rural,326,34,17,9,46,45,20.80533,-88.13599,true,1
+0850114,085,Temozón,"",false,Rural,1,0,0,0,0,0,20.78327,-88.19229,false,0
+0850115,085,Temozón,"",false,Rural,3,0,0,0,0,0,20.79228,-88.13464,false,0
+0850118,085,Temozón,"",false,Rural,82,11,2,6,8,13,20.80529,-88.14122,false,0
+0850130,085,Temozón,"",false,Rural,7,0,0,0,0,0,20.8021,-88.13921,false,0
+0850147,085,Temozón,"",false,Rural,2,0,0,0,0,0,20.81407,-88.23791,false,0
+0850178,085,Temozón,Ekbalam,false,Rural,374,43,20,26,71,104,20.89208,-88.14576,true,1
+0850197,085,Temozón,"",false,Rural,4,0,0,0,0,0,20.82891,-88.11152,false,0
+0850233,085,Temozón,"",false,Rural,2,0,0,0,0,0,20.78808,-88.20302,false,0
+0850243,085,Temozón,"",false,Rural,4,0,0,0,0,0,20.86166,-88.19235,false,0
+0850262,085,Temozón,"",false,Rural,4,0,0,0,0,0,20.94629,-88.04642,false,0
+0850285,085,Temozón,Yokdzonot Presentado,false,Rural,498,60,34,39,53,46,20.94079,-87.8586,false,0
+0850297,085,Temozón,"",false,Rural,4,0,0,0,0,0,20.8262,-88.11688,false,0
+0850322,085,Temozón,"",false,Rural,3,0,0,0,0,0,20.79012,-88.13421,false,0
+0850323,085,Temozón,"",false,Rural,5,0,0,0,0,0,20.78952,-88.12438,false,0
+0850328,085,Temozón,"",false,Rural,3,0,0,0,0,0,20.83376,-88.13586,false,0
+0850380,085,Temozón,"",false,Rural,5,0,0,0,0,0,20.786,-88.18214,false,0
+0850382,085,Temozón,"",false,Rural,8,1,0,0,0,1,20.8058,-88.13087,false,0
+0850397,085,Temozón,"",false,Rural,2,0,0,0,0,0,20.8034,-88.14754,false,0
+0850407,085,Temozón,"",false,Rural,13,0,0,1,5,1,20.81518,-88.14158,false,0
+0850422,085,Temozón,"",false,Rural,5,0,0,0,0,0,20.80316,-88.13739,false,0
+0850447,085,Temozón,"",false,Rural,1,0,0,0,0,0,20.79949,-88.23226,false,0
+0850469,085,Temozón,"",false,Rural,1,0,0,0,0,0,20.82856,-88.13768,false,0
+0850473,085,Temozón,"",false,Rural,1,0,0,0,0,0,20.8131,-88.1441,false,0
+0850474,085,Temozón,"",false,Rural,1,0,0,0,0,0,20.91088,-88.18793,false,0
+0850478,085,Temozón,"",false,Rural,2,0,0,0,0,0,20.81341,-88.22492,false,0
+0850480,085,Temozón,"",false,Rural,2,0,0,0,0,0,20.87364,-88.18947,false,0
+0850481,085,Temozón,"",false,Rural,1,0,0,0,0,0,20.84336,-88.1751,false,0
+0850483,085,Temozón,"",false,Rural,4,0,0,0,0,0,20.8144,-88.19196,false,0
+0850485,085,Temozón,"",false,Rural,2,0,0,0,0,0,20.87381,-88.15279,false,0
+0850487,085,Temozón,"",false,Rural,2,0,0,0,0,0,20.80333,-88.21574,false,0
+0850498,085,Temozón,"",false,Rural,4,0,0,0,0,0,20.79501,-88.16195,false,0
+0850507,085,Temozón,"",false,Rural,2,0,0,0,0,0,20.89164,-88.1984,false,0
+0850509,085,Temozón,"",false,Rural,3,0,0,0,0,0,20.9465,-88.09475,false,0
+0850510,085,Temozón,"",false,Rural,1,0,0,0,0,0,20.94022,-88.18786,false,0
+0860001,086,Tepakán,Tepakán,false,Rural,1942,173,87,95,202,158,21.04938,-89.03945,true,199
+0860002,086,Tepakán,Kantirix,false,Rural,179,18,10,7,23,9,21.03108,-89.03079,false,0
+0860003,086,Tepakán,"",false,Rural,2,0,0,0,0,0,21.06941,-88.98576,false,0
+0860014,086,Tepakán,"",false,Rural,8,0,0,0,0,0,21.05605,-89.04367,false,0
+0860021,086,Tepakán,"",false,Rural,1,0,0,0,0,0,21.06311,-89.00921,false,0
+0860035,086,Tepakán,"",false,Rural,1,0,0,0,0,0,21.0554,-89.04032,false,0
+0870001,087,Tetiz,Tetiz,false,Urbana,4550,523,228,208,526,864,20.96191,-89.93345,true,238
+0870002,087,Tetiz,Nohuayún,false,Rural,898,107,55,49,124,116,20.97472,-89.96904,false,0
+0870059,087,Tetiz,"",false,Rural,1,0,0,0,0,0,20.98032,-89.91423,false,0
+0870066,087,Tetiz,"",false,Rural,1,0,0,0,0,0,20.98608,-89.89841,false,0
+0870081,087,Tetiz,"",false,Rural,6,0,0,0,0,0,20.97344,-89.92101,false,0
+0870086,087,Tetiz,"",false,Rural,1,0,0,0,0,0,20.95166,-89.93879,false,0
+0870087,087,Tetiz,"",false,Rural,4,0,0,0,0,0,20.97266,-89.96229,false,0
+0870091,087,Tetiz,"",false,Rural,3,0,0,0,0,0,20.96739,-89.92381,false,0
+0880001,088,Teya,Teya,false,Rural,1917,230,93,79,194,92,21.04854,-89.07371,true,209
+0890001,089,Ticul,Ticul,false,Urbana,35183,3536,1822,1818,4231,7487,20.39834,-89.53445,true,3604
+0890004,089,Ticul,"",false,Rural,1,0,0,0,0,0,20.41105,-89.52113,false,0
+0890007,089,Ticul,Pustunich,false,Urbana,2624,296,126,134,303,442,20.36872,-89.51232,true,159
+0890012,089,Ticul,"",false,Rural,25,4,1,1,3,13,20.3876,-89.55412,false,0
+0890014,089,Ticul,Yotholín,false,Urbana,2569,334,134,117,262,627,20.32707,-89.4554,true,162
+0890015,089,Ticul,"",false,Rural,6,0,0,0,0,0,20.41931,-89.55099,false,0
+0890032,089,Ticul,"",false,Rural,2,0,0,0,0,0,20.38646,-89.65426,false,0
+0890036,089,Ticul,"",false,Rural,6,0,0,0,0,0,20.38915,-89.54957,false,0
+0890038,089,Ticul,"",false,Rural,5,0,0,0,0,0,20.32368,-89.4461,false,0
+0890046,089,Ticul,"",false,Rural,2,0,0,0,0,0,20.33448,-89.46343,false,0
+0890064,089,Ticul,"",false,Rural,5,0,0,0,0,0,20.43058,-89.55129,false,0
+0890066,089,Ticul,"",false,Rural,5,1,0,0,0,1,20.4128,-89.54888,false,0
+0890082,089,Ticul,"",false,Rural,1,0,0,0,0,0,20.3814,-89.552,false,0
+0890094,089,Ticul,"",false,Rural,21,2,0,2,4,3,20.26813,-89.53407,false,0
+0890097,089,Ticul,"",false,Rural,1,0,0,0,0,0,20.43611,-89.53693,false,0
+0890105,089,Ticul,"",false,Rural,16,2,0,0,4,8,20.41501,-89.53881,false,0
+0890112,089,Ticul,"",false,Rural,1,0,0,0,0,0,20.35313,-89.50138,false,0
+0890115,089,Ticul,"",false,Rural,2,0,0,0,0,0,20.3397,-89.47708,false,0
+0890128,089,Ticul,"",false,Rural,1,0,0,0,0,0,20.4022,-89.5646,false,0
+0890132,089,Ticul,"",false,Rural,15,0,0,0,0,0,20.41652,-89.51692,false,0
+0890141,089,Ticul,"",false,Rural,1,0,0,0,0,0,20.40979,-89.55233,false,0
+0890155,089,Ticul,"",false,Rural,3,0,0,0,0,0,20.42132,-89.53816,false,0
+0900001,090,Timucuy,Timucuy,false,Urbana,4204,418,216,232,521,1071,20.81051,-89.5135,true,195
+0900002,090,Timucuy,Subincancab,false,Rural,1143,123,58,64,157,128,20.86708,-89.5318,true,2
+0900003,090,Timucuy,Tekik de Regil,false,Rural,2080,175,109,120,270,643,20.81711,-89.56062,true,2
+0900004,090,Timucuy,"",false,Rural,8,0,0,0,0,0,20.84978,-89.52074,false,0
+0900021,090,Timucuy,"",false,Rural,20,2,2,1,1,5,20.81273,-89.52448,false,0
+0900023,090,Timucuy,"",false,Rural,7,0,0,0,0,0,20.82242,-89.51532,false,0
+0900031,090,Timucuy,"",false,Rural,1,0,0,0,0,0,20.74681,-89.56677,false,0
+0900034,090,Timucuy,"",false,Rural,1,0,0,0,0,0,20.85982,-89.52972,false,0
+0900036,090,Timucuy,"",false,Rural,2,0,0,0,0,0,20.8196,-89.55247,false,0
+0900040,090,Timucuy,"",false,Rural,3,0,0,0,0,0,20.80308,-89.50942,false,0
+0900043,090,Timucuy,"",false,Rural,2,0,0,0,0,0,20.85804,-89.52891,false,0
+0900047,090,Timucuy,"",false,Rural,5,0,0,0,0,0,20.81188,-89.52759,false,0
+0900058,090,Timucuy,"",false,Rural,2,0,0,0,0,0,20.86821,-89.52679,false,0
+0900064,090,Timucuy,"",false,Rural,3,0,0,0,0,0,20.82626,-89.55903,false,0
+0900065,090,Timucuy,"",false,Rural,4,0,0,0,0,0,20.80285,-89.51417,false,0
+0900072,090,Timucuy,"",false,Rural,4,0,0,0,0,0,20.85544,-89.52434,false,0
+0900073,090,Timucuy,"",false,Rural,2,0,0,0,0,0,20.8496,-89.51776,false,0
+0900075,090,Timucuy,"",false,Rural,2,0,0,0,0,0,20.8277,-89.55842,false,0
+0900076,090,Timucuy,"",false,Rural,1,0,0,0,0,0,20.81798,-89.56914,false,0
+0900077,090,Timucuy,"",false,Rural,1,0,0,0,0,0,20.81953,-89.57777,false,0
+0900080,090,Timucuy,"",false,Rural,6,0,0,0,0,0,20.86223,-89.53498,false,0
+0900081,090,Timucuy,"",false,Rural,2,0,0,0,0,0,20.87308,-89.52096,false,0
+0910001,091,Tinum,Tinum,false,Rural,1929,188,98,94,200,527,20.76714,-88.39124,true,222
+0910005,091,Tinum,"",false,Rural,33,2,2,3,3,18,20.66916,-88.45059,false,0
+0910006,091,Tinum,Pisté,false,Urbana,6496,722,378,365,870,1833,20.6986,-88.58824,true,678
+0910008,091,Tinum,"",false,Rural,95,17,7,3,11,54,20.66694,-88.5118,false,0
+0910009,091,Tinum,San Francisco Grande,false,Rural,1793,223,117,114,254,455,20.70104,-88.47229,false,0
+0910011,091,Tinum,Tohopkú,false,Rural,676,93,48,46,93,291,20.65397,-88.4641,false,0
+0910012,091,Tinum,X-Calakoop,false,Rural,1494,149,87,80,199,464,20.65214,-88.52648,true,1
+0910019,091,Tinum,"",false,Rural,21,2,1,3,4,13,20.65065,-88.51138,false,0
+0910021,091,Tinum,"",false,Rural,68,9,4,3,6,11,20.68372,-88.56293,false,0
+0910048,091,Tinum,"",false,Rural,2,0,0,0,0,0,20.64139,-88.63159,false,0
+0910057,091,Tinum,"",false,Rural,40,2,1,2,5,13,20.63069,-88.63679,false,0
+0910079,091,Tinum,"",false,Rural,23,3,4,0,4,23,20.64816,-88.50955,false,0
+0910089,091,Tinum,"",false,Rural,17,0,0,0,5,14,20.64728,-88.50343,false,0
+0910147,091,Tinum,"",false,Rural,1,0,0,0,0,0,20.77415,-88.40115,false,0
+0910163,091,Tinum,"",false,Rural,8,0,0,0,0,0,20.68814,-88.57665,false,0
+0910164,091,Tinum,"",false,Rural,4,0,0,0,0,0,20.69239,-88.58934,false,0
+0920001,092,Tixcacalcupul,Tixcacalcupul,false,Urbana,4174,506,271,268,556,925,20.53709,-88.27027,true,564
+0920002,092,Tixcacalcupul,"",false,Rural,49,4,4,3,6,0,20.35802,-88.30179,false,0
+0920004,092,Tixcacalcupul,Ekpedz,false,Rural,1617,231,123,127,204,89,20.31718,-88.43033,false,0
+0920007,092,Tixcacalcupul,Mahas,false,Rural,457,36,20,31,79,16,20.31121,-88.33189,false,0
+0920008,092,Tixcacalcupul,"",false,Rural,7,0,0,0,1,0,20.348,-88.24938,false,0
+0920009,092,Tixcacalcupul,Poop,false,Rural,576,72,33,31,71,49,20.33074,-88.4012,false,0
+0920019,092,Tixcacalcupul,X-Tohbil,false,Rural,405,55,32,30,52,11,20.30439,-88.2683,false,0
+0920021,092,Tixcacalcupul,"",false,Rural,1,0,0,0,0,0,20.30846,-88.28705,false,0
+0920023,092,Tixcacalcupul,San José,false,Rural,591,72,40,37,80,11,20.35612,-88.41544,false,0
+0920056,092,Tixcacalcupul,"",false,Rural,2,0,0,0,0,0,20.34908,-88.2569,false,0
+0920077,092,Tixcacalcupul,"",false,Rural,1,0,0,0,0,0,20.54063,-88.29065,false,0
+0920081,092,Tixcacalcupul,"",false,Rural,1,0,0,0,0,0,20.49778,-88.31895,false,0
+0920099,092,Tixcacalcupul,"",false,Rural,5,0,0,0,0,0,20.53566,-88.26373,false,0
+0920111,092,Tixcacalcupul,"",false,Rural,1,0,0,0,0,0,20.48813,-88.30296,false,0
+0920119,092,Tixcacalcupul,"",false,Rural,1,0,0,0,0,0,20.45265,-88.29667,false,0
+0930001,093,Tixkokob,Tixkokob,false,Urbana,11904,1070,540,567,1382,3016,21.00248,-89.39505,true,821
+0930002,093,Tixkokob,"",false,Rural,2,0,0,0,0,0,20.96284,-89.33934,false,0
+0930003,093,Tixkokob,San Antonio Millet,false,Rural,641,72,28,25,53,90,20.97283,-89.39762,false,0
+0930004,093,Tixkokob,Ekmul,false,Rural,2303,226,111,122,275,332,20.96534,-89.34899,true,4
+0930005,093,Tixkokob,Euán,false,Rural,1291,115,54,57,148,161,20.9979,-89.34188,true,2
+0930006,093,Tixkokob,Hubilá,false,Rural,235,16,13,14,35,40,20.92624,-89.33468,false,0
+0930007,093,Tixkokob,"",false,Rural,21,3,2,0,1,3,21.04333,-89.38309,false,0
+0930009,093,Tixkokob,Nolo,false,Rural,1590,136,68,90,170,390,21.00916,-89.42364,true,2
+0930010,093,Tixkokob,Ruinas de Aké,false,Rural,343,21,20,21,48,66,20.9494,-89.30186,false,0
+0930011,093,Tixkokob,"",false,Rural,4,0,0,0,0,0,20.99005,-89.41961,false,0
+0930013,093,Tixkokob,"",false,Rural,41,2,1,1,6,14,21.02364,-89.43527,false,0
+0930016,093,Tixkokob,"",false,Rural,2,0,0,0,0,0,21.00576,-89.41262,false,0
+0930018,093,Tixkokob,"",false,Rural,1,0,0,0,0,0,20.97918,-89.36425,false,0
+0930021,093,Tixkokob,"",false,Rural,1,0,0,0,0,0,20.98349,-89.34334,false,0
+0930034,093,Tixkokob,"",false,Rural,1,0,0,0,0,0,20.96046,-89.3309,false,0
+0930044,093,Tixkokob,"",false,Rural,2,0,0,0,0,0,20.98837,-89.39849,false,0
+0930056,093,Tixkokob,"",false,Rural,1,0,0,0,0,0,21.00879,-89.43966,false,0
+0930065,093,Tixkokob,"",false,Rural,4,0,0,0,0,0,21.01485,-89.39794,false,0
+0930067,093,Tixkokob,"",false,Rural,1,0,0,0,0,0,21.00528,-89.37784,false,0
+0930073,093,Tixkokob,"",false,Rural,4,0,0,0,0,0,21.00267,-89.41521,false,0
+0930081,093,Tixkokob,"",false,Rural,2,0,0,0,0,0,21.00119,-89.3761,false,0
+0930087,093,Tixkokob,"",false,Rural,2,0,0,0,0,0,21.00429,-89.41097,false,0
+0930090,093,Tixkokob,"",false,Rural,1,0,0,0,0,0,20.95628,-89.33176,false,0
+0930094,093,Tixkokob,"",false,Rural,8,0,0,0,0,0,20.96839,-89.34689,false,0
+0930097,093,Tixkokob,"",false,Rural,2,0,0,0,0,0,21.01787,-89.36702,false,0
+0930103,093,Tixkokob,"",false,Rural,1,0,0,0,0,0,21.02986,-89.42084,false,0
+0930106,093,Tixkokob,"",false,Rural,2,0,0,0,0,0,21.02105,-89.42064,false,0
+0930107,093,Tixkokob,"",false,Rural,2,0,0,0,0,0,21.01449,-89.43325,false,0
+0930109,093,Tixkokob,"",false,Rural,2,0,0,0,0,0,21.02289,-89.4453,false,0
+0930120,093,Tixkokob,"",false,Rural,4,0,0,0,0,0,20.96819,-89.34391,false,0
+0930123,093,Tixkokob,"",false,Rural,1,0,0,0,0,0,20.95638,-89.31962,false,0
+0930125,093,Tixkokob,"",false,Rural,1,0,0,0,0,0,20.95441,-89.34841,false,0
+0940001,094,Tixmehuac,Tixmehuac,false,Urbana,2786,322,167,135,293,311,20.23572,-89.109,true,631
+0940004,094,Tixmehuac,"",false,Rural,23,6,1,0,1,0,20.28235,-89.07692,false,0
+0940005,094,Tixmehuac,Chicán,false,Rural,705,77,39,52,106,4,20.33898,-89.15911,false,0
+0940007,094,Tixmehuac,"",false,Rural,34,1,4,0,3,1,20.35574,-89.07535,false,0
+0940008,094,Tixmehuac,Dzutoh,false,Rural,156,21,7,7,16,1,20.2614,-89.06293,false,0
+0940010,094,Tixmehuac,Kimbilá,false,Rural,692,90,50,49,107,28,20.2964,-89.08491,false,0
+0940015,094,Tixmehuac,Sabacché,false,Rural,795,92,59,55,138,75,20.31576,-89.02689,false,0
+0940023,094,Tixmehuac,Sisbic,false,Rural,177,19,13,14,30,4,20.28772,-89.06654,false,0
+0940025,094,Tixmehuac,"",false,Rural,64,7,6,7,6,13,20.29443,-89.03612,false,0
+0940026,094,Tixmehuac,"",false,Rural,1,0,0,0,0,0,20.27918,-89.07585,false,0
+0940027,094,Tixmehuac,"",false,Rural,9,0,0,0,0,0,20.28085,-89.02348,false,0
+0940043,094,Tixmehuac,"",false,Rural,1,0,0,0,0,0,20.21334,-89.09516,false,0
+0940083,094,Tixmehuac,"",false,Rural,1,0,0,0,0,0,20.24973,-89.08652,false,0
+0950001,095,Tixpéhual,Tixpéhual,false,Urbana,3723,294,170,186,411,673,20.97817,-89.4419,true,175
+0950003,095,Tixpéhual,Chochoh,false,Rural,589,55,23,18,43,73,20.99339,-89.46714,false,0
+0950004,095,Tixpéhual,Kilinché,false,Rural,303,31,12,14,24,49,20.99722,-89.43685,true,1
+0950005,095,Tixpéhual,Sahé,false,Rural,546,55,26,22,81,131,20.92224,-89.46274,true,2
+0950006,095,Tixpéhual,Techoh,false,Rural,386,28,10,14,42,88,20.9721,-89.5213,false,0
+0950018,095,Tixpéhual,"",false,Rural,4,0,0,0,0,0,20.97882,-89.45652,false,0
+0950023,095,Tixpéhual,Cucá,false,Rural,127,12,2,4,13,25,20.93985,-89.40659,false,0
+0950047,095,Tixpéhual,"",false,Rural,2,0,0,0,0,0,20.9751,-89.45614,false,0
+0950053,095,Tixpéhual,"",false,Rural,3,0,0,0,0,0,20.9862,-89.43893,false,0
+0950054,095,Tixpéhual,"",false,Rural,1,0,0,0,0,0,20.9916,-89.44068,false,0
+0950067,095,Tixpéhual,"",false,Rural,1,0,0,0,0,0,20.98676,-89.43905,false,0
+0950068,095,Tixpéhual,"",false,Rural,2,0,0,0,0,0,20.9711,-89.42847,false,0
+0950084,095,Tixpéhual,"",false,Rural,3,0,0,0,0,0,20.99852,-89.42823,false,0
+0960001,096,Tizimín,Tizimín,false,Urbana,52593,5646,2941,2923,6619,13392,21.14352,-88.15227,true,4261
+0960003,096,Tizimín,Xbohom,false,Rural,105,9,9,3,18,3,21.16274,-88.19185,false,0
+0960007,096,Tizimín,Cenote Azul,false,Rural,209,28,15,8,28,58,21.27606,-87.71853,false,0
+0960008,096,Tizimín,Colonia Yucatán,false,Rural,1218,130,56,78,123,174,21.21225,-87.72549,true,3
+0960009,096,Tizimín,El Cuyo,false,Rural,1787,209,87,102,244,384,21.51686,-87.67814,true,60
+0960011,096,Tizimín,Chan San Antonio,false,Rural,517,56,20,24,60,42,21.2225,-88.24009,false,0
+0960013,096,Tizimín,Chenkekén,false,Rural,326,41,21,20,43,11,21.3039,-88.05763,false,0
+0960014,096,Tizimín,"",false,Rural,9,0,0,0,0,0,21.3248,-87.94012,false,0
+0960017,096,Tizimín,Dzonot Aké,false,Rural,459,50,25,20,50,68,21.23675,-87.93668,false,0
+0960018,096,Tizimín,"",false,Rural,98,7,2,2,17,0,21.32403,-87.90929,false,0
+0960019,096,Tizimín,Dzonot Carretero,false,Rural,2290,242,131,135,308,736,21.40203,-87.87817,false,0
+0960021,096,Tizimín,Dzonot Mezo,false,Rural,334,56,19,16,42,27,21.03891,-87.94661,false,0
+0960022,096,Tizimín,Dzonot Tigre,false,Rural,118,7,7,8,6,27,21.24644,-87.9104,false,0
+0960023,096,Tizimín,El Edén (Yaxic),false,Rural,320,35,14,19,44,98,21.04449,-87.67884,false,0
+0960026,096,Tizimín,Kikil,false,Rural,244,27,12,11,27,69,21.19105,-88.16834,false,0
+0960027,096,Tizimín,La Libertad,false,Rural,102,12,5,4,17,7,21.25207,-87.78014,false,0
+0960029,096,Tizimín,Manuel Cepeda Peraza,false,Rural,443,54,32,33,62,25,21.2313,-87.65295,false,0
+0960031,096,Tizimín,Moctezuma,false,Rural,441,54,25,32,55,85,21.41125,-87.70802,false,0
+0960033,096,Tizimín,X-Panhatoro,false,Rural,273,27,16,16,36,86,21.32005,-88.1015,false,0
+0960034,096,Tizimín,Popolnáh,false,Urbana,3504,408,208,205,478,518,20.9936,-87.56419,true,367
+0960039,096,Tizimín,Samaria,false,Rural,210,17,7,12,28,86,21.26164,-87.74824,false,0
+0960041,096,Tizimín,"",false,Rural,68,9,1,1,3,10,21.26702,-87.53738,false,0
+0960044,096,Tizimín,San Francisco Yohactún,false,Rural,142,11,5,5,21,74,21.43156,-87.9271,false,0
+0960045,096,Tizimín,San Isidro Kilómetro Catorce (San Isidro),false,Rural,210,23,15,14,32,44,21.09701,-87.67396,false,0
+0960050,096,Tizimín,San Lorenzo Chiquilá,false,Rural,389,50,19,27,61,30,21.00731,-87.90121,false,0
+0960051,096,Tizimín,"",false,Rural,9,1,0,1,1,0,21.29772,-87.98044,false,0
+0960052,096,Tizimín,San Luis Tzuctuk,false,Rural,241,26,14,13,28,6,21.0822,-87.85265,false,0
+0960055,096,Tizimín,Kalax Yokdzonot,false,Rural,104,12,2,7,12,21,21.32826,-87.89011,false,0
+0960058,096,Tizimín,San Pedro Juárez,false,Rural,288,29,16,16,40,74,21.15914,-87.90133,false,0
+0960060,096,Tizimín,Santa Clara Dzibalkú,false,Rural,200,22,7,8,24,10,21.37283,-88.06638,false,0
+0960063,096,Tizimín,Santa Elena,false,Rural,103,14,9,3,14,30,21.18789,-87.67452,false,0
+0960064,096,Tizimín,"",false,Rural,5,0,0,0,0,1,21.34149,-87.69275,false,0
+0960067,096,Tizimín,Santa Rosa Concepción,false,Rural,158,8,12,11,24,22,21.15211,-87.66402,false,0
+0960068,096,Tizimín,La Sierra,false,Rural,455,59,32,36,60,72,21.19776,-87.71861,false,0
+0960069,096,Tizimín,Sucopó,false,Rural,1668,190,88,97,204,115,21.16116,-88.04877,false,0
+0960070,096,Tizimín,Tezoco Nuevo,false,Rural,165,19,15,17,18,17,21.31043,-87.56161,false,0
+0960071,096,Tizimín,Tixcancal,false,Rural,2235,279,161,155,254,276,21.03534,-87.85148,true,2
+0960073,096,Tizimín,Xkalax de Dzibalkú,false,Rural,156,8,14,9,22,26,21.39315,-87.97549,false,0
+0960074,096,Tizimín,X-Makulán,false,Rural,105,20,6,4,6,1,21.29601,-87.95302,false,0
+0960075,096,Tizimín,"",false,Rural,95,5,4,5,21,14,21.16015,-88.18549,false,0
+0960076,096,Tizimín,Yaxchekú,false,Rural,265,28,12,15,34,30,21.2076,-87.93316,false,0
+0960077,096,Tizimín,Yohactún de Hidalgo,false,Rural,351,57,17,19,34,31,21.41718,-88.02066,false,0
+0960080,096,Tizimín,"",false,Rural,3,0,0,0,0,0,21.31263,-88.08328,false,0
+0960092,096,Tizimín,"",false,Rural,8,0,0,0,0,0,21.31041,-88.12078,false,0
+0960093,096,Tizimín,"",false,Rural,2,0,0,0,0,0,21.25312,-88.16108,false,0
+0960142,096,Tizimín,San Isidro Kancabdzonot,false,Rural,121,16,5,6,23,7,21.00778,-87.9339,false,0
+0960153,096,Tizimín,"",false,Rural,9,0,0,0,0,0,21.41275,-87.71103,false,0
+0960187,096,Tizimín,"",false,Rural,4,0,0,0,0,0,21.16447,-88.11818,false,0
+0960190,096,Tizimín,"",false,Rural,3,0,0,0,0,0,21.2397,-87.79491,false,0
+0960192,096,Tizimín,"",false,Rural,4,0,0,0,0,0,21.22183,-87.8587,false,0
+0960213,096,Tizimín,San José Conde,false,Rural,130,9,4,6,23,30,21.16371,-87.66323,false,0
+0960218,096,Tizimín,San Manuel Kilómetro Once,false,Rural,330,36,20,19,47,58,21.12287,-87.6754,false,0
+0960223,096,Tizimín,"",false,Rural,4,0,0,0,0,0,21.33385,-87.77171,false,0
+0960230,096,Tizimín,San Pedro Bacab,false,Rural,169,28,10,11,23,28,21.2964,-87.65456,false,0
+0960231,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.21545,-87.85456,false,0
+0960232,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.44895,-88.04216,false,0
+0960241,096,Tizimín,"",false,Rural,4,0,0,0,0,0,21.27092,-87.617,false,0
+0960314,096,Tizimín,"",false,Rural,65,6,5,7,5,15,21.18379,-87.65317,false,0
+0960315,096,Tizimín,Luis Rosado Vega,false,Rural,127,18,6,11,21,37,21.18384,-87.64301,false,0
+0960316,096,Tizimín,"",false,Rural,3,0,0,0,0,0,21.18036,-87.72493,false,0
+0960317,096,Tizimín,"",false,Rural,42,3,1,1,8,10,21.17296,-87.72494,false,0
+0960319,096,Tizimín,"",false,Rural,84,7,6,3,12,14,21.03809,-87.65849,false,0
+0960322,096,Tizimín,San José Montecristo,false,Rural,196,14,9,11,29,57,21.06571,-87.67732,false,0
+0960323,096,Tizimín,"",false,Rural,94,8,2,9,15,17,21.20216,-87.73718,false,0
+0960327,096,Tizimín,"",false,Rural,47,7,3,2,5,7,21.23151,-87.68987,false,0
+0960329,096,Tizimín,"",false,Rural,28,2,1,4,1,12,21.31896,-87.56621,false,0
+0960331,096,Tizimín,"",false,Rural,4,0,0,0,0,0,21.50286,-87.97663,false,0
+0960345,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.44371,-87.97226,false,0
+0960349,096,Tizimín,"",false,Rural,4,0,0,0,0,0,21.46866,-87.98755,false,0
+0960352,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.41067,-87.78945,false,0
+0960359,096,Tizimín,"",false,Rural,6,0,0,0,0,0,21.36051,-88.11729,false,0
+0960360,096,Tizimín,"",false,Rural,7,0,0,0,0,3,21.34158,-87.59003,false,0
+0960363,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.31549,-88.06774,false,0
+0960375,096,Tizimín,Santa Rosa y Anexas,false,Rural,611,85,35,48,83,210,21.31159,-87.74756,false,0
+0960377,096,Tizimín,Santa María,false,Rural,530,53,28,25,72,120,21.35458,-87.7443,false,0
+0960378,096,Tizimín,"",false,Rural,5,0,0,0,0,0,21.3856,-87.72259,false,0
+0960385,096,Tizimín,"",false,Rural,4,0,0,0,0,0,21.26295,-88.07398,false,0
+0960389,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.35771,-88.11586,false,0
+0960391,096,Tizimín,"",false,Rural,9,0,0,0,0,0,21.31298,-88.15152,false,0
+0960394,096,Tizimín,"",false,Rural,2,0,0,0,0,0,21.39726,-87.74145,false,0
+0960397,096,Tizimín,"",false,Rural,3,0,0,0,0,0,21.31384,-87.76593,false,0
+0960398,096,Tizimín,San Juan Kilómetro Cuatro,false,Rural,182,14,9,20,30,11,21.19014,-87.68876,false,0
+0960404,096,Tizimín,"",false,Rural,41,4,0,3,4,6,21.19681,-87.71115,false,0
+0960413,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.14708,-88.18635,true,2
+0960416,096,Tizimín,"",false,Rural,6,0,0,0,0,0,21.14716,-88.23583,false,0
+0960436,096,Tizimín,"",false,Rural,9,0,0,0,0,5,21.15977,-87.70042,false,0
+0960440,096,Tizimín,Trascorral,false,Rural,122,20,8,13,12,10,21.0149,-87.7552,false,0
+0960442,096,Tizimín,"",false,Rural,4,0,0,0,0,0,21.36481,-87.74182,false,0
+0960468,096,Tizimín,"",false,Rural,4,0,0,0,0,0,21.24382,-87.82866,false,0
+0960469,096,Tizimín,"",false,Rural,5,0,0,0,0,0,21.25083,-88.17349,false,0
+0960470,096,Tizimín,Santa Ana,false,Rural,266,42,13,16,34,67,21.25485,-87.76512,false,0
+0960471,096,Tizimín,San Andrés,false,Rural,324,36,19,26,57,63,20.98519,-87.6912,false,0
+0960472,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.51503,-87.96617,false,0
+0960476,096,Tizimín,"",false,Rural,4,0,0,0,0,0,21.36539,-87.74244,false,0
+0960488,096,Tizimín,"",false,Rural,2,0,0,0,0,0,21.4547,-87.86527,false,0
+0960491,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.1708,-87.90433,false,0
+0960493,096,Tizimín,"",false,Rural,9,0,0,0,0,0,21.34002,-87.9138,false,0
+0960497,096,Tizimín,Kabichén,false,Rural,254,31,20,24,25,0,21.1495,-87.95864,false,0
+0960506,096,Tizimín,Chan Tres Reyes,false,Rural,106,12,6,10,13,41,21.00052,-87.68214,false,0
+0960509,096,Tizimín,Chan Cenote,false,Urbana,2587,365,203,176,384,313,20.9916,-87.78521,true,122
+0960531,096,Tizimín,"",false,Rural,8,0,0,0,0,0,21.32991,-87.9556,false,0
+0960534,096,Tizimín,"",false,Rural,8,0,0,0,0,0,21.27085,-87.92485,false,0
+0960536,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.08106,-88.05672,false,0
+0960538,096,Tizimín,"",false,Rural,4,0,0,0,0,0,21.11324,-87.83076,false,0
+0960539,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.02167,-87.67972,false,0
+0960545,096,Tizimín,"",false,Rural,2,0,0,0,0,0,21.24966,-88.18284,false,0
+0960583,096,Tizimín,"",false,Rural,4,0,0,0,0,0,21.26357,-87.91483,false,0
+0960590,096,Tizimín,"",false,Rural,3,0,0,0,0,0,21.1112,-88.14963,false,0
+0960591,096,Tizimín,"",false,Rural,8,0,0,0,0,0,21.13627,-87.87605,false,0
+0960592,096,Tizimín,"",false,Rural,2,0,0,0,0,0,21.21245,-87.78907,false,0
+0960595,096,Tizimín,"",false,Rural,4,0,0,0,0,0,21.22972,-87.74333,false,0
+0960596,096,Tizimín,"",false,Rural,4,0,0,0,0,0,21.44196,-87.70908,false,0
+0960603,096,Tizimín,"",false,Rural,5,0,0,0,0,0,21.42505,-87.985,false,0
+0960606,096,Tizimín,"",false,Rural,6,0,0,0,0,0,21.13861,-88.2336,false,0
+0960607,096,Tizimín,"",false,Rural,5,0,0,0,0,0,21.0915,-88.19463,false,0
+0960617,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.42044,-87.91224,false,0
+0960618,096,Tizimín,"",false,Rural,3,0,0,0,0,0,21.37831,-87.73314,false,0
+0960627,096,Tizimín,"",false,Rural,6,0,0,0,0,0,21.09437,-88.14511,false,0
+0960641,096,Tizimín,"",false,Rural,3,0,0,0,0,0,21.52212,-87.98896,false,0
+0960642,096,Tizimín,"",false,Rural,7,0,0,0,0,0,21.48031,-88.0813,false,0
+0960655,096,Tizimín,"",false,Rural,2,0,0,0,0,0,21.43212,-88.00257,false,0
+0960656,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.43429,-87.95135,false,0
+0960657,096,Tizimín,"",false,Rural,5,0,0,0,0,0,21.28425,-87.75882,false,0
+0960662,096,Tizimín,"",false,Rural,6,0,0,0,0,0,21.20135,-87.83361,false,0
+0960663,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.21176,-87.83053,false,0
+0960673,096,Tizimín,"",false,Rural,3,0,0,0,0,0,21.25887,-87.85306,false,0
+0960675,096,Tizimín,"",false,Rural,4,0,0,0,0,0,21.26276,-87.80474,false,0
+0960689,096,Tizimín,"",false,Rural,3,0,0,0,0,0,21.44089,-88.04372,false,0
+0960695,096,Tizimín,"",false,Rural,4,0,0,0,0,0,21.28748,-87.6015,false,0
+0960711,096,Tizimín,"",false,Rural,3,0,0,0,0,0,21.24051,-88.1748,false,0
+0960716,096,Tizimín,"",false,Rural,7,0,0,0,0,0,21.16213,-87.98626,false,0
+0960721,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.42107,-87.91853,false,0
+0960723,096,Tizimín,"",false,Rural,3,0,0,0,0,0,21.35242,-88.08223,false,0
+0960732,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.44309,-88.02022,false,0
+0960739,096,Tizimín,"",false,Rural,5,0,0,0,0,0,21.30779,-87.88969,false,0
+0960740,096,Tizimín,"",false,Rural,3,0,0,0,0,0,21.27014,-88.1903,false,0
+0960747,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.47986,-87.70805,false,0
+0960749,096,Tizimín,"",false,Rural,3,0,0,0,0,0,21.28476,-87.74254,false,0
+0960776,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.12307,-88.20863,false,0
+0960787,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.42874,-87.96852,false,0
+0960789,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.41698,-87.90945,false,0
+0960802,096,Tizimín,"",false,Rural,2,0,0,0,0,0,21.41985,-87.90371,false,0
+0960804,096,Tizimín,"",false,Rural,6,0,0,0,0,0,21.33789,-87.92712,false,0
+0960806,096,Tizimín,"",false,Rural,2,0,0,0,0,0,21.29093,-87.81576,false,0
+0960807,096,Tizimín,"",false,Rural,4,0,0,0,0,0,21.46532,-87.94813,false,0
+0960815,096,Tizimín,"",false,Rural,4,0,0,0,0,0,21.21022,-87.75321,false,0
+0960819,096,Tizimín,"",false,Rural,3,0,0,0,0,0,21.15616,-88.0439,false,0
+0960822,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.36982,-87.99607,false,0
+0960823,096,Tizimín,"",false,Rural,10,0,0,0,0,0,21.24585,-87.84604,false,0
+0960827,096,Tizimín,"",false,Rural,6,0,0,0,0,0,21.17032,-87.93899,false,0
+0960830,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.14889,-87.95432,false,0
+0960837,096,Tizimín,"",false,Rural,4,0,0,0,0,0,21.189,-87.76292,false,0
+0960845,096,Tizimín,"",false,Rural,2,0,0,0,0,0,21.36524,-87.76766,false,0
+0960849,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.23911,-88.02862,false,0
+0960858,096,Tizimín,"",false,Rural,6,0,0,0,0,0,21.24968,-88.01583,false,0
+0960864,096,Tizimín,"",false,Rural,4,0,0,0,0,0,21.20402,-88.22382,false,0
+0960869,096,Tizimín,"",false,Rural,2,0,0,0,0,0,21.12422,-88.18426,false,0
+0960870,096,Tizimín,"",false,Rural,5,0,0,0,0,0,21.13505,-88.10213,false,0
+0960875,096,Tizimín,"",false,Rural,8,0,0,0,0,0,21.07492,-88.07397,false,0
+0960886,096,Tizimín,Álamo,false,Rural,134,26,9,6,7,25,21.03294,-87.64226,false,0
+0960892,096,Tizimín,"",false,Rural,6,0,0,0,0,0,21.37267,-87.95404,false,0
+0960899,096,Tizimín,"",false,Rural,3,0,0,0,0,0,21.13143,-87.95625,false,0
+0960914,096,Tizimín,"",false,Rural,32,4,0,1,2,0,21.23551,-87.68017,false,0
+0960915,096,Tizimín,"",false,Rural,44,5,2,0,8,3,21.24229,-87.68115,false,0
+0960922,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.28728,-87.95322,false,0
+0960923,096,Tizimín,"",false,Rural,2,0,0,0,0,0,21.29239,-87.94967,false,0
+0960928,096,Tizimín,"",false,Rural,5,0,0,0,0,0,21.10271,-88.15899,false,0
+0960942,096,Tizimín,"",false,Rural,5,0,0,0,0,0,21.17398,-88.16271,false,0
+0960946,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.15532,-88.18438,false,0
+0960947,096,Tizimín,"",false,Rural,7,0,0,0,0,0,21.13486,-88.20226,false,0
+0960961,096,Tizimín,"",false,Rural,2,0,0,0,0,0,21.25433,-88.04599,false,0
+0960962,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.20871,-88.1598,false,0
+0960967,096,Tizimín,"",false,Rural,2,0,0,0,0,0,21.22232,-88.15282,false,0
+0961001,096,Tizimín,"",false,Rural,7,0,0,0,0,0,21.45667,-87.6436,false,0
+0961003,096,Tizimín,"",false,Rural,2,0,0,0,0,0,21.14782,-88.11653,false,0
+0961007,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.20854,-87.66495,false,0
+0961013,096,Tizimín,"",false,Rural,4,0,0,0,0,0,21.10327,-88.16117,false,0
+0961024,096,Tizimín,"",false,Rural,3,0,0,0,0,0,21.17435,-88.15834,false,0
+0961026,096,Tizimín,"",false,Rural,5,0,0,0,0,0,21.19735,-88.18442,false,0
+0961031,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.12917,-88.08944,false,0
+0961035,096,Tizimín,"",false,Rural,2,0,0,0,0,0,21.171,-88.15025,false,0
+0961042,096,Tizimín,"",false,Rural,4,0,0,0,0,0,21.17232,-88.12551,false,0
+0961056,096,Tizimín,"",false,Rural,2,0,0,0,0,0,21.24146,-88.07279,false,0
+0961057,096,Tizimín,"",false,Rural,2,0,0,0,0,0,21.25184,-88.07834,false,0
+0961065,096,Tizimín,"",false,Rural,3,0,0,0,0,0,21.29567,-88.10462,false,0
+0961074,096,Tizimín,"",false,Rural,3,0,0,0,0,0,21.18082,-88.0387,false,0
+0961086,096,Tizimín,"",false,Rural,5,0,0,0,0,0,21.14306,-88.21697,false,0
+0961093,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.21761,-88.13287,false,0
+0961094,096,Tizimín,"",false,Rural,2,0,0,0,0,0,21.20417,-88.269,false,0
+0961115,096,Tizimín,"",false,Rural,4,0,0,0,0,0,21.42424,-87.93894,false,0
+0961123,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.1482,-88.04943,false,0
+0961168,096,Tizimín,"",false,Rural,5,0,0,0,0,0,21.09993,-88.15373,false,0
+0961171,096,Tizimín,"",false,Rural,3,0,0,0,0,0,21.16674,-88.15812,false,0
+0961185,096,Tizimín,"",false,Rural,3,0,0,0,0,0,21.15289,-88.08182,false,0
+0961187,096,Tizimín,"",false,Rural,3,0,0,0,1,2,21.38083,-88.12468,false,0
+0961193,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.38807,-87.71657,false,0
+0961197,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.15888,-88.13807,false,0
+0961198,096,Tizimín,"",false,Rural,4,0,0,0,0,0,21.16729,-88.12597,false,0
+0961202,096,Tizimín,"",false,Rural,4,0,0,0,0,0,21.21488,-88.2546,false,0
+0961203,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.51989,-87.89052,false,0
+0961209,096,Tizimín,"",false,Rural,6,0,0,0,0,0,21.47335,-87.67421,false,0
+0961221,096,Tizimín,"",false,Rural,2,0,0,0,0,0,21.47024,-87.6685,false,0
+0961243,096,Tizimín,"",false,Rural,2,0,0,0,0,0,21.38982,-87.99241,false,0
+0961246,096,Tizimín,"",false,Rural,5,0,0,0,0,0,21.27574,-88.16233,false,0
+0961252,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.18002,-87.86698,false,0
+0961254,096,Tizimín,"",false,Rural,6,0,0,0,0,0,21.22623,-88.10365,false,0
+0961257,096,Tizimín,"",false,Rural,2,0,0,0,0,0,21.1267,-88.19099,false,0
+0961266,096,Tizimín,"",false,Rural,2,0,0,0,0,0,21.2244,-88.205,false,0
+0961267,096,Tizimín,"",false,Rural,2,0,0,0,0,0,21.26111,-88.0522,false,0
+0961275,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.43271,-87.7091,false,0
+0961287,096,Tizimín,"",false,Rural,2,0,0,0,0,0,21.46306,-87.72652,false,0
+0961291,096,Tizimín,"",false,Rural,3,0,0,0,0,0,21.43349,-88.01382,false,0
+0961295,096,Tizimín,"",false,Rural,3,0,0,0,0,0,21.13663,-88.12384,false,0
+0961312,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.40318,-87.90506,false,0
+0961322,096,Tizimín,"",false,Rural,5,0,0,0,0,0,21.2009,-88.16235,false,0
+0961324,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.1528,-88.06904,false,0
+0961330,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.47409,-87.82581,false,0
+0961345,096,Tizimín,"",false,Rural,7,0,0,0,0,0,21.15617,-88.2459,false,0
+0961355,096,Tizimín,"",false,Rural,3,0,0,0,0,0,21.14005,-88.03496,false,0
+0961358,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.19135,-88.12199,false,0
+0961363,096,Tizimín,"",false,Rural,5,0,0,0,0,0,21.26359,-88.04739,false,0
+0961370,096,Tizimín,"",false,Rural,4,0,0,0,0,0,21.26444,-88.09878,false,0
+0961389,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.16796,-87.9531,true,1
+0961396,096,Tizimín,"",false,Rural,2,0,0,0,0,0,21.14622,-88.1084,false,0
+0961403,096,Tizimín,"",false,Rural,6,0,0,0,0,0,21.16309,-88.12934,false,0
+0961405,096,Tizimín,"",false,Rural,3,0,0,0,0,0,21.15994,-88.08734,false,0
+0961408,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.09225,-88.09883,false,0
+0961442,096,Tizimín,"",false,Rural,5,0,0,0,0,0,21.15028,-88.03748,false,0
+0961453,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.08542,-88.00531,false,0
+0961460,096,Tizimín,"",false,Rural,2,0,0,0,0,0,21.21333,-88.0876,false,0
+0961473,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.15658,-87.70773,false,0
+0961493,096,Tizimín,"",false,Rural,2,0,0,0,0,0,21.16769,-88.15861,false,0
+0961522,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.00535,-87.62907,false,0
+0961526,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.18455,-87.64881,false,0
+0961530,096,Tizimín,"",false,Rural,8,0,0,0,0,0,21.21598,-87.94049,false,0
+0961537,096,Tizimín,"",false,Rural,8,0,0,0,0,0,21.20493,-87.72245,false,0
+0961540,096,Tizimín,"",false,Rural,2,0,0,0,0,0,21.22802,-87.93731,false,0
+0961542,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.24053,-87.91953,false,0
+0961554,096,Tizimín,"",false,Rural,20,1,2,1,3,0,21.28327,-87.98964,false,0
+0961563,096,Tizimín,"",false,Rural,3,0,0,0,0,0,21.25861,-88.02293,false,0
+0961569,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.29782,-87.90913,false,0
+0961575,096,Tizimín,"",false,Rural,3,0,0,0,0,0,21.13917,-88.12753,false,0
+0961581,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.16424,-88.2405,false,0
+0961619,096,Tizimín,"",false,Rural,5,0,0,0,0,0,21.19495,-88.07014,false,0
+0961621,096,Tizimín,"",false,Rural,5,0,0,0,0,0,21.21326,-88.15894,false,0
+0961631,096,Tizimín,"",false,Rural,8,0,0,0,0,0,21.31822,-87.92894,false,0
+0961633,096,Tizimín,"",false,Rural,6,0,0,0,0,0,21.14998,-88.224,false,0
+0961644,096,Tizimín,"",false,Rural,4,0,0,0,0,0,21.14763,-88.17903,false,0
+0961658,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.20599,-88.16899,false,0
+0961671,096,Tizimín,"",false,Rural,8,0,0,0,0,0,21.15698,-88.12915,false,0
+0961688,096,Tizimín,"",false,Rural,2,0,0,0,0,0,21.34335,-87.99111,false,0
+0961692,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.0166,-87.83114,false,0
+0961719,096,Tizimín,"",false,Rural,5,0,0,0,0,0,21.43774,-87.95158,false,0
+0961721,096,Tizimín,"",false,Rural,2,0,0,0,0,0,21.38348,-87.91146,false,0
+0961729,096,Tizimín,"",false,Rural,2,0,0,0,0,0,21.46861,-87.63694,false,0
+0961733,096,Tizimín,"",false,Rural,18,0,0,0,0,0,21.1202,-88.17018,false,0
+0961735,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.18058,-87.65392,false,0
+0961787,096,Tizimín,"",false,Rural,5,0,0,0,0,0,21.20232,-87.78879,false,0
+0961794,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.17616,-87.9768,false,0
+0961799,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.26539,-87.95145,false,0
+0961803,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.32538,-87.96262,false,0
+0961806,096,Tizimín,"",false,Rural,2,0,0,0,0,0,21.25882,-87.98889,false,0
+0961819,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.34989,-87.94371,false,0
+0961825,096,Tizimín,"",false,Rural,3,0,0,0,0,0,21.37538,-87.98628,false,0
+0961833,096,Tizimín,"",false,Rural,2,0,0,0,0,0,21.2769,-87.98171,false,0
+0961840,096,Tizimín,"",false,Rural,4,0,0,0,0,0,21.42122,-87.7095,false,0
+0961847,096,Tizimín,"",false,Rural,2,0,0,0,0,0,21.40177,-87.88659,false,0
+0961848,096,Tizimín,"",false,Rural,2,0,0,0,0,0,21.44633,-87.74849,false,0
+0961849,096,Tizimín,"",false,Rural,4,0,0,0,0,0,21.18888,-88.17605,false,0
+0961850,096,Tizimín,"",false,Rural,4,0,0,0,0,0,21.14826,-88.21241,false,0
+0961866,096,Tizimín,"",false,Rural,3,0,0,0,0,0,21.21434,-88.16998,false,0
+0961870,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.18903,-88.17241,false,0
+0961878,096,Tizimín,"",false,Rural,5,0,0,0,0,0,21.17248,-88.01013,false,0
+0961884,096,Tizimín,"",false,Rural,2,0,0,0,0,0,21.20901,-88.1731,false,0
+0961886,096,Tizimín,"",false,Rural,2,0,0,0,0,0,21.22911,-88.24569,false,0
+0961891,096,Tizimín,"",false,Rural,4,0,0,0,0,0,21.08663,-88.16674,false,0
+0961897,096,Tizimín,"",false,Rural,4,0,0,0,0,0,21.25216,-87.74221,false,0
+0961902,096,Tizimín,"",false,Rural,3,0,0,0,0,0,21.22611,-87.73111,false,0
+0961904,096,Tizimín,"",false,Rural,6,0,0,0,0,0,21.18902,-87.67922,false,0
+0961905,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.16061,-88.01408,false,0
+0961910,096,Tizimín,"",false,Rural,5,0,0,0,0,0,21.00599,-87.81873,false,0
+0961929,096,Tizimín,"",false,Rural,2,0,0,0,0,0,21.37606,-87.88115,false,0
+0961931,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.27667,-87.71667,false,0
+0961943,096,Tizimín,"",false,Rural,4,0,0,0,0,0,21.14391,-88.193,false,0
+0961945,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.20966,-88.12664,false,0
+0961949,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.2438,-88.04721,false,0
+0961956,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.35235,-87.97729,false,0
+0961958,096,Tizimín,"",false,Rural,2,0,0,0,0,0,21.24908,-88.08347,false,0
+0961962,096,Tizimín,"",false,Rural,2,0,0,0,0,0,21.1251,-87.86992,false,0
+0961969,096,Tizimín,"",false,Rural,2,0,0,0,0,0,21.14622,-88.21324,false,0
+0961995,096,Tizimín,"",false,Rural,33,2,1,1,4,15,21.18028,-87.62154,false,0
+0962009,096,Tizimín,"",false,Rural,5,0,0,0,0,0,21.247,-88.0033,false,0
+0962013,096,Tizimín,"",false,Rural,4,0,0,0,0,0,21.23335,-87.67365,false,0
+0962014,096,Tizimín,"",false,Rural,5,0,0,0,0,0,21.48362,-87.69825,false,0
+0962018,096,Tizimín,"",false,Rural,3,0,0,0,0,0,21.31736,-87.75695,false,0
+0962022,096,Tizimín,"",false,Rural,4,0,0,0,0,0,21.15746,-88.02785,false,0
+0962025,096,Tizimín,"",false,Rural,3,0,0,0,0,0,21.12222,-88.05444,false,0
+0962027,096,Tizimín,"",false,Rural,2,0,0,0,0,0,21.08266,-87.67331,false,0
+0962032,096,Tizimín,"",false,Rural,5,0,0,0,0,0,21.09981,-88.15114,false,0
+0962034,096,Tizimín,"",false,Rural,3,0,0,0,0,0,21.16412,-88.13686,false,0
+0962054,096,Tizimín,"",false,Rural,2,0,0,0,0,0,21.22642,-88.24097,false,0
+0962056,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.1825,-87.63639,false,0
+0962061,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.32042,-88.03241,false,0
+0962066,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.21506,-88.11079,false,0
+0962070,096,Tizimín,"",false,Rural,2,0,0,0,0,0,21.41403,-88.05794,false,0
+0962082,096,Tizimín,"",false,Rural,5,0,0,0,0,0,21.31936,-88.09468,false,0
+0962094,096,Tizimín,"",false,Rural,2,0,0,0,0,0,21.20333,-87.87028,false,0
+0962096,096,Tizimín,"",false,Rural,2,0,0,0,0,0,21.31186,-88.10268,false,0
+0962102,096,Tizimín,"",false,Rural,3,0,0,0,0,0,21.10529,-88.15881,false,0
+0962103,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.14184,-88.03216,false,0
+0962107,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.30876,-88.10467,false,0
+0962110,096,Tizimín,"",false,Rural,3,0,0,0,0,0,21.16052,-87.71184,false,0
+0962112,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.14892,-88.19744,false,0
+0962113,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.08486,-88.15961,false,0
+0962120,096,Tizimín,"",false,Rural,6,0,0,0,0,0,21.20456,-88.12596,false,0
+0962123,096,Tizimín,"",false,Rural,7,0,0,0,0,0,21.1997,-88.24886,false,0
+0962126,096,Tizimín,"",false,Rural,2,0,0,0,0,0,21.29347,-87.98953,false,0
+0962130,096,Tizimín,"",false,Rural,6,0,0,0,0,0,21.14645,-88.19321,false,0
+0962138,096,Tizimín,"",false,Rural,2,0,0,0,0,0,21.15945,-88.18717,false,0
+0962143,096,Tizimín,"",false,Rural,3,0,0,0,0,0,21.13431,-88.10933,false,0
+0962145,096,Tizimín,"",false,Rural,2,0,0,0,0,0,21.26928,-87.99115,false,0
+0962146,096,Tizimín,"",false,Rural,8,0,0,0,0,0,21.31687,-87.93193,false,0
+0962149,096,Tizimín,"",false,Rural,5,0,0,0,0,0,21.19768,-88.20384,false,0
+0962150,096,Tizimín,"",false,Rural,3,0,0,0,0,0,21.15853,-88.18469,false,0
+0962152,096,Tizimín,"",false,Rural,3,0,0,0,0,0,21.09925,-88.16743,false,0
+0962154,096,Tizimín,"",false,Rural,3,0,0,0,0,0,21.44396,-87.70825,false,0
+0962157,096,Tizimín,"",false,Rural,3,0,0,0,0,0,21.24831,-87.91948,false,0
+0962158,096,Tizimín,"",false,Rural,4,0,0,0,0,0,21.15332,-88.07623,false,0
+0962163,096,Tizimín,"",false,Rural,4,0,0,0,0,0,21.23186,-88.2485,false,0
+0962169,096,Tizimín,"",false,Rural,7,0,0,0,0,0,21.36585,-87.9458,false,0
+0962170,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.19426,-87.68894,false,0
+0962172,096,Tizimín,"",false,Rural,2,0,0,0,0,0,21.12614,-88.13085,false,0
+0962173,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.134,-87.93517,false,0
+0962176,096,Tizimín,"",false,Rural,4,0,0,0,0,0,21.02297,-87.67965,false,0
+0962181,096,Tizimín,"",false,Rural,3,0,0,0,0,0,21.10688,-88.09988,false,0
+0962183,096,Tizimín,"",false,Rural,5,0,0,0,0,0,21.14628,-88.11959,false,0
+0962185,096,Tizimín,"",false,Rural,2,0,0,0,0,0,21.1251,-88.14616,false,0
+0962186,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.23601,-88.25169,false,0
+0962190,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.21346,-88.22143,false,0
+0962200,096,Tizimín,"",false,Rural,3,0,0,0,0,0,21.2367,-88.09664,false,0
+0962212,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.20983,-88.08427,false,0
+0962242,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.26737,-88.04721,false,0
+0962246,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.25237,-88.10114,false,0
+0962256,096,Tizimín,"",false,Rural,4,0,0,0,0,0,21.17198,-88.21691,false,0
+0962260,096,Tizimín,"",false,Rural,7,0,0,0,0,0,21.17906,-88.19795,false,0
+0962270,096,Tizimín,"",false,Rural,5,0,0,0,0,0,21.11992,-88.17925,false,0
+0962279,096,Tizimín,"",false,Rural,2,0,0,0,0,0,21.09102,-88.15827,false,0
+0962280,096,Tizimín,"",false,Rural,2,0,0,0,0,0,21.09366,-88.1539,false,0
+0962282,096,Tizimín,"",false,Rural,6,0,0,0,0,0,21.08724,-88.1609,false,0
+0962285,096,Tizimín,"",false,Rural,2,0,0,0,0,0,21.10647,-88.21709,false,0
+0962286,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.10853,-88.20478,false,0
+0962293,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.39023,-87.76079,false,0
+0962299,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.22884,-87.93434,false,0
+0962303,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.22665,-87.92322,false,0
+0962341,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.1235,-87.98262,false,0
+0962343,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.10468,-87.96675,false,0
+0962348,096,Tizimín,"",false,Rural,5,0,0,0,0,0,21.096,-87.66782,false,0
+0962349,096,Tizimín,"",false,Rural,1,0,0,0,0,0,21.09542,-87.66288,false,0
+0962357,096,Tizimín,"",false,Rural,2,0,0,0,0,0,21.01661,-87.66457,false,0
+0962363,096,Tizimín,"",false,Rural,4,0,0,0,0,0,21.10002,-88.16715,false,0
+0962364,096,Tizimín,"",false,Rural,2,0,0,0,0,0,21.17016,-88.15726,false,0
+0962369,096,Tizimín,"",false,Rural,2,0,0,0,0,0,21.21315,-88.15974,false,0
+0970001,097,Tunkás,Tunkás,false,Urbana,3004,320,175,156,288,537,20.90235,-88.75228,true,279
+0970003,097,Tunkás,"",false,Rural,1,0,0,0,0,0,20.93593,-88.76651,false,0
+0970005,097,Tunkás,San José Pibtuch,false,Rural,175,20,8,4,17,20,20.94654,-88.67478,false,0
+0970007,097,Tunkás,San Antonio Chuc,false,Rural,353,45,17,16,40,32,20.81304,-88.77962,false,0
+0970018,097,Tunkás,"",false,Rural,3,0,0,0,0,0,20.91135,-88.83032,false,0
+0970019,097,Tunkás,"",false,Rural,4,0,0,0,0,0,20.90102,-88.82193,false,0
+0970062,097,Tunkás,"",false,Rural,1,0,0,0,0,0,20.91329,-88.73783,false,0
+0970068,097,Tunkás,Onichén,false,Rural,118,15,8,13,11,10,20.83528,-88.84074,false,0
+0970079,097,Tunkás,"",false,Rural,4,0,0,0,0,0,20.7868,-88.7219,false,0
+0970097,097,Tunkás,"",false,Rural,6,0,0,0,0,0,20.90016,-88.76874,false,0
+0970110,097,Tunkás,"",false,Rural,8,0,0,0,0,0,20.7994,-88.78755,false,0
+0970118,097,Tunkás,"",false,Rural,5,0,0,0,0,0,20.90767,-88.74224,false,0
+0970119,097,Tunkás,"",false,Rural,2,0,0,0,0,0,20.89314,-88.75732,false,0
+0980001,098,Tzucacab,Tzucacab,false,Urbana,10879,1250,669,662,1343,1733,20.07193,-89.05033,true,1417
+0980002,098,Tzucacab,"",false,Rural,1,0,0,0,0,0,19.82067,-89.05403,false,0
+0980003,098,Tzucacab,"",false,Rural,2,0,0,0,0,0,19.80159,-89.05043,false,0
+0980005,098,Tzucacab,Catmís,false,Rural,961,96,53,41,125,107,19.95739,-88.94938,true,1
+0980006,098,Tzucacab,Caxaytuk,false,Rural,436,58,24,33,63,71,20.09086,-89.13347,false,0
+0980008,098,Tzucacab,Corral,false,Rural,388,40,26,16,55,10,19.81226,-89.00405,false,0
+0980010,098,Tzucacab,"",false,Rural,42,6,0,3,5,5,20.11856,-89.05586,false,0
+0980011,098,Tzucacab,Dzí,false,Rural,443,52,22,30,44,68,20.09032,-89.04642,false,0
+0980012,098,Tzucacab,Ek-Balam,false,Rural,652,70,55,43,87,37,20.12339,-89.06505,false,0
+0980022,098,Tzucacab,Noh-Bec,false,Rural,400,40,29,29,60,9,19.87056,-89.04176,false,0
+0980024,098,Tzucacab,San Salvador Piste Akal,false,Rural,170,24,10,14,25,30,19.84205,-89.10611,false,0
+0980025,098,Tzucacab,Polhuacxil,false,Rural,149,17,13,3,17,8,19.8966,-88.9957,false,0
+0980028,098,Tzucacab,Sacbecán,false,Rural,276,32,12,10,44,53,19.91369,-89.03741,false,0
+0980037,098,Tzucacab,Tigre Grande,false,Rural,151,19,9,7,11,11,19.71018,-89.04196,false,0
+0980039,098,Tzucacab,"",false,Rural,61,7,1,4,2,0,19.83855,-88.98256,false,0
+0980043,098,Tzucacab,El Escondido,false,Rural,152,19,7,4,23,14,19.7858,-89.05293,false,0
+0980045,098,Tzucacab,"",false,Rural,59,7,4,8,3,3,19.79716,-89.10498,false,0
+0980050,098,Tzucacab,"",false,Rural,23,2,0,1,4,7,19.9879,-88.97681,false,0
+0980056,098,Tzucacab,"",false,Rural,8,0,0,0,0,0,20.08531,-89.0648,false,0
+0980068,098,Tzucacab,"",false,Rural,1,0,0,0,0,0,19.98589,-88.98017,false,0
+0980074,098,Tzucacab,"",false,Rural,1,0,0,0,0,0,19.83301,-89.05206,false,0
+0980080,098,Tzucacab,"",false,Rural,11,1,1,1,1,2,19.78251,-89.10566,false,0
+0980081,098,Tzucacab,"",false,Rural,9,0,0,0,0,0,19.78802,-89.07957,false,0
+0980096,098,Tzucacab,"",false,Rural,6,0,0,0,0,0,19.92457,-88.98473,false,0
+0980097,098,Tzucacab,"",false,Rural,1,0,0,0,0,0,20.11,-89.05733,false,0
+0980099,098,Tzucacab,"",false,Rural,10,0,0,0,0,0,19.92354,-88.97821,false,0
+0980106,098,Tzucacab,"",false,Rural,2,0,0,0,0,0,20.03816,-89.01825,false,0
+0980112,098,Tzucacab,"",false,Rural,4,0,0,0,0,0,19.90668,-88.9829,false,0
+0980133,098,Tzucacab,"",false,Rural,2,0,0,0,0,0,19.85175,-89.06393,false,0
+0980165,098,Tzucacab,"",false,Rural,9,0,0,0,0,0,20.0343,-89.01279,false,0
+0980199,098,Tzucacab,"",false,Rural,4,0,0,0,0,0,19.86718,-88.99175,false,0
+0980200,098,Tzucacab,"",false,Rural,1,0,0,0,0,0,19.87153,-88.99769,false,0
+0980203,098,Tzucacab,"",false,Rural,3,0,0,0,0,0,19.94356,-88.96547,false,0
+0980209,098,Tzucacab,"",false,Rural,13,3,0,0,1,0,20.11952,-89.0601,false,0
+0980213,098,Tzucacab,"",false,Rural,2,0,0,0,0,0,20.06571,-89.10227,false,0
+0980223,098,Tzucacab,"",false,Rural,1,0,0,0,0,0,20.04894,-89.02748,false,0
+0980224,098,Tzucacab,"",false,Rural,1,0,0,0,0,0,20.00178,-88.98624,false,0
+0980234,098,Tzucacab,"",false,Rural,5,0,0,0,0,0,19.7787,-89.03914,false,0
+0980239,098,Tzucacab,"",false,Rural,6,0,0,0,0,0,19.77707,-89.11787,false,0
+0980242,098,Tzucacab,"",false,Rural,1,0,0,0,0,0,19.78623,-89.08548,false,0
+0990001,099,Uayma,Uayma,false,Urbana,3460,401,211,201,424,911,20.71779,-88.31714,true,372
+0990023,099,Uayma,Santa María Aznar,false,Rural,654,74,55,49,91,30,20.82521,-88.31913,false,0
+0990080,099,Uayma,"",false,Rural,74,8,5,3,13,4,20.67431,-88.40755,false,0
+0990089,099,Uayma,"",false,Rural,1,0,0,0,0,0,20.68472,-88.41544,false,0
+0990092,099,Uayma,"",false,Rural,2,0,0,0,0,0,20.75886,-88.3833,false,0
+1000001,100,Ucú,Ucú,true,Urbana,3119,317,160,154,382,874,21.03174,-89.74644,true,151
+1000003,100,Ucú,Yaxché de Peón,true,Rural,910,76,40,49,126,231,21.04496,-89.75674,true,1
+1000004,100,Ucú,"",true,Rural,6,0,0,0,0,0,21.02646,-89.76955,false,0
+1000016,100,Ucú,"",true,Rural,2,0,0,0,0,0,21.02807,-89.73298,false,0
+1000022,100,Ucú,"",true,Rural,7,0,0,0,0,0,21.02493,-89.72713,false,0
+1000027,100,Ucú,"",true,Rural,2,0,0,0,0,0,21.02689,-89.72919,false,0
+1000029,100,Ucú,"",true,Rural,3,0,0,0,0,0,21.02713,-89.73223,false,0
+1010001,101,Umán,Umán,true,Urbana,56409,5761,2842,2704,6930,10959,20.88189,-89.74828,true,2840
+1010002,101,Umán,Bolón,true,Rural,1489,170,81,80,205,237,20.84999,-89.83216,true,2
+1010005,101,Umán,Dzibikak,true,Rural,1573,202,104,110,199,410,20.90068,-89.7939,true,1
+1010006,101,Umán,Hotzuc,true,Rural,247,23,12,8,25,18,20.80707,-89.69258,false,0
+1010007,101,Umán,Hunxectamán,true,Rural,337,37,20,12,37,80,20.90805,-89.73874,true,1
+1010009,101,Umán,Oxcum,true,Rural,1407,156,70,75,160,253,20.94507,-89.7631,true,1
+1010010,101,Umán,Oxholón,true,Rural,950,88,52,48,130,151,20.87543,-89.8076,true,1
+1010011,101,Umán,Poxilá,true,Rural,888,77,37,65,124,192,20.81828,-89.80432,true,1
+1010012,101,Umán,San Antonio Chum,true,Rural,1015,111,58,60,139,193,20.87725,-89.86012,true,2
+1010013,101,Umán,"",true,Rural,41,6,3,1,6,22,20.66845,-89.75417,false,0
+1010014,101,Umán,Taníl,true,Rural,612,66,37,22,81,98,20.89123,-89.70967,true,2
+1010015,101,Umán,Tebec,true,Rural,458,47,24,23,49,69,20.8441,-89.70787,false,0
+1010016,101,Umán,Ticimul,true,Rural,1002,107,75,51,136,222,20.88136,-89.68203,true,1
+1010017,101,Umán,Xcucul Sur,true,Rural,495,53,21,24,71,134,20.85695,-89.6717,true,2
+1010018,101,Umán,Xtepén,true,Rural,552,45,26,30,64,69,20.82317,-89.74332,true,1
+1010019,101,Umán,Yaxcopoil,true,Rural,1262,100,44,60,155,275,20.74555,-89.72202,false,0
+1010023,101,Umán,"",true,Rural,1,0,0,0,0,0,20.85915,-89.74546,false,0
+1010031,101,Umán,"",true,Rural,8,0,0,0,0,0,20.8658,-89.74534,false,0
+1010055,101,Umán,"",true,Rural,3,0,0,0,0,0,20.87743,-89.79035,false,0
+1010057,101,Umán,"",true,Rural,24,3,0,0,7,3,20.89717,-89.81733,false,0
+1010068,101,Umán,"",true,Rural,6,0,0,0,0,0,20.87638,-89.7897,false,0
+1010089,101,Umán,"",true,Rural,16,4,1,0,2,0,20.85931,-89.76368,false,0
+1010111,101,Umán,"",true,Rural,7,0,0,0,0,0,20.85474,-89.77739,false,0
+1010113,101,Umán,Petec Biltún,true,Rural,169,18,15,10,24,30,20.82824,-89.68676,false,0
+1010129,101,Umán,"",true,Rural,1,0,0,0,0,0,20.81504,-89.73894,false,0
+1010131,101,Umán,"",true,Rural,4,0,0,0,0,0,20.81546,-89.74027,false,0
+1010183,101,Umán,"",true,Rural,1,0,0,0,0,0,20.87698,-89.79173,false,0
+1010212,101,Umán,"",true,Rural,3,0,0,0,0,0,20.8675,-89.75577,false,0
+1010229,101,Umán,"",true,Rural,2,0,0,0,0,0,20.87894,-89.72234,false,0
+1010232,101,Umán,"",true,Rural,5,0,0,0,0,0,20.90737,-89.74442,false,0
+1010238,101,Umán,"",true,Rural,4,0,0,0,0,0,20.87064,-89.72278,false,0
+1010240,101,Umán,"",true,Rural,10,0,0,0,0,0,20.87641,-89.73107,false,0
+1010242,101,Umán,"",true,Rural,7,1,0,0,0,0,20.87896,-89.72825,false,0
+1010243,101,Umán,"",true,Rural,7,0,0,0,0,0,20.85674,-89.74824,false,0
+1010251,101,Umán,"",true,Rural,1,0,0,0,0,0,20.91173,-89.74574,false,0
+1010256,101,Umán,"",true,Rural,3,0,0,0,0,0,20.85909,-89.66266,false,0
+1010258,101,Umán,"",true,Rural,14,4,0,0,1,0,20.74197,-89.71717,false,0
+1010265,101,Umán,"",true,Rural,2,0,0,0,0,0,20.82817,-89.81367,false,0
+1010277,101,Umán,"",true,Rural,2,0,0,0,0,0,20.87168,-89.72689,false,0
+1010279,101,Umán,"",true,Rural,1,0,0,0,0,0,20.86379,-89.74592,false,0
+1010280,101,Umán,"",true,Rural,1,0,0,0,0,0,20.91199,-89.73625,false,0
+1010282,101,Umán,"",true,Rural,2,0,0,0,0,0,20.84982,-89.77377,false,0
+1010285,101,Umán,"",true,Rural,15,3,1,0,5,1,20.83881,-89.78442,false,0
+1010292,101,Umán,"",true,Rural,5,0,0,0,0,0,20.83231,-89.76139,false,0
+1010300,101,Umán,"",true,Rural,9,1,1,0,0,3,20.87895,-89.728,false,0
+1010301,101,Umán,"",true,Rural,3,0,0,0,0,0,20.8786,-89.72844,false,0
+1010331,101,Umán,"",true,Rural,5,0,0,0,0,0,20.89929,-89.77094,false,0
+1010333,101,Umán,"",true,Rural,5,0,0,0,0,0,20.84098,-89.74467,false,0
+1010347,101,Umán,"",true,Rural,1,0,0,0,0,0,20.85003,-89.66664,false,0
+1010349,101,Umán,"",true,Rural,6,0,0,0,0,0,20.84911,-89.66681,false,0
+1010350,101,Umán,"",true,Rural,8,0,0,0,0,0,20.86187,-89.67931,false,0
+1010357,101,Umán,"",true,Rural,3,0,0,0,0,0,20.90313,-89.78812,false,0
+1010359,101,Umán,"",true,Rural,6,0,0,0,0,0,20.89329,-89.71677,false,0
+1010367,101,Umán,"",true,Rural,2,0,0,0,0,0,20.81191,-89.7398,false,0
+1010370,101,Umán,"",true,Rural,3,0,0,0,0,0,20.80861,-89.68869,false,0
+1010374,101,Umán,"",true,Rural,1,0,0,0,0,0,20.84581,-89.67269,false,0
+1010375,101,Umán,"",true,Rural,3,0,0,0,0,0,20.84958,-89.67307,false,0
+1010379,101,Umán,"",true,Rural,4,0,0,0,0,0,20.85882,-89.66344,false,0
+1010381,101,Umán,"",true,Rural,3,0,0,0,0,0,20.85267,-89.65695,false,0
+1010384,101,Umán,"",true,Rural,3,0,0,0,0,0,20.88678,-89.70152,false,0
+1010387,101,Umán,"",true,Rural,6,0,0,0,0,0,20.84921,-89.65824,false,0
+1010398,101,Umán,"",true,Rural,3,0,0,0,0,0,20.87328,-89.81131,false,0
+1010403,101,Umán,"",true,Rural,5,0,0,0,0,0,20.94498,-89.76774,false,0
+1010404,101,Umán,"",true,Rural,1,0,0,0,0,0,20.8583,-89.66162,false,0
+1010406,101,Umán,"",true,Rural,2,0,0,0,0,0,20.91003,-89.80038,false,0
+1010407,101,Umán,"",true,Rural,1,0,0,0,0,0,20.90186,-89.78632,false,0
+1010408,101,Umán,"",true,Rural,3,0,0,0,0,0,20.89872,-89.73399,false,0
+1020001,102,Valladolid,Valladolid,false,Urbana,56494,5786,3077,3090,7237,16921,20.68973,-88.20098,true,4812
+1020036,102,Valladolid,"",false,Rural,19,2,0,0,1,4,20.77224,-88.03082,false,0
+1020037,102,Valladolid,"",false,Rural,1,0,0,0,0,0,20.75509,-88.19896,false,0
+1020044,102,Valladolid,"",false,Rural,30,3,4,6,1,17,20.52568,-88.02441,false,0
+1020045,102,Valladolid,Dzitnup,false,Rural,1518,186,67,95,232,256,20.6471,-88.24477,false,0
+1020046,102,Valladolid,"",false,Rural,11,0,0,0,0,0,20.60333,-88.11681,false,0
+1020047,102,Valladolid,Ebtún,false,Rural,970,100,51,38,90,382,20.66494,-88.25763,true,2
+1020049,102,Valladolid,"",false,Rural,3,0,0,0,0,0,20.74087,-88.04303,false,0
+1020051,102,Valladolid,"",false,Rural,30,0,3,1,10,4,20.47841,-88.09593,false,0
+1020055,102,Valladolid,Kanxoc,false,Urbana,3579,494,243,245,476,846,20.61735,-88.09994,true,422
+1020060,102,Valladolid,"",false,Rural,45,10,1,1,6,11,20.75372,-88.18306,false,0
+1020068,102,Valladolid,"",false,Rural,1,0,0,0,0,0,20.60605,-88.02506,false,0
+1020069,102,Valladolid,Nohsuytún,false,Rural,355,37,29,21,63,30,20.43515,-88.09654,false,0
+1020075,102,Valladolid,Pixoy,false,Rural,1158,112,77,56,174,202,20.71566,-88.26281,true,1
+1020077,102,Valladolid,Popolá,false,Urbana,4960,532,283,316,758,1194,20.73248,-88.23786,true,630
+1020081,102,Valladolid,San Andrés X-Bac,false,Rural,102,12,2,6,15,35,20.7185,-88.06824,false,0
+1020082,102,Valladolid,"",false,Rural,8,0,0,0,0,0,20.41438,-88.09403,false,0
+1020116,102,Valladolid,"",false,Rural,21,4,4,1,4,6,20.49313,-88.0957,false,0
+1020117,102,Valladolid,"",false,Rural,19,2,0,0,4,2,20.71707,-88.07251,false,0
+1020119,102,Valladolid,"",false,Rural,14,3,1,0,1,1,20.5135,-87.9861,false,0
+1020127,102,Valladolid,Tahmuy,false,Rural,1248,161,91,86,185,170,20.75926,-88.14221,false,0
+1020129,102,Valladolid,Tesoco,false,Rural,1872,231,126,114,268,587,20.72247,-88.15454,true,1
+1020130,102,Valladolid,Tikuch,false,Rural,1654,191,94,92,201,550,20.70308,-88.11218,true,4
+1020132,102,Valladolid,Tixhualactún,false,Rural,1982,241,123,143,267,443,20.64397,-88.14304,false,0
+1020145,102,Valladolid,"",false,Rural,8,0,0,0,0,6,20.5486,-88.06118,false,0
+1020149,102,Valladolid,X-Cohuó,false,Rural,142,19,8,9,22,7,20.80419,-87.94924,false,0
+1020150,102,Valladolid,"",false,Rural,2,0,0,0,0,0,20.65473,-88.11724,false,0
+1020168,102,Valladolid,"",false,Rural,7,0,0,0,0,0,20.73304,-88.2454,false,0
+1020169,102,Valladolid,"",false,Rural,33,4,2,3,3,10,20.69599,-88.07611,false,0
+1020174,102,Valladolid,Xocén,false,Urbana,2816,315,164,174,402,564,20.59884,-88.16369,true,238
+1020183,102,Valladolid,Xuilub,false,Rural,682,68,47,58,109,70,20.41755,-88.03004,false,0
+1020184,102,Valladolid,"",false,Rural,13,0,0,0,0,2,20.74527,-88.13319,false,0
+1020187,102,Valladolid,"",false,Rural,33,6,2,4,3,12,20.65947,-88.02017,false,0
+1020188,102,Valladolid,Yalcobá,false,Urbana,3052,355,179,184,378,520,20.79067,-88.03834,true,506
+1020189,102,Valladolid,Yalcón,false,Rural,249,24,14,12,27,144,20.67953,-88.15785,false,0
+1020192,102,Valladolid,Yaxché,false,Rural,130,12,10,11,13,15,20.71801,-88.08885,false,0
+1020196,102,Valladolid,"",false,Rural,3,0,0,0,0,0,20.76587,-88.17243,false,0
+1020202,102,Valladolid,"",false,Rural,12,0,0,0,0,0,20.44209,-88.07062,false,0
+1020214,102,Valladolid,"",false,Rural,3,0,0,0,0,0,20.67731,-88.08162,false,0
+1020217,102,Valladolid,"",false,Rural,8,0,0,0,0,0,20.75605,-88.03383,false,0
+1020221,102,Valladolid,"",false,Rural,3,0,0,0,0,0,20.65651,-88.16812,false,0
+1020224,102,Valladolid,"",false,Rural,2,0,0,0,0,0,20.64544,-88.10573,false,0
+1020228,102,Valladolid,"",false,Rural,3,0,0,0,0,0,20.67188,-88.12325,false,0
+1020233,102,Valladolid,"",false,Rural,1,0,0,0,0,0,20.66371,-88.08055,false,0
+1020262,102,Valladolid,"",false,Rural,94,13,7,5,7,8,20.70495,-88.08863,false,0
+1020263,102,Valladolid,Chan Yokdzonot,false,Rural,145,25,3,11,20,13,20.76873,-88.18288,false,0
+1020271,102,Valladolid,"",false,Rural,7,0,0,0,0,0,20.59523,-88.15395,false,0
+1020275,102,Valladolid,"",false,Rural,2,0,0,0,0,0,20.66984,-88.18843,false,0
+1020280,102,Valladolid,"",false,Rural,61,9,4,1,7,1,20.77541,-88.01829,false,0
+1020282,102,Valladolid,"",false,Rural,7,0,0,0,0,0,20.7221,-88.20568,false,0
+1020293,102,Valladolid,"",false,Rural,4,0,0,0,0,0,20.6813,-88.16749,false,0
+1020300,102,Valladolid,"",false,Rural,67,11,3,3,9,20,20.37775,-88.06568,false,0
+1020302,102,Valladolid,"",false,Rural,11,0,1,2,0,0,20.74767,-88.18484,false,0
+1020303,102,Valladolid,"",false,Rural,3,0,0,0,0,0,20.66125,-88.27105,false,0
+1020311,102,Valladolid,"",false,Rural,2,0,0,0,0,0,20.71986,-88.11706,false,0
+1020322,102,Valladolid,"",false,Rural,1,0,0,0,0,0,20.77385,-88.04567,false,0
+1020324,102,Valladolid,"",false,Rural,32,2,0,2,4,12,20.79837,-88.04845,false,0
+1020331,102,Valladolid,"",false,Rural,4,0,0,0,0,0,20.67356,-88.16232,false,0
+1020344,102,Valladolid,"",false,Rural,10,0,0,0,0,0,20.63604,-88.03414,false,0
+1020345,102,Valladolid,"",false,Rural,1,0,0,0,0,0,20.78591,-88.10149,false,0
+1020348,102,Valladolid,"",false,Rural,6,0,0,0,0,0,20.71862,-88.20135,false,0
+1020352,102,Valladolid,"",false,Rural,3,0,0,0,0,0,20.70738,-88.20871,false,0
+1020356,102,Valladolid,"",false,Rural,4,0,0,0,0,0,20.68526,-88.04123,true,1
+1020359,102,Valladolid,"",false,Rural,13,0,1,0,1,0,20.76461,-88.18755,false,0
+1020371,102,Valladolid,"",false,Rural,2,0,0,0,0,0,20.67515,-88.20983,false,0
+1020372,102,Valladolid,"",false,Rural,4,0,0,0,0,0,20.69473,-88.16376,false,0
+1020375,102,Valladolid,"",false,Rural,10,0,0,2,0,3,20.76705,-88.18129,false,0
+1020391,102,Valladolid,"",false,Rural,3,0,0,0,0,0,20.76203,-88.21589,false,0
+1020392,102,Valladolid,"",false,Rural,5,0,0,0,0,0,20.76016,-88.21398,false,0
+1020395,102,Valladolid,"",false,Rural,13,0,0,0,0,0,20.70898,-88.08839,false,0
+1020397,102,Valladolid,"",false,Rural,23,3,3,3,1,0,20.7588,-88.21306,false,0
+1020409,102,Valladolid,"",false,Rural,6,0,0,0,0,0,20.69597,-88.16433,false,0
+1020423,102,Valladolid,"",false,Rural,2,0,0,0,0,0,20.76076,-88.18851,false,0
+1020431,102,Valladolid,"",false,Rural,3,0,0,0,0,0,20.62134,-88.17333,false,0
+1020445,102,Valladolid,"",false,Rural,1,0,0,0,0,0,20.67973,-88.16098,false,0
+1020456,102,Valladolid,"",false,Rural,2,0,0,0,0,0,20.67605,-88.21861,false,0
+1020460,102,Valladolid,"",false,Rural,1,0,0,0,0,0,20.77741,-88.07691,false,0
+1020465,102,Valladolid,"",false,Rural,1,0,0,0,0,0,20.76491,-88.22329,false,0
+1020477,102,Valladolid,"",false,Rural,1,0,0,0,0,0,20.68892,-88.09824,false,0
+1020479,102,Valladolid,"",false,Rural,2,0,0,0,0,0,20.68197,-88.13435,false,0
+1020481,102,Valladolid,"",false,Rural,65,8,7,4,7,16,20.79265,-87.98003,false,0
+1020483,102,Valladolid,"",false,Rural,25,3,2,0,0,3,20.74588,-88.20642,false,0
+1020485,102,Valladolid,"",false,Rural,31,6,0,1,7,8,20.76956,-88.19659,false,0
+1020488,102,Valladolid,"",false,Rural,9,0,0,2,2,1,20.75278,-88.17855,false,0
+1020489,102,Valladolid,"",false,Rural,4,0,0,0,0,0,20.82793,-88.03203,false,0
+1020494,102,Valladolid,"",false,Rural,4,0,0,0,0,0,20.64826,-88.15754,false,0
+1020510,102,Valladolid,"",false,Rural,29,3,5,1,3,2,20.77708,-88.02331,false,0
+1020515,102,Valladolid,"",false,Rural,3,0,0,0,0,0,20.7128,-88.07144,false,0
+1020523,102,Valladolid,"",false,Rural,20,5,0,0,0,7,20.54918,-88.06032,false,0
+1020533,102,Valladolid,"",false,Rural,4,0,0,0,0,0,20.72145,-88.12022,false,0
+1020535,102,Valladolid,"",false,Rural,4,0,0,0,0,0,20.71164,-88.10975,false,0
+1020536,102,Valladolid,"",false,Rural,6,0,0,0,0,0,20.73583,-88.14383,false,0
+1020538,102,Valladolid,Zodzilchén,false,Rural,115,16,9,7,14,35,20.74771,-88.12439,false,0
+1020539,102,Valladolid,"",false,Rural,41,6,4,4,5,17,20.74532,-88.12199,false,0
+1020541,102,Valladolid,"",false,Rural,3,0,0,0,0,0,20.73221,-88.13758,false,0
+1020549,102,Valladolid,"",false,Rural,9,0,1,1,1,2,20.59513,-88.15657,false,0
+1020551,102,Valladolid,"",false,Rural,4,0,0,0,0,0,20.62309,-88.06287,false,0
+1020554,102,Valladolid,"",false,Rural,11,2,0,1,4,0,20.50139,-87.95006,false,0
+1020574,102,Valladolid,"",false,Rural,6,0,0,0,0,0,20.80898,-87.99108,false,0
+1020580,102,Valladolid,"",false,Rural,21,1,1,1,2,4,20.69459,-88.16726,false,0
+1020588,102,Valladolid,"",false,Rural,5,0,0,0,0,0,20.77269,-88.16431,false,0
+1020590,102,Valladolid,"",false,Rural,6,0,0,0,0,0,20.75241,-88.22046,false,0
+1020592,102,Valladolid,"",false,Rural,2,0,0,0,0,0,20.79465,-87.99454,false,0
+1020600,102,Valladolid,"",false,Rural,3,0,0,0,0,0,20.77786,-88.1348,false,0
+1020603,102,Valladolid,"",false,Rural,4,0,0,0,0,0,20.75154,-88.15675,false,0
+1020605,102,Valladolid,"",false,Rural,17,0,0,0,0,0,20.73987,-88.16245,false,0
+1020608,102,Valladolid,"",false,Rural,57,6,1,1,15,9,20.74274,-88.16648,false,0
+1020621,102,Valladolid,"",false,Rural,20,0,0,2,5,7,20.48692,-87.99162,false,0
+1020626,102,Valladolid,"",false,Rural,2,0,0,0,0,0,20.80893,-87.96765,false,0
+1020627,102,Valladolid,"",false,Rural,2,0,0,0,0,0,20.54784,-88.06121,false,0
+1020628,102,Valladolid,"",false,Rural,4,0,0,0,0,0,20.77469,-88.1723,false,0
+1020631,102,Valladolid,Bolmay,false,Rural,395,37,32,27,82,61,20.54903,-87.93476,false,0
+1020632,102,Valladolid,"",false,Rural,4,0,0,0,0,0,20.82202,-88.03201,false,0
+1020636,102,Valladolid,"",false,Rural,6,0,0,0,0,0,20.71027,-88.20424,false,0
+1020638,102,Valladolid,"",false,Rural,2,0,0,0,0,0,20.70505,-88.19882,false,0
+1020640,102,Valladolid,"",false,Rural,6,0,0,0,0,0,20.68683,-88.15668,false,0
+1020644,102,Valladolid,"",false,Rural,5,0,0,0,0,0,20.76844,-88.1917,false,0
+1020646,102,Valladolid,"",false,Rural,1,0,0,0,0,0,20.68404,-88.15268,false,0
+1020652,102,Valladolid,"",false,Rural,10,0,0,0,0,0,20.74282,-88.15831,false,0
+1020653,102,Valladolid,"",false,Rural,1,0,0,0,0,0,20.68999,-88.063,false,0
+1020655,102,Valladolid,"",false,Rural,77,6,1,6,8,54,20.66889,-88.33096,false,0
+1020667,102,Valladolid,"",false,Rural,3,0,0,0,0,0,20.70064,-88.12815,false,0
+1020671,102,Valladolid,Yaax-Hal,false,Rural,262,44,18,20,33,83,20.83135,-88.02783,false,0
+1020676,102,Valladolid,"",false,Rural,1,0,0,0,0,0,20.80802,-88.04044,false,0
+1020679,102,Valladolid,"",false,Rural,9,0,0,0,0,0,20.63082,-88.03882,false,0
+1020687,102,Valladolid,"",false,Rural,2,0,0,0,0,0,20.727,-88.11506,false,0
+1020689,102,Valladolid,"",false,Rural,2,0,0,0,0,0,20.68264,-88.14972,false,0
+1020704,102,Valladolid,"",false,Rural,1,0,0,0,0,0,20.80981,-87.97809,false,0
+1020707,102,Valladolid,"",false,Rural,6,0,0,0,0,0,20.7373,-88.17121,false,0
+1020710,102,Valladolid,"",false,Rural,5,0,0,0,0,0,20.6703,-88.25447,false,0
+1020711,102,Valladolid,"",false,Rural,2,0,0,0,0,0,20.7558,-88.20752,false,0
+1020720,102,Valladolid,"",false,Rural,1,0,0,0,0,0,20.68102,-88.16123,false,0
+1020728,102,Valladolid,"",false,Rural,4,0,0,0,0,0,20.69481,-88.16249,false,0
+1020729,102,Valladolid,"",false,Rural,4,0,0,0,0,0,20.7319,-88.22285,false,0
+1020734,102,Valladolid,"",false,Rural,1,0,0,0,0,0,20.64931,-88.21359,false,0
+1020735,102,Valladolid,"",false,Rural,9,0,0,0,0,0,20.73795,-88.11899,false,0
+1020737,102,Valladolid,"",false,Rural,3,0,0,0,0,0,20.68773,-88.13175,false,0
+1020738,102,Valladolid,"",false,Rural,2,0,0,0,0,0,20.76329,-88.19837,false,0
+1020740,102,Valladolid,"",false,Rural,2,0,0,0,0,0,20.53792,-88.01728,false,0
+1020745,102,Valladolid,"",false,Rural,85,8,2,5,8,13,20.73567,-88.20051,false,0
+1020755,102,Valladolid,"",false,Rural,3,0,0,0,0,0,20.68866,-88.06283,false,0
+1020760,102,Valladolid,"",false,Rural,1,0,0,0,0,0,20.69798,-88.10112,false,0
+1020763,102,Valladolid,"",false,Rural,1,0,0,0,0,0,20.55641,-88.03178,false,0
+1020767,102,Valladolid,"",false,Rural,7,0,0,0,0,0,20.59971,-88.01249,false,0
+1020773,102,Valladolid,"",false,Rural,2,0,0,0,0,0,20.71118,-88.11043,false,0
+1020775,102,Valladolid,"",false,Rural,1,0,0,0,0,0,20.67067,-88.29164,false,0
+1020783,102,Valladolid,"",false,Rural,8,0,0,0,0,0,20.4676,-88.06849,false,0
+1020785,102,Valladolid,"",false,Rural,7,0,0,0,0,0,20.70768,-88.20328,false,0
+1020787,102,Valladolid,"",false,Rural,6,0,0,0,0,0,20.72144,-88.24542,false,0
+1020797,102,Valladolid,"",false,Rural,1,0,0,0,0,0,20.63551,-88.16558,false,0
+1020811,102,Valladolid,"",false,Rural,8,0,0,0,0,0,20.60559,-88.07976,false,0
+1020814,102,Valladolid,"",false,Rural,8,0,0,0,0,0,20.69679,-88.14968,false,0
+1020818,102,Valladolid,"",false,Rural,5,0,0,0,0,0,20.77792,-88.02334,false,0
+1020821,102,Valladolid,"",false,Rural,1,0,0,0,0,0,20.65414,-88.08515,false,0
+1020823,102,Valladolid,"",false,Rural,1,0,0,0,0,0,20.55525,-88.03378,false,0
+1020825,102,Valladolid,"",false,Rural,2,0,0,0,0,0,20.45394,-88.1297,false,0
+1020827,102,Valladolid,"",false,Rural,4,0,0,0,0,0,20.74415,-87.99976,false,0
+1020838,102,Valladolid,"",false,Rural,1,0,0,0,0,0,20.86422,-88.00576,false,0
+1020844,102,Valladolid,"",false,Rural,3,0,0,0,0,0,20.68533,-88.1769,false,0
+1020848,102,Valladolid,"",false,Rural,10,0,0,0,0,0,20.65997,-88.18891,false,0
+1020858,102,Valladolid,"",false,Rural,9,0,0,0,0,0,20.7357,-88.1971,false,0
+1020860,102,Valladolid,"",false,Rural,6,0,0,0,0,1,20.76754,-88.17692,false,0
+1020866,102,Valladolid,"",false,Rural,7,0,0,0,0,0,20.74479,-88.16787,false,0
+1020868,102,Valladolid,"",false,Rural,14,0,0,0,0,0,20.7574,-88.13727,false,0
+1020871,102,Valladolid,"",false,Rural,2,0,0,0,0,0,20.76785,-88.13815,false,0
+1020875,102,Valladolid,"",false,Rural,2,0,0,0,0,0,20.72649,-88.17343,false,0
+1020876,102,Valladolid,"",false,Rural,4,0,0,0,0,0,20.71952,-88.1754,false,0
+1020883,102,Valladolid,"",false,Rural,2,0,0,0,0,0,20.76681,-88.18343,false,0
+1020884,102,Valladolid,"",false,Rural,2,0,0,0,0,0,20.69141,-88.09475,false,0
+1020889,102,Valladolid,"",false,Rural,4,0,0,0,0,0,20.68064,-88.24169,false,0
+1020893,102,Valladolid,"",false,Rural,5,0,0,0,0,0,20.65516,-88.18591,false,0
+1020894,102,Valladolid,"",false,Rural,3,0,0,0,0,0,20.67663,-88.15847,false,0
+1020899,102,Valladolid,"",false,Rural,6,0,0,0,0,0,20.72104,-88.20178,false,0
+1020900,102,Valladolid,"",false,Rural,4,0,0,0,0,0,20.72109,-88.20032,false,0
+1020901,102,Valladolid,"",false,Rural,9,0,0,0,0,0,20.68207,-88.16675,false,0
+1020902,102,Valladolid,"",false,Rural,2,0,0,0,0,0,20.66573,-88.19031,false,0
+1030001,103,Xocchel,Xocchel,false,Urbana,3447,356,159,166,398,1082,20.83349,-89.18372,true,195
+1030045,103,Xocchel,"",false,Rural,1,0,0,0,0,0,20.82747,-89.17507,false,0
+1030048,103,Xocchel,"",false,Rural,3,0,0,0,0,0,20.82707,-89.15616,false,0
+1040001,104,Yaxcabá,Yaxcabá,false,Urbana,3310,378,163,176,431,645,20.54913,-88.82721,true,440
+1040002,104,Yaxcabá,Canakom,false,Rural,476,56,28,41,73,0,20.44149,-88.76194,false,0
+1040010,104,Yaxcabá,Tinuncah,false,Rural,174,31,25,11,18,9,20.26255,-88.6828,false,0
+1040011,104,Yaxcabá,"",false,Rural,59,3,1,2,10,18,20.31206,-88.59704,false,0
+1040015,104,Yaxcabá,"",false,Rural,5,0,0,0,0,0,20.22818,-88.6187,false,0
+1040016,104,Yaxcabá,"",false,Rural,1,0,0,0,0,0,20.24484,-88.64356,false,0
+1040018,104,Yaxcabá,San Pedro,false,Rural,201,25,15,17,34,0,20.39049,-88.72236,false,0
+1040019,104,Yaxcabá,Tiholop,false,Rural,1605,201,129,124,213,144,20.33172,-88.6889,false,0
+1040021,104,Yaxcabá,Xlapak,false,Rural,175,27,13,14,19,16,20.25631,-88.62897,false,0
+1040024,104,Yaxcabá,"",false,Rural,1,0,0,0,0,0,20.28504,-88.72515,false,0
+1040027,104,Yaxcabá,"",false,Rural,78,5,5,2,7,8,20.46031,-88.64276,false,0
+1040031,104,Yaxcabá,Huechen Balam,false,Rural,186,34,9,23,31,11,20.39427,-88.68136,false,0
+1040032,104,Yaxcabá,Libre Unión,false,Rural,1901,231,95,103,189,269,20.70735,-88.80997,true,4
+1040035,104,Yaxcabá,Yokdzonot,false,Rural,787,69,44,44,75,131,20.71083,-88.73103,false,0
+1040036,104,Yaxcabá,"",false,Rural,24,1,0,3,3,12,20.7071,-88.76056,false,0
+1040041,104,Yaxcabá,X-Mexil,false,Rural,106,9,6,5,13,4,20.65722,-88.73599,false,0
+1040043,104,Yaxcabá,Yaxunah,false,Rural,755,96,45,41,74,128,20.54102,-88.67653,false,0
+1040045,104,Yaxcabá,Chimay,false,Rural,116,16,6,2,14,16,20.54065,-88.72767,false,0
+1040047,104,Yaxcabá,Santa María,false,Rural,218,24,8,10,20,49,20.50546,-88.66067,false,0
+1040051,104,Yaxcabá,Kancabdzonot,false,Rural,981,117,58,47,116,88,20.50948,-88.71128,false,0
+1040052,104,Yaxcabá,Tixcacaltuyub,false,Urbana,2609,415,204,164,363,350,20.49315,-88.91756,true,208
+1040054,104,Yaxcabá,San Marcos,false,Rural,225,37,17,18,38,14,20.2572,-88.65009,false,0
+1040056,104,Yaxcabá,Popolá,false,Rural,234,27,13,14,32,25,20.5956,-88.65027,false,0
+1040059,104,Yaxcabá,"",false,Rural,1,0,0,0,0,0,20.61301,-88.66865,false,0
+1040060,104,Yaxcabá,Tahdzibichén,false,Rural,1717,231,107,109,235,452,20.4501,-88.83171,true,1
+1040064,104,Yaxcabá,"",false,Rural,18,0,0,0,0,0,20.37417,-88.84854,false,0
+1040067,104,Yaxcabá,Cisteil,false,Rural,129,19,13,10,23,11,20.32016,-88.84513,false,0
+1040071,104,Yaxcabá,"",false,Rural,3,0,0,0,0,0,20.34184,-88.80673,false,0
+1040105,104,Yaxcabá,"",false,Rural,2,0,0,0,0,0,20.67803,-88.74576,false,0
+1040131,104,Yaxcabá,X-Pom,false,Rural,104,18,7,4,20,9,20.36106,-88.86782,false,0
+1040142,104,Yaxcabá,"",false,Rural,2,0,0,0,0,0,20.40802,-88.75635,false,0
+1040147,104,Yaxcabá,"",false,Rural,7,0,0,0,0,0,20.38761,-88.73907,false,0
+1040156,104,Yaxcabá,"",false,Rural,1,0,0,0,0,0,20.43544,-88.93291,false,0
+1040164,104,Yaxcabá,"",false,Rural,2,0,0,0,0,0,20.33419,-88.82878,false,0
+1040169,104,Yaxcabá,"",false,Rural,66,13,7,2,9,10,20.39577,-88.90496,false,0
+1040197,104,Yaxcabá,"",false,Rural,3,0,0,0,0,0,20.30763,-88.8672,false,0
+1040198,104,Yaxcabá,"",false,Rural,16,1,3,2,3,11,20.3594,-88.9059,false,0
+1040203,104,Yaxcabá,"",false,Rural,18,3,0,0,6,3,20.34601,-88.88023,false,0
+1040230,104,Yaxcabá,"",false,Rural,1,0,0,0,0,0,20.31698,-88.80891,false,0
+1040237,104,Yaxcabá,"",false,Rural,14,2,1,1,1,0,20.65592,-88.7386,false,0
+1040245,104,Yaxcabá,"",false,Rural,1,0,0,0,0,0,20.60901,-88.68027,false,0
+1040271,104,Yaxcabá,"",false,Rural,7,0,0,0,0,0,20.32615,-88.79053,false,0
+1040284,104,Yaxcabá,"",false,Rural,2,0,0,0,0,0,20.32721,-88.77749,false,0
+1040286,104,Yaxcabá,"",false,Rural,2,0,0,0,0,0,20.72674,-88.71667,false,0
+1040288,104,Yaxcabá,"",false,Rural,7,0,0,0,0,0,20.48877,-88.92142,false,0
+1050001,105,Yaxkukul,Yaxkukul,false,Urbana,3197,301,142,155,395,666,21.06348,-89.41924,true,195
+1050007,105,Yaxkukul,"",false,Rural,24,2,0,0,5,10,21.04308,-89.41889,false,0
+1050023,105,Yaxkukul,"",false,Rural,24,1,0,2,4,3,21.0577,-89.48735,false,0
+1050027,105,Yaxkukul,"",false,Rural,11,4,0,0,0,0,21.0583,-89.49177,false,0
+1050036,105,Yaxkukul,"",false,Rural,7,0,0,0,0,0,21.06105,-89.43529,false,0
+1050042,105,Yaxkukul,"",false,Rural,17,2,0,0,5,5,21.06764,-89.42222,false,0
+1050044,105,Yaxkukul,"",false,Rural,13,5,0,0,1,0,21.06899,-89.4215,false,0
+1060001,106,Yobaín,Yobaín,false,Rural,1876,188,91,88,203,224,21.23347,-89.1165,true,141
+1060002,106,Yobaín,Chabihau,false,Rural,329,31,13,23,36,21,21.35628,-89.11792,true,30
+1060015,106,Yobaín,"",false,Rural,1,0,0,0,0,0,21.31694,-89.11191,false,0
+1060054,106,Yobaín,"",false,Rural,7,1,0,0,0,1,21.35451,-89.14256,true,3
+1060064,106,Yobaín,"",false,Rural,1,0,0,0,0,0,21.35505,-89.12911,false,0
+1060066,106,Yobaín,"",false,Rural,1,0,0,0,0,0,21.26143,-89.12003,false,0

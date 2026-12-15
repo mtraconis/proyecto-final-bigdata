@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+*.pyc
+extraccion/anteriores/
+prompt_app.md
