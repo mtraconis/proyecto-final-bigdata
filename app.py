@@ -8,7 +8,8 @@ import streamlit as st
 from calculos import SERVICIOS, candidatas, cargar_datos, con_sede_nueva, distancias, resumen
 
 # Cambia este texto cuando tengas tu conclusión.
-RECOMENDACION = "Recomendación pendiente: se redacta después del análisis."
+RECOMENDACION = ("Abrir una universidad pública en Seyé: es el servicio con la mayor brecha entre el interior y Mérida, "
+                 "y esta sede acerca a 9,271 jóvenes de 26 localidades a menos de 15 km de un campus.")
 AUTOR = "Mauricio Traconis"
 
 st.set_page_config(page_title="Servicios públicos al interior de Yucatán", layout="wide")
@@ -46,7 +47,7 @@ st.caption(f"Autor: {AUTOR} · Datos: INEGI, Censo 2020 y DENUE (diciembre de 20
 
 # ---------------- Demanda (aplica a las dos secciones) ----------------
 st.subheader("Demanda")
-tipo_txt = st.radio("¿Qué población usar?", ["Actual (Censo 2020)", "Proyectada 2027–2031"], horizontal=True)
+tipo_txt = st.radio("¿Qué población usar?", ["Actual (Censo 2020)", "Proyectada 2027–2031"], horizontal=True, index=1)
 tipo = "actual" if tipo_txt.startswith("Actual") else "proyectada"
 st.dataframe(
     pd.DataFrame([

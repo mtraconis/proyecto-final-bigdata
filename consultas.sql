@@ -3,7 +3,8 @@
 -- DATOS DE LA APP: localidades.csv y establecimientos_publicos.csv se generan con
 -- extraccion/extraer_datos.py, que abre en modo de solo lectura la misma base DuckDB que usa el MCP del curso.
 -- La app calcula todo lo demás (distancias, porcentajes, ranking) en calculos.py.
--- Con demanda "Actual" y los umbrales iniciales, la app reproduce exactamente resumen_servicios.csv (consulta 1).
+-- Con demanda "Actual" y distancias Universidad 20, Preparatoria 5, Secundaria 3, Clínica 5 y Hospital 20 km,
+-- la app reproduce exactamente resumen_servicios.csv (consulta 1).
 --
 -- Las consultas 2 y 3 generaron archivos intermedios del análisis exploratorio (no se publican).
 --

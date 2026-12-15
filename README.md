@@ -9,7 +9,7 @@ App de Streamlit que compara cinco servicios públicos (universidad, preparatori
 - `app.py`: la app. `calculos.py`: distancias (haversine), cobertura por servicio y ranking de sedes.
 - `localidades.csv`: 2,434 localidades del Censo 2020 con población por edad, coordenadas y establecimientos en el DENUE.
 - `establecimientos_publicos.csv`: universidades, preparatorias, secundarias, clínicas y hospitales públicos del DENUE (diciembre de 2026).
-- `resumen_servicios.csv`: resultados calculados con el MCP del curso, para comprobar que la app da los mismos números.
+- `resumen_servicios.csv`: resultados calculados con el MCP del curso, para comprobar que la app da los mismos números (con demanda "Actual" y distancias de 20, 5, 3, 5 y 20 km).
 - `consultas.sql` y `extraccion/extraer_datos.py`: cómo se obtuvieron los datos.
 
 ## Correr en local

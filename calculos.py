@@ -14,7 +14,7 @@ RADIO_TIERRA_KM = 6371
 # Población relevante de cada servicio: actual (Censo 2020) y proyectada al horizonte 2027–2031.
 SERVICIOS = {
     "Universidad": {
-        "umbral": 20,
+        "umbral": 15,
         "actual": ["pob_18a24"], "actual_txt": "18–24 años",
         "proyectada": ["pob_6a11", "pob_12a14"], "proyectada_txt": "6–14 años en 2020 (13–25 en 2027–2031)",
         "nota": "Aproximación buena",
@@ -32,13 +32,13 @@ SERVICIOS = {
         "nota": "Sin proyección: no hay dato por localidad de los niños de 1–7 años en 2020",
     },
     "Clínica": {
-        "umbral": 5,
+        "umbral": 7,
         "actual": ["pob_sin_servicios_salud"], "actual_txt": "Sin servicios de salud",
         "proyectada": ["pob_sin_servicios_salud"], "proyectada_txt": "Sin servicios de salud (sin proyección)",
         "nota": "Sin proyección: población actual",
     },
     "Hospital": {
-        "umbral": 20,
+        "umbral": 15,
         "actual": ["poblacion"], "actual_txt": "Población total",
         "proyectada": ["poblacion"], "proyectada_txt": "Población total (sin proyección)",
         "nota": "Sin proyección: población actual",
