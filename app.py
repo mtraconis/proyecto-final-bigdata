@@ -37,8 +37,8 @@ st.markdown(
     "cercano está en la ZM, y establecimientos por cada 10 mil habitantes en cada zona.\n\n"
     "**Pregunta 2 · ¿Dónde?**\n"
     "- **Criterio principal:** número de personas desatendidas que quedarían dentro del radio de la sede nueva.\n"
-    "- **Criterio secundario:** actividad económica registrada en el DENUE de la sede, como indicio de que la "
-    "localidad puede sostener el servicio."
+    "- **Criterio secundario:** actividad económica registrada en el DENUE dentro del radio de la sede (sin contar la ZM), "
+    "como indicio de que el área puede sostener el servicio."
 )
 st.info(f"**Recomendación:** {RECOMENDACION}")
 st.caption(f"Autor: {AUTOR} · Datos: INEGI, Censo 2020 y DENUE (diciembre de 2026). "
@@ -111,7 +111,7 @@ top = cand.head(10)
 st.subheader("Las 10 mejores sedes candidatas")
 st.dataframe(
     top[["localidad", "municipio", "poblacion", "beneficiados", "localidades_beneficiadas",
-         "km_actual", "establecimientos_denue", "est_por_mil_hab"]],
+         "km_actual", "establecimientos_denue", "denue_radio", "est_por_mil_hab"]],
     hide_index=True, width="stretch",
     column_config={
         "localidad": "Sede candidata", "municipio": "Municipio",
@@ -119,7 +119,10 @@ st.dataframe(
         "beneficiados": st.column_config.NumberColumn("Personas beneficiadas", format="localized"),
         "localidades_beneficiadas": "Localidades beneficiadas",
         "km_actual": st.column_config.NumberColumn(f"km a la {servicio.lower()} más cercana hoy", format="%.1f"),
-        "establecimientos_denue": st.column_config.NumberColumn("Actividad económica registrada (DENUE)", format="localized"),
+        "establecimientos_denue": st.column_config.NumberColumn("Actividad DENUE en la sede", format="localized"),
+        "denue_radio": st.column_config.NumberColumn(
+            "Actividad DENUE en el radio", format="localized",
+            help="Establecimientos DENUE de todas las localidades del interior dentro del radio. No cuenta la ZM."),
         "est_por_mil_hab": st.column_config.NumberColumn("Establecimientos DENUE por mil hab.", format="%.1f"),
     },
 )
@@ -149,10 +152,11 @@ else:
     opciones = [f"{r.localidad} ({r.municipio})" for r in top.itertuples()]
     eleccion = st.selectbox("Elige una sede del ranking", opciones)
     sede = top.iloc[opciones.index(eleccion)]
-    m1, m2, m3 = st.columns(3)
+    m1, m2, m3, m4 = st.columns(4)
     m1.metric("Personas beneficiadas", f"{sede['beneficiados']:,}")
     m2.metric("Localidades beneficiadas", f"{sede['localidades_beneficiadas']:,}")
-    m3.metric("Actividad económica registrada (establecimientos DENUE)", f"{sede['establecimientos_denue']:,}")
+    m3.metric("Actividad DENUE en la sede", f"{sede['establecimientos_denue']:,}")
+    m4.metric("Actividad DENUE en el radio (sin ZM)", f"{sede['denue_radio']:,}")
 
     # Antes y después: la Sección 1 recalculada como si la sede ya existiera.
     dist2, est2 = con_sede_nueva(loc, dist, est, servicio, float(sede["lat"]), float(sede["lon"]))

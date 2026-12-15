@@ -128,7 +128,13 @@ def candidatas(loc, dist, servicio, umbral, radio, tipo, solo_denue):
     cand["beneficiados"] = (dentro * desat["demanda"].to_numpy()[None, :]).sum(axis=1).astype(int)
     cand["localidades_beneficiadas"] = dentro.sum(axis=1)
     cand["est_por_mil_hab"] = (1000 * cand["establecimientos_denue"] / cand["poblacion"]).round(1)
-    cand = cand.sort_values(["beneficiados", "establecimientos_denue"], ascending=False)
+    # Actividad económica del área que atendería la sede: establecimientos DENUE de todas las localidades
+    # del interior dentro del radio (no solo las desatendidas). La ZM se excluye para no contar la economía de Mérida.
+    interior = loc[~zm]
+    d_int = km(cand["lat"].to_numpy()[:, None], cand["lon"].to_numpy()[:, None],
+               interior["lat"].to_numpy()[None, :], interior["lon"].to_numpy()[None, :])
+    cand["denue_radio"] = ((d_int <= radio) * interior["establecimientos_denue"].to_numpy()[None, :]).sum(axis=1).astype(int)
+    cand = cand.sort_values(["beneficiados", "denue_radio"], ascending=False)
     return cand, desat
 
 
