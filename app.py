@@ -5,7 +5,7 @@ import pandas as pd
 import pydeck as pdk
 import streamlit as st
 
-from calculos import SERVICIOS, candidatas, cargar_datos, distancias, resumen
+from calculos import SERVICIOS, candidatas, cargar_datos, con_sede_nueva, distancias, resumen
 
 # Cambia este texto cuando tengas tu conclusión.
 RECOMENDACION = "Recomendación pendiente: se redacta después del análisis."
@@ -153,6 +153,24 @@ else:
     m1.metric("Personas beneficiadas", f"{sede['beneficiados']:,}")
     m2.metric("Localidades beneficiadas", f"{sede['localidades_beneficiadas']:,}")
     m3.metric("Actividad económica registrada (establecimientos DENUE)", f"{sede['establecimientos_denue']:,}")
+
+    # Antes y después: la Sección 1 recalculada como si la sede ya existiera.
+    dist2, est2 = con_sede_nueva(loc, dist, est, servicio, float(sede["lat"]), float(sede["lon"]))
+    antes = tabla.set_index("Servicio").loc[servicio]
+    despues = resumen(loc, dist2, est2, umbrales, tipo, solo_denue).set_index("Servicio").loc[servicio]
+    st.markdown(f"**Efecto en la Sección 1 si se abre una {servicio.lower()} pública en {sede['localidad']}**")
+    a1, a2, a3 = st.columns(3)
+    a1.metric("Brecha interior − ZM", f"{despues['Brecha (pp)']:.1f} pp",
+              delta=f"{despues['Brecha (pp)'] - antes['Brecha (pp)']:.1f} pp (antes {antes['Brecha (pp)']:.1f})",
+              delta_color="inverse")
+    a2.metric("Desatendidos en el interior", f"{despues['Desatendidos interior']:,}",
+              delta=f"{despues['Desatendidos interior'] - antes['Desatendidos interior']:,} (antes {antes['Desatendidos interior']:,})",
+              delta_color="inverse")
+    dep = "% interior con el más cercano en la ZM"
+    a3.metric("Dependencia de Mérida", f"{despues[dep]:.1f}%",
+              delta=f"{despues[dep] - antes[dep]:.1f} pp (antes {antes[dep]:.1f}%)", delta_color="inverse")
+    st.caption(f"Se recalcula con la distancia máxima de la Sección 1 ({umbrales[servicio]} km), no con el radio. "
+               "Si el radio es mayor que esa distancia, parte de las personas beneficiadas sigue contando como desatendida.")
 
     existentes = est[est["servicio"] == servicio]
     desat_map = desat.assign(radio_m=np.sqrt(desat["demanda"]) * 60,

@@ -130,3 +130,14 @@ def candidatas(loc, dist, servicio, umbral, radio, tipo, solo_denue):
     cand["est_por_mil_hab"] = (1000 * cand["establecimientos_denue"] / cand["poblacion"]).round(1)
     cand = cand.sort_values(["beneficiados", "establecimientos_denue"], ascending=False)
     return cand, desat
+
+
+def con_sede_nueva(loc, dist, est, servicio, lat, lon):
+    """Distancias y establecimientos como si ya existiera una sede pública nueva del servicio en (lat, lon), en el interior."""
+    d_nueva = km(loc["lat"].to_numpy(), loc["lon"].to_numpy(), lat, lon)
+    dist2 = dist.copy()
+    mas_cerca = d_nueva < dist2[f"km_{servicio}"].to_numpy()
+    dist2.loc[mas_cerca, f"km_{servicio}"] = d_nueva[mas_cerca]
+    dist2.loc[mas_cerca, f"zm_{servicio}"] = False
+    nueva = pd.DataFrame([{"servicio": servicio, "lat": lat, "lon": lon, "zona_metropolitana": False, "incluir": True}])
+    return dist2, pd.concat([est, nueva], ignore_index=True)
