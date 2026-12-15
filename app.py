@@ -30,9 +30,15 @@ st.markdown(
     "personas desatendidas?*"
 )
 st.markdown(
-    "- **Criterio principal, equidad de acceso:** población desatendida por servicio.\n"
-    "- **Criterio secundario, descentralización:** población del interior cuyo servicio público más cercano "
-    "está en la zona metropolitana, y oferta por habitante en cada zona."
+    "**Pregunta 1 · ¿Qué servicio?**\n"
+    "- **Criterio principal, equidad de acceso:** brecha entre el interior y la zona metropolitana: cuántos puntos "
+    "porcentuales más de la población relevante vive lejos del servicio en el interior que en la ZM.\n"
+    "- **Criterio secundario, descentralización:** % de la población del interior cuyo establecimiento público más "
+    "cercano está en la ZM, y establecimientos por cada 10 mil habitantes en cada zona.\n\n"
+    "**Pregunta 2 · ¿Dónde?**\n"
+    "- **Criterio principal:** número de personas desatendidas que quedarían dentro del radio de la sede nueva.\n"
+    "- **Criterio secundario:** actividad económica registrada en el DENUE de la sede, como indicio de que la "
+    "localidad puede sostener el servicio."
 )
 st.info(f"**Recomendación:** {RECOMENDACION}")
 st.caption(f"Autor: {AUTOR} · Datos: INEGI, Censo 2020 y DENUE (diciembre de 2026). "
